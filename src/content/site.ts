@@ -149,7 +149,8 @@ export const nav: NavSection[] = [
 /** Photography. See docs/PHOTO-CREDITS.md — all Pexels, free for commercial use. */
 export const photo = {
   // Taken at the co-op on a school day: five of the homepage's slots, the
-  // Philosophy header and the Leadership page.
+  // Philosophy and A Day headers, and the Leadership page.
+  morningAssembly: '/photos/morning-assembly.jpg',
   childrenAtTable: '/photos/children-at-table.jpg',
   readingAloud: '/photos/reading-aloud.jpg',
   writingAtTable: '/photos/writing-at-table.jpg',
@@ -198,6 +199,8 @@ export const photoAlt: Record<string, string> = {
     'Three girls of the co-op at a long table set with pastels and notebooks, seen from behind in their navy “I am, I can, I ought, I will” shirts; one turns to smile at her neighbor.',
   [photo.readingAloud]:
     'One of the co-op’s teachers stands reading aloud from an open book, smiling, while three girls sit at a table in front of her with their notebooks.',
+  [photo.morningAssembly]:
+    'Morning assembly: the children of the co-op seated on low benches, seen from behind, facing a mother who stands at the front with a toddler on her hip, while other mothers and little ones sit along the sides of the room.',
   [photo.writingAtTable]:
     'Two boys at a table writing and drawing in their notebooks, with a copy of The Trumpet of the Swan and a roll of pencils beside them.',
   [photo.notebookDrawing]:

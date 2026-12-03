@@ -1,8 +1,8 @@
 # Photography
 
-Eight photographs were taken at the school and belong to it: the seven from
+Nine photographs were taken at the school and belong to it: the eight from
 1 December 2026, which hold the homepage hero, four more of its slots and a
-place on the Our Philosophy and Our Leadership pages, and
+place on the Our Philosophy, Our Leadership and A Day at Abiding Way pages, and
 `children-together.jpg`, the hero before them (see "The school's own
 photographs" below). Five further photographs were supplied by the school directly and their
 source is not recorded here (see "Supplied directly, source unrecorded" below).
@@ -45,9 +45,9 @@ a public website is a higher bar than a family group, not a lower one.
 
 ### Taken at the co-op, 1 December 2026
 
-Seven photographs from a school day, which on 2 December 2026 replaced five of
-the homepage's images, the Our Philosophy header and the photograph on the Our
-Leadership page. The files' metadata says they were shot on a Fujifilm X-T5 and
+Eight photographs from a school day, which on 2 December 2026 replaced five of
+the homepage's images, the Our Philosophy and A Day at Abiding Way headers, and
+the photograph on the Our Leadership page. The files' metadata says they were shot on a Fujifilm X-T5 and
 exported from Lightroom; it does not name the photographer, which is worth
 recording here.
 
@@ -61,15 +61,17 @@ recording here.
 | notebook-drawing.jpg | 1002DE43-CB0F-4866-B8C9-C183398EB5AC.JPG (2068x1379) | Our Philosophy header | A girl drawing in her notebook; **her face is fully visible** |
 | raised-hand.jpg | 5CA039AD-7FB2-44A1-B342-3D3C08470DAC.JPG (2219x1479) | Our Leadership, "A Community We Build Together" | The children on benches, from behind; **three mothers' faces visible, and two children in part-profile at the right edge** |
 
-An eighth original from the same day is in `/source-photos/` with no web copy:
+| morning-assembly.jpg | morning-assembly-original.jpeg (2006x1337; it arrived as `image0.jpeg`) | A Day at Abiding Way header | Assembly, the children on benches from behind; **mothers and several children along the left of the room face the camera** |
+
+A ninth original from the same day is in `/source-photos/` with no web copy:
 `2A309AC5-05E1-4FFE-8F24-3DCA7D94818C.JPG`, two children at their notebooks
 beside a roll of colored pencils. It held the "a living education" slot briefly
 before `writing-at-table.jpg` was chosen instead.
 
 **These are real students, not licensed stock**, so what is said below about
-`children-together.jpg` applies to all seven: publishing them is the school's
+`children-together.jpg` applies to all eight: publishing them is the school's
 call, and the usual condition is a photo release from the family of every child
-in the frame. It matters most for four of them, which depart from the
+in the frame. It matters most for five of them, which depart from the
 no-identifiable-faces rule the rest of the set follows:
 
 - In the hero, the girl on the left has turned to her neighbor and her face is
@@ -79,6 +81,10 @@ no-identifiable-faces rule the rest of the set follows:
 - `notebook-drawing.jpg` is a close portrait of one girl, and it opens a page.
 - In `raised-hand.jpg` the children are turned away, but the mothers at the
   front and side of the room are not.
+- `morning-assembly.jpg` is the widest view of the room. The children on the
+  benches are turned away, but the mother leading, the toddler she is holding,
+  and a mother and several children seated along the left wall all face the
+  camera.
 
 They are resized and re-encoded like everything else, with differences in size.
 `reading-aloud.jpg` and `writing-at-table.jpg` are 1491px and 1451px wide

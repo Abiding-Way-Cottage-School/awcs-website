@@ -2,7 +2,6 @@ import CtaBand from '@/components/CtaBand';
 import PageHeader from '@/components/PageHeader';
 import SiteShell from '@/components/SiteShell';
 import { aDay } from '@/content/community';
-import { school } from '@/content/site';
 
 export const metadata = {
   title: 'A Day at Abiding Way',
@@ -15,7 +14,6 @@ export default function ADayPage() {
       <PageHeader
         eyebrow="A Day at Abiding Way"
         heading={aDay.heading}
-        lead={aDay.lead}
         image={aDay.image}
         parent={{ label: 'Our Community', href: '/community/' }}
       />
@@ -24,12 +22,15 @@ export default function ADayPage() {
         <div className="container">
           <p className="prose reveal">{aDay.intro}</p>
 
-          <ol className="schedule reveal" style={{ marginTop: 'clamp(2rem, 4vw, 3rem)' }}>
-            {aDay.schedule.map((slot) => (
-              <li key={slot.time}>
-                <span className="schedule__time">{slot.time}</span>
-                <span className="schedule__label">{slot.label}</span>
-                <span className="schedule__note">{slot.note}</span>
+          <div className="section-head reveal" style={{ marginTop: 'clamp(3rem, 6vw, 4.5rem)' }}>
+            <h2>{aDay.rhythm.heading}</h2>
+          </div>
+
+          <ol className="schedule reveal" style={{ marginTop: 'clamp(1.75rem, 3.5vw, 2.5rem)' }}>
+            {aDay.rhythm.parts.map((part) => (
+              <li key={part.name}>
+                <h3 className="schedule__label">{part.name}</h3>
+                <p className="schedule__note">{part.body}</p>
               </li>
             ))}
           </ol>
@@ -38,34 +39,30 @@ export default function ADayPage() {
 
       <section className="section-tight surface-alt">
         <div className="container container--narrow reveal">
-          <span className="eyebrow">{aDay.rooms.eyebrow}</span>
-          <h2 style={{ marginTop: '1.25rem' }}>{aDay.rooms.heading}</h2>
-          <p className="prose" style={{ marginTop: '1.25rem' }}>
-            {aDay.rooms.body}
-          </p>
+          <h2>{aDay.everyAge.heading}</h2>
+          <div className="prose" style={{ marginTop: '1.25rem' }}>
+            {aDay.everyAge.body.map((p) => (
+              <p key={p.slice(0, 40)}>{p}</p>
+            ))}
+          </div>
         </div>
       </section>
 
       <section className="section">
         <div className="container container--narrow reveal">
-          <span className="eyebrow">{aDay.bring.eyebrow}</span>
-          <h2 style={{ marginTop: '1.25rem' }}>{aDay.bring.heading}</h2>
+          <h2>{aDay.bring.heading}</h2>
           <ul className="marker-list" style={{ marginTop: '1.25rem' }}>
             {aDay.bring.items.map((item) => (
               <li key={item}>{item}</li>
             ))}
           </ul>
-          <p className="caption" style={{ marginTop: '1.5rem' }}>
-            We meet at {school.meeting.venue}, {school.meeting.street},{' '}
-            {school.meeting.cityStateZip}.
-          </p>
         </div>
       </section>
 
       <CtaBand
-        heading="Join us for one."
-        body="Arrive at half past nine with the rest of us and stay through lunch."
-        primary={{ label: 'Plan a visit', href: '/join/visit/' }}
+        heading={aDay.cta.heading}
+        body={aDay.cta.body}
+        primary={aDay.cta.primary}
         surface="linen"
       />
     </SiteShell>

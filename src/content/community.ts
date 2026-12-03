@@ -1,4 +1,4 @@
-import { photo, school } from './site';
+import { photo } from './site';
 
 export const communityIndex = {
   eyebrow: 'Our community',
@@ -14,7 +14,7 @@ export const communityIndex = {
     },
     {
       name: 'A Day at Abiding Way',
-      body: 'Hour by hour, from assembly at half past nine to dismissal at half past one.',
+      body: 'The rhythm of a Wednesday, from morning assembly to afternoon dismissal.',
       href: '/community/a-day/',
       image: photo.mistyField,
     },
@@ -99,58 +99,58 @@ export const experience = {
   gallery: [photo.booksHeld, photo.knittingHands, photo.candleDried],
 };
 
+/* The school's own wording, supplied by the directors. */
 export const aDay = {
   eyebrow: 'A day at Abiding Way',
   heading: 'One day a week, unhurried.',
-  lead: `${school.meeting.day}, ${school.meeting.season}.`,
-  image: photo.mistyField,
+  image: photo.morningAssembly,
   intro:
-    'We meet once a week and we make it count. The shape below is the ordinary rhythm of a Wednesday; the particular subjects rotate through the term.',
-  /* DRAFT — assembly and dismissal times are from the handbook and are correct.
-     The middle of the day (the 10:00, 12:00 and 12:30 blocks) is a reasonable
-     reconstruction and should be checked against the real schedule. */
-  schedule: [
-    {
-      time: '9:30',
-      label: 'Assembly',
-      note: 'Coats and baskets down, and the whole school together: a hymn, Scripture, recitation, and the day set before us.',
-    },
-    {
-      time: '10:00',
-      label: 'Morning lessons',
-      note: 'Main subjects in small mixed-age groups — Shakespeare, poetry, picture study, composer study — each short, each ending with narration.',
-    },
-    {
-      time: '12:00',
-      label: 'Lunch together',
-      note: 'Outdoors whenever the weather allows. The mothers eat together too, which matters more than it sounds.',
-    },
-    {
-      time: '12:30',
-      label: 'Afternoon studies',
-      note: 'Handicrafts, folk dance, Swedish drill, balance and coordination — the parts of the feast that need a room full of people.',
-    },
-    {
-      time: '1:30',
-      label: 'Dismissal',
-      note: 'Home again, with something to tell.',
-    },
-  ],
-  rooms: {
-    eyebrow: 'Three rooms at once',
-    heading: 'Everyone has somewhere to be.',
-    body: 'While the main subjects are running, the youngest children are cared for in the nursery and the three-to-fives have their own gentle morning. No mother has to choose between teaching and her toddler.',
+    'A Wednesday at Abiding Way is a day set apart for learning, fellowship, and shared delight. We gather to cultivate good habits, grow in wisdom, and enjoy the richness of learning alongside one another. From morning assembly to afternoon dismissal, our days follow a gentle rhythm shaped by the Charlotte Mason philosophy and the needs of our community.',
+  /** The parts of the day in order. No clock times: the page describes the rhythm, not a timetable. */
+  rhythm: {
+    heading: 'The Rhythm of Our Day',
+    parts: [
+      {
+        name: 'Morning Assembly',
+        body: 'We begin together with prayer, hymns, Scripture, habit training, and recitation. Assembly gives us an opportunity to grow together in character, practice what we are learning, and gather as one community before beginning the day’s lessons.',
+      },
+      {
+        name: 'Morning Lessons',
+        body: 'Our mornings are filled with rich ideas and living books. Children gather for literature and narration, foreign language, Shakespeare, and poetry. Through these studies, we cultivate habits of attention, strengthen the art of expression, and invite children into the beauty of language and great stories.',
+      },
+      {
+        name: 'Lunch & Fellowship',
+        body: 'We pause for lunch, giving children and mothers time to enjoy a meal together, build friendships, and share in the simple joys of community. Some of our favorite moments happen around the lunch table.',
+      },
+      {
+        name: 'Afternoon Studies',
+        body: 'Our afternoons are devoted to the arts, movement, and practical skills. Through picture study, composer study, folk dancing, Swedish drill, and handicrafts, children encounter beauty, develop coordination, and cultivate an appreciation for the many forms of human creativity.',
+      },
+      {
+        name: 'Closing & Dismissal',
+        body: 'We bring our day to a close, gather our things, and head home with something new to think about, share, or remember.',
+      },
+    ],
+  },
+  everyAge: {
+    heading: 'A Place for Every Age',
+    body: [
+      'Our youngest children have a place in the life of our community, too. Through Kinderleben, little ones enjoy a gentle morning of stories, songs, movement, and meaningful play while our older children gather for their lessons.',
+      'As a mother-led community, we share in the care and teaching of all our children. We recognize that little ones are still learning to participate in a group setting, and we approach these early years with patience, gentleness, and grace.',
+    ],
   },
   bring: {
-    eyebrow: 'What to bring',
-    heading: 'Not much.',
-    /* DRAFT — a sensible list, not taken from the handbook. Confirm with leadership. */
+    heading: 'What to Bring',
     items: [
-      'A packed lunch and a water bottle',
-      'A nature notebook and a pencil',
-      'Shoes that can be danced and drilled in',
-      'A sweater — the room runs cool',
+      'Abiding Way attire (uniform shirt with denim or khaki bottoms) and comfortable shoes',
+      'A packed lunch and water bottle',
+      'Any books or materials needed for your child’s assigned classes',
     ],
+  },
+  cta: {
+    heading: 'Come Spend a Wednesday With Us',
+    body: 'We would love for you to experience a day at Abiding Way. Join us for assembly, sit in on our lessons, share lunch, and get a glimpse of the rhythm of our community.',
+    primary: { label: 'Plan a Visit', href: '/join/visit/' },
   },
 };
 

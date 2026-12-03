@@ -1063,55 +1063,33 @@ ul {
   margin-right: clamp(1rem, 5vw, 3.5rem);
 }
 
-/* ---- Schedule ---- */
+/* ---- Schedule: the parts of the day in order, each a name and a paragraph ----
+   An ordered list because the order is the point, but drawn without numbers or
+   the indent a browser gives one, so the rows line up with the heading above. */
 .schedule {
+  padding: 0;
+  list-style: none;
   border-top: 1px solid var(--border);
 }
 
 .schedule > li {
   display: grid;
-  grid-template-columns: 5.5rem minmax(0, 1fr);
-  gap: 0.25rem 1.5rem;
-  padding-block: 1.25rem;
+  gap: 0.5rem;
+  padding-block: 1.5rem;
   border-bottom: 1px solid var(--border);
 }
 
 .schedule__note {
-  grid-column: 2;
-  font-size: var(--fs-small);
+  max-width: var(--measure);
 }
 
-/* Below this the 5.5rem time column leaves too little for the label beside it,
-   so the time becomes a line of its own above the entry. */
-@media (max-width: 34rem) {
-  .schedule > li {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0.35rem;
-  }
-
-  .schedule__note {
-    grid-column: auto;
-  }
-}
-
+/* With room for it, the name takes a column of its own beside its paragraph. */
 @media (min-width: 52rem) {
   .schedule > li {
-    grid-template-columns: 7rem minmax(0, 13rem) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+    gap: 2.5rem;
     align-items: baseline;
   }
-
-  .schedule__note {
-    grid-column: auto;
-  }
-}
-
-.schedule__time {
-  font-family: var(--font-body);
-  font-size: var(--fs-eyebrow);
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--accent);
 }
 
 .schedule__label {

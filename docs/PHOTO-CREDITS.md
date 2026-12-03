@@ -1,20 +1,33 @@
 # Photography
 
-Nine photographs were taken at the school and belong to it: the eight from
-1 December 2026, which hold the homepage hero, four more of its slots and a
-place on the Our Philosophy, Our Leadership and A Day at Abiding Way pages, and
-`children-together.jpg`, the hero before them (see "The school's own
-photographs" below). Five further photographs were supplied by the school directly and their
-source is not recorded here (see "Supplied directly, source unrecorded" below).
-Every other photograph in `public/photos/` is from
-**[Pexels](https://www.pexels.com)** and is used under the
-[Pexels License](https://www.pexels.com/license/): free to use, including
+Eleven photographs were taken at the school and belong to it: the ten from
+1 December 2026 and `children-together.jpg`, the homepage hero before them
+(see "The school's own photographs" below). Seven further photographs were
+supplied by the school directly and their source is not recorded here (see
+"Supplied directly, source unrecorded" below). Every other photograph in
+`public/photos/` is from **[Pexels](https://www.pexels.com)** and is used under
+the [Pexels License](https://www.pexels.com/license/): free to use, including
 commercially, with no attribution required and no permission needed.
+
+**Since 2 December 2026 the public pages use fourteen photographs and no
+Pexels stock**: the school's eleven, and three of the supplied ones
+(`lily-and-bethany.jpg`, `open-psalms.jpg` and `beach-path.jpg`). The stock
+files are still in `public/photos/` and still registered in
+`src/content/site.ts`, but nothing draws them; they can be deleted whenever
+the school is sure it will not go back.
+
+Fewer pages carry a photograph than before. The four section landing pages
+(About, Our Community, Families, Join Us) and the practical pages (Tuition &
+Fees, FAQ, Apply, Calendar) open on their text. On a landing page, each card
+shows the photograph that opens the page it links to.
 
 Attribution is not required, but the source IDs are recorded here so any image can
 be traced, re-downloaded at a different size, or replaced.
 
 ## Why these images
+
+This section and the next describe the stock set the site launched with. They
+are kept because the two rules still govern any photograph added later.
 
 The brand kit says the handbook uses no photography at all, and that if the site
 adds photos they should be *"natural light, muted, warm… no stock-smile group
@@ -45,34 +58,40 @@ a public website is a higher bar than a family group, not a lower one.
 
 ### Taken at the co-op, 1 December 2026
 
-Eight photographs from a school day, which on 2 December 2026 replaced five of
-the homepage's images, the Our Philosophy and A Day at Abiding Way headers, and
-the photograph on the Our Leadership page. The files' metadata says they were shot on a Fujifilm X-T5 and
-exported from Lightroom; it does not name the photographer, which is worth
-recording here.
+Ten photographs from a school day. Eight went onto the site on 2 December
+2026; `twelfth-night-lesson.jpg` and `magnifying-glass.jpg` followed later the
+same day, when the stock photographs came off the public pages and these ten
+were spread across them. The files' metadata says they were shot on a Fujifilm
+X-T5 and exported from Lightroom; it does not name the photographer, which is
+worth recording here.
+
+"Its card" below means the card for that page on its section's landing page.
 
 | File | Original in `/source-photos/` | Used for | Shows |
 | --- | --- | --- | --- |
-| children-at-table.jpg | F45B6F5A-DA75-492E-A201-0CA43D27A8A6.JPG (7365x4910) | Homepage hero | Three girls at a table, from behind; **one face in profile** |
-| reading-aloud.jpg | 2E9C56AD-6E08-4ECD-893E-F7D7B798376A.jpeg (1491x2236) | Homepage Welcome | A teacher reading aloud to three girls; **her face is fully visible, and one girl's partly** |
-| writing-at-table.jpg | C160156C-6F6D-4399-B0D6-FF07176590E9.jpeg (1451x2176) | Homepage, "a living education" | Two boys writing in notebooks; the file shows part of each face, the card's crop shows neither |
-| first-stitch.jpg | AB5AC4A6-C5AA-4B7D-BAD0-04119D9AB259.JPG (2117x1411) | Homepage, "a generous feast" | A child's hands and a knitting needle |
-| knitting-yarn.jpg | 77497A9E-7F45-44FB-9FF0-BCDA6852B5C5.jpeg (2151x1434) | Homepage, "One day a week, unhurried" | Hands knitting |
-| notebook-drawing.jpg | 1002DE43-CB0F-4866-B8C9-C183398EB5AC.JPG (2068x1379) | Our Philosophy header | A girl drawing in her notebook; **her face is fully visible** |
-| raised-hand.jpg | 5CA039AD-7FB2-44A1-B342-3D3C08470DAC.JPG (2219x1479) | Our Leadership, "A Community We Build Together" | The children on benches, from behind; **three mothers' faces visible, and two children in part-profile at the right edge** |
+| children-at-table.jpg | F45B6F5A-DA75-492E-A201-0CA43D27A8A6.JPG (7365x4910) | Homepage hero; the Apply card on Join Us | Three girls at a table, from behind; **one face in profile** |
+| reading-aloud.jpg | 2E9C56AD-6E08-4ECD-893E-F7D7B798376A.jpeg (1491x2236) | Homepage Welcome; The Abiding Way Experience header and its card | A teacher reading aloud to three girls; **her face is fully visible, and one girl's partly** |
+| writing-at-table.jpg | C160156C-6F6D-4399-B0D6-FF07176590E9.jpeg (1451x2176) | Homepage, "A living education"; Who It's For header and its card | Two boys writing in notebooks; the file shows part of each face, the homepage card's crop shows neither |
+| first-stitch.jpg | AB5AC4A6-C5AA-4B7D-BAD0-04119D9AB259.JPG (2117x1411) | Homepage, "A generous feast"; The Feast header and its card | A child's hands and a knitting needle |
+| knitting-yarn.jpg | 77497A9E-7F45-44FB-9FF0-BCDA6852B5C5.jpeg (2151x1434) | Homepage, "One day a week, unhurried"; the Tuition & Fees card on Families | Hands knitting |
+| notebook-drawing.jpg | 1002DE43-CB0F-4866-B8C9-C183398EB5AC.JPG (2068x1379) | Our Philosophy header and its card | A girl drawing in her notebook; **her face is fully visible** |
+| raised-hand.jpg | 5CA039AD-7FB2-44A1-B342-3D3C08470DAC.JPG (2219x1479) | Our Leadership, "A community we build together"; Visit Us header and its card | The children on benches, from behind; **three mothers' faces visible, and two children in part-profile at the right edge** |
+| morning-assembly.jpg | morning-assembly-original.jpeg (2006x1337; it arrived as `image0.jpeg`) | A Day at Abiding Way header and its card; For Mothers, "Mother culture." | Assembly, the children on benches from behind; **mothers and several children along the left of the room face the camera** |
+| twelfth-night-lesson.jpg | original-DE0D7F3D-7A22-471C-8FB5-D41BFDAF999B.jpeg (2002x1335) | Homepage, "Mothers, together"; For Mothers header and its card | A mother holding up a chart of the characters in *Twelfth Night*, three girls watching from behind; **her face is in profile** |
+| magnifying-glass.jpg | DSCF1037.jpeg (2181x1454) | Our Philosophy photo band; the FAQ card on Families | A boy holding a magnifying glass over a small rock, from above and behind; an ear and the line of a cheek, no face |
 
-| morning-assembly.jpg | morning-assembly-original.jpeg (2006x1337; it arrived as `image0.jpeg`) | A Day at Abiding Way header | Assembly, the children on benches from behind; **mothers and several children along the left of the room face the camera** |
-
-A ninth original from the same day is in `/source-photos/` with no web copy:
-`2A309AC5-05E1-4FFE-8F24-3DCA7D94818C.JPG`, two children at their notebooks
-beside a roll of colored pencils. It held the "a living education" slot briefly
-before `writing-at-table.jpg` was chosen instead.
+An eleventh original from the same day is in `/source-photos/` with no web
+copy: `2A309AC5-05E1-4FFE-8F24-3DCA7D94818C.JPG`, two children at their
+notebooks beside a roll of colored pencils. It held the "a living education"
+slot briefly before `writing-at-table.jpg` was chosen instead.
 
 **These are real students, not licensed stock**, so what is said below about
-`children-together.jpg` applies to all eight: publishing them is the school's
+`children-together.jpg` applies to all ten: publishing them is the school's
 call, and the usual condition is a photo release from the family of every child
-in the frame. It matters most for five of them, which depart from the
-no-identifiable-faces rule the rest of the set follows:
+in the frame. Several now appear on more than one page, which does not change
+who is in them but does make them more prominent. It matters most for six of
+them, which depart from the no-identifiable-faces rule the rest of the set
+follows:
 
 - In the hero, the girl on the left has turned to her neighbor and her face is
   plainly visible.
@@ -85,6 +104,9 @@ no-identifiable-faces rule the rest of the set follows:
   benches are turned away, but the mother leading, the toddler she is holding,
   and a mother and several children seated along the left wall all face the
   camera.
+- In `twelfth-night-lesson.jpg` the girls are turned away, but the mother
+  teaching is seen in profile and would be recognized by anyone who knows her,
+  so her own agreement is needed.
 
 They are resized and re-encoded like everything else, with differences in size.
 `reading-aloud.jpg` and `writing-at-table.jpg` are 1491px and 1451px wide
@@ -101,8 +123,8 @@ girls; a squarer one is anchored left and shows the two on the left.
 
 `children-together.jpg` shows the children of the co-op in a line, arms around
 one another, in the "I am, I can, I ought, I will" shirts, under live oaks. It
-held the homepage hero until the photographs above replaced it, and is not used
-on any page at present.
+held the homepage hero until the photographs above replaced it, and now opens
+the Our Story page and that page's card on About.
 
 It follows the same no-identifiable-faces rule as the rest of the set — every
 child is turned away from the camera — but it differs from everything else here
@@ -131,15 +153,15 @@ text and content wiring do not need to change.
 
 | File | Origin | Used for |
 | --- | --- | --- |
-| children-together.jpg | The school's own photograph | Not in use (homepage hero until December 2026) |
+| children-together.jpg | The school's own photograph | Our Story header and its card on About (homepage hero until December 2026) |
 
 ## Supplied directly, source unrecorded
 
-These arrived as files from the school rather than as Pexels picks. They held
-four of the homepage's most prominent slots; one still does, and the other three
-gave way to the school's own photographs in December 2026. They are resized to
-1800px and re-encoded like everything else; the originals are in the gitignored
-`/source-photos/`.
+These arrived as files from the school rather than as Pexels picks. Three are
+on a page; the other four gave way to the school's own photographs in December
+2026. They are resized to 1800px and re-encoded like everything else. The
+originals of the first four are in the gitignored `/source-photos/`; the last
+three were added without one being kept there.
 
 | File | Used for | Note |
 | --- | --- | --- |
@@ -147,6 +169,9 @@ gave way to the school's own photographs in December 2026. They are resized to
 | reading-in-grass.jpg | Not in use (was homepage, "a living education") | Two children reading; **faces visible** |
 | knitting-child.jpg | Not in use (was homepage, "One day a week, unhurried") | A child's hands at handwork |
 | beach-path.jpg | Homepage Scripture band | Sand path through sea oats |
+| lily-and-bethany.jpg | Our Leadership header and its card on About | The two directors; **both faces visible**. Presumably the school's own portrait, but who took it is not recorded |
+| open-psalms.jpg | Our Philosophy, "Faith runs through the whole day." | A Bible open at the Psalms |
+| reading-on-blanket.jpg | Not in use (was on Our Philosophy) | A child reading on a blanket in a meadow, chin in hand |
 
 **Their licensing is not established.** If they came from a stock library other
 than Pexels, or from an image generator, the terms may differ from the rest of the
@@ -157,15 +182,14 @@ it does for `children-together.jpg`.
 
 ## Chosen by the school from Pexels
 
-These six were chosen by the school and take priority — they hold the hero, the
-homepage feature cards, the Scripture band, and the Our Story, Our Leadership,
-The Feast, For Mothers, Who It's For and Visit Us page headers.
+**None of these six is on a page now.** The "Used for" column records where
+each was before the school's own photographs took over in December 2026.
 
 They arrived as full-resolution originals (up to 7669px, 3.4MB). The versions in
 `public/photos/` are resized to a 1800px maximum and re-encoded; the originals are
 kept in `/source-photos/` at the repo root, which is gitignored and never deployed.
 
-| File | Original | Used for |
+| File | Original | Used for (formerly) |
 | --- | --- | --- |
 | hand-in-hand.jpg | pexels-alena-32974299 | Homepage hero, Visit Us |
 | watercolor-set.jpg | pexels-cottonbro-4709828 | The Feast |
@@ -182,6 +206,8 @@ kept in `/source-photos/` at the repo root, which is gitignored and never deploy
 > themselves.
 
 ## Other sources
+
+Also from Pexels, and also off every page since December 2026.
 
 | File | Pexels ID | Page |
 | --- | --- | --- |

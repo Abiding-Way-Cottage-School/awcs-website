@@ -12,7 +12,6 @@ export default function ApplyPage() {
         eyebrow="Apply"
         heading={apply.heading}
         lead={apply.lead}
-        image={apply.image}
         parent={{ label: 'Join Us', href: '/join/' }}
       />
 

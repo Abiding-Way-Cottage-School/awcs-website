@@ -1,6 +1,5 @@
 import CtaBand from '@/components/CtaBand';
 import PageHeader from '@/components/PageHeader';
-import Photo from '@/components/Photo';
 import SiteShell from '@/components/SiteShell';
 import { whoItsFor } from '@/content/families';
 
@@ -14,6 +13,7 @@ export default function WhoItsForPage() {
         heading={whoItsFor.heading}
         lead={whoItsFor.lead}
         image={whoItsFor.image}
+        imageShape="portrait"
         parent={{ label: 'Families', href: '/families/' }}
       />
 
@@ -21,17 +21,12 @@ export default function WhoItsForPage() {
         <div className="container">
           <p className="prose reveal">{whoItsFor.intro}</p>
 
-          <div className="cards cards--3 reveal" style={{ marginTop: 'clamp(2.5rem, 5vw, 3.5rem)' }}>
+          <div className="def-grid def-grid--3 reveal">
             {whoItsFor.groups.map((group) => (
-              <div key={group.name}>
-                <Photo src={group.image} shape="landscape" sizes="(min-width: 52rem) 30vw, 100vw" />
-                <h3 style={{ marginTop: '1.5rem', borderTop: '1px solid var(--border)', paddingTop: '1rem' }}>
-                  {group.name}
-                </h3>
-                <p className="eyebrow" style={{ marginTop: '0.5rem' }}>
-                  Ages {group.range}
-                </p>
-                <p className="item-body">{group.body}</p>
+              <div key={group.name} className="def">
+                <h3>{group.name}</h3>
+                <span className="eyebrow def__label">Ages {group.range}</span>
+                <p>{group.body}</p>
               </div>
             ))}
           </div>

@@ -16,7 +16,6 @@ export default function AboutPage() {
         eyebrow={aboutIndex.eyebrow}
         heading={aboutIndex.heading}
         lead={aboutIndex.lead}
-        image={aboutIndex.image}
       />
       <section className="section">
         <div className="container reveal">
@@ -25,7 +24,7 @@ export default function AboutPage() {
       </section>
       <CtaBand
         heading="Come and see for yourself."
-        body="Almost every family decides after a Wednesday morning rather than from a website."
+        body="The best way to get to know us is to visit."
         primary={{ label: 'Plan a visit', href: '/join/visit/' }}
         surface="linen"
       />

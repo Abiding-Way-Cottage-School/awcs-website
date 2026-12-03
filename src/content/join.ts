@@ -3,20 +3,19 @@ import { mailto, photo, school } from './site';
 export const joinIndex = {
   eyebrow: 'Join us',
   heading: 'Come and see.',
-  lead: 'Almost every family decides after a Wednesday morning rather than from a website.',
-  image: photo.fieldGolden,
+  lead: 'The best way to get to know us is to visit.',
   cards: [
     {
       name: 'Visit Us',
       body: 'Spend a Wednesday with us before you decide anything.',
       href: '/join/visit/',
-      image: photo.handInHand,
+      image: photo.raisedHand,
     },
     {
       name: 'Apply',
-      body: 'How enrollment works, and what happens after you write.',
+      body: 'How enrollment works, from the interest form to registration.',
       href: '/join/apply/',
-      image: photo.booksHeld,
+      image: photo.childrenAtTable,
     },
   ],
 };
@@ -25,7 +24,7 @@ export const visit = {
   eyebrow: 'Visit us',
   heading: 'Spend a Wednesday with us.',
   lead: 'Bring your children. Stay for the morning. Ask anything.',
-  image: photo.handInHand,
+  image: photo.raisedHand,
   intro: [
     'The best way to understand a co-op is to stand in the middle of one. Reading about narration is not the same as watching a nine-year-old tell back a scene from Shakespeare without a note in front of her.',
     'So we would rather you came and saw. Write to us with your family’s names and the ages of your children, and we will find a Wednesday that works.',
@@ -35,7 +34,7 @@ export const visit = {
   steps: [
     { name: 'Write to us', body: 'Tell us a little about your family and the ages of your children. A sentence or two is plenty.' },
     { name: 'We find a date', body: 'One of the directors will reply with a Wednesday that suits, and what to expect when you arrive.' },
-    { name: 'Come for the morning', body: 'Arrive at half past nine with the rest of us. Sit in on assembly and lessons. Eat lunch with the mothers.' },
+    { name: 'Come for the morning', body: 'Arrive at 9:30. Sit in on assembly and lessons. Eat lunch with the mothers.' },
     { name: 'Take your time', body: 'There is no pressure to decide on the day. Go home, talk it over, and write again when you are ready.' },
   ],
   practical: {
@@ -45,7 +44,7 @@ export const visit = {
       { name: 'Where', body: `${school.meeting.venue}, ${school.meeting.street}, ${school.meeting.cityStateZip}.`, href: school.meeting.mapUrl },
       { name: 'When', body: `Arrive at ${school.meeting.start}; we begin with assembly and finish at ${school.meeting.end}` },
       { name: 'Bring', body: 'A packed lunch for your family and a water bottle each. Nothing else is needed.' },
-      { name: 'Wear', body: 'Whatever is comfortable and can be danced in. We go outside at lunch in most weather.' },
+      { name: 'Wear', body: 'Comfortable clothes and shoes you can move in. We go outside at lunch in most weather.' },
     ],
   },
   cta: {
@@ -58,19 +57,17 @@ export const visit = {
 export const apply = {
   eyebrow: 'Apply',
   heading: 'How a family joins.',
-  lead: 'Small enough that a conversation still does most of the work.',
-  image: photo.booksHeld,
+  lead: 'We are now accepting interest forms for the 2027–2028 year.',
   intro: [
-    'We keep the co-op small on purpose, so enrollment is a conversation rather than a form submitted into a void. Most families visit first, and we would encourage you to.',
+    'We keep the co-op small on purpose, so enrollment starts with a conversation. There are four steps.',
   ],
-  /* DRAFT — a plausible enrollment process. Confirm the real steps, the timing of
-     the enrollment window, and whether there is a waiting list. */
+  /* The process as the directors gave it in December 2026: interest form, visit,
+     interview, then registration, which opens in March. */
   steps: [
-    { name: 'Visit', body: 'Come for a Wednesday morning. Almost everyone does this first, and it answers more than any page can.' },
-    { name: 'Write to enroll', body: 'Tell the directors you would like a place, with your children’s names and ages.' },
-    { name: 'Paperwork & background check', body: 'A short enrollment form for the family, and a background check for every adult who will serve.' },
-    { name: 'Fees & roles', body: 'Enrollment is settled, and you choose the role you will carry for the year alongside the other mothers.' },
-    { name: 'Join the BAND', body: `You are added to the ${school.communicationApp} app, where the calendar, notices and the term's plans live.` },
+    { name: 'Fill out an interest form', body: 'Tell us about your family. We are accepting interest forms now for the 2027–2028 year.' },
+    { name: 'Visit', body: 'Come for a Wednesday morning and see the day for yourself.' },
+    { name: 'Interview', body: 'After your visit, we will arrange an interview with your family.' },
+    { name: 'Register', body: 'Registration opens in March.' },
   ],
   portalNote: {
     eyebrow: 'Family portal',
@@ -79,8 +76,8 @@ export const apply = {
   },
   cta: {
     heading: 'Ready to begin?',
-    body: 'Write to the directors and tell us about your family.',
-    primary: { label: 'Email the directors', href: mailto('We would like to enroll') },
-    secondary: { label: 'Visit first', href: '/join/visit/' },
+    body: 'Email the directors and we will send you the interest form for 2027–2028.',
+    primary: { label: 'Ask for the interest form', href: mailto('Interest form for 2027–2028') },
+    secondary: { label: 'Plan a visit', href: '/join/visit/' },
   },
 };

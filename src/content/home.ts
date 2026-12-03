@@ -23,14 +23,25 @@ export const home = {
     link: { label: 'Read our story', href: '/about/story/' },
   },
 
+  /** The school-age forms, in Charlotte Mason's sense. Ages here should match families.ts. */
+  forms: {
+    eyebrow: 'Who it’s for',
+    heading: 'For children ages 6 to 12.',
+    body: 'Charlotte Mason grouped children into forms rather than grades, each spanning a few years. Abiding Way has two.',
+    items: [
+      { name: 'Form 1', ages: 'Ages 6–9' },
+      { name: 'Form 2', ages: 'Ages 10–12' },
+    ],
+  },
+
   /** The three pillars, each linking into the section that explains it. */
   pillars: {
     eyebrow: 'What we are about',
-    heading: 'Three things we will not hurry.',
+    heading: 'What matters most to us.',
     items: [
       {
         name: 'A living education',
-        body: 'Whole books by authors who loved their subject, and narration instead of worksheets. The child does the work of knowing.',
+        body: 'Whole books by authors who loved their subject, and narration instead of worksheets. Children tell back what they heard in their own words.',
         href: '/about/philosophy/',
         linkLabel: 'Our philosophy',
         image: photo.writingAtTable,
@@ -47,7 +58,7 @@ export const home = {
         body: 'This is a co-op, not a drop-off. We teach beside each other and are better for the company.',
         href: '/community/for-mothers/',
         linkLabel: 'For mothers',
-        image: photo.dancingCircle,
+        image: photo.twelfthNightLesson,
       },
     ],
   },
@@ -85,7 +96,7 @@ export const home = {
 
   give: {
     eyebrow: 'Support the school',
-    heading: 'Help Set the Table',
+    heading: 'Help set the table.',
     body: 'Every child deserves a generous feast of living ideas, beautiful things, and meaningful work. Your support helps us provide the books, materials, and resources that make this possible for our community.',
     /** The one-line ask, set above the ways to give. */
     closing: 'Help us set the table.',
@@ -97,7 +108,7 @@ export const home = {
     heading: 'You are welcome to visit.',
     body: 'The best way to understand Abiding Way is to experience it for yourself. Come spend a Wednesday with us, meet our families, and see the rhythm of our school firsthand.',
     image: photo.fieldGolden,
-    primary: { label: 'Plan a Visit', href: '/join/visit/' },
+    primary: { label: 'Plan a visit', href: '/join/visit/' },
     /** Sits beneath the button as a plain link rather than beside it as a second button. */
     secondary: { label: 'Email the directors', href: mailto('Hello from a prospective family') },
   },

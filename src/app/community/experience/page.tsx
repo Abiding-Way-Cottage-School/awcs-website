@@ -1,10 +1,7 @@
 import CtaBand from '@/components/CtaBand';
 import PageHeader from '@/components/PageHeader';
-import Photo from '@/components/Photo';
-import PhotoBand from '@/components/PhotoBand';
 import SiteShell from '@/components/SiteShell';
 import { experience } from '@/content/community';
-import { photo } from '@/content/site';
 
 export const metadata = {
   title: 'The Abiding Way Experience',
@@ -19,6 +16,7 @@ export default function ExperiencePage() {
         heading={experience.heading}
         lead={experience.lead}
         image={experience.image}
+        imageShape="portrait"
         parent={{ label: 'Our Community', href: '/community/' }}
       />
 
@@ -30,29 +28,9 @@ export default function ExperiencePage() {
         </div>
       </section>
 
-      <section className="section-tight">
-        <div className="container gallery reveal">
-          {/* The first frame runs the full width on a phone and the other two
-              sit beside each other under it, so the run reads as an
-              arrangement rather than as three squares in a queue. */}
-          {experience.gallery.map((src, i) => (
-            <Photo
-              key={src}
-              src={src}
-              shape="square"
-              sizes={
-                i === 0
-                  ? '(min-width: 52rem) 30vw, 100vw'
-                  : '(min-width: 52rem) 30vw, 50vw'
-              }
-            />
-          ))}
-        </div>
-      </section>
-
       <section className="section surface-alt">
         <div className="container">
-          <div className="def-grid def-grid--2 reveal" style={{ marginTop: 0 }}>
+          <div className="def-grid def-grid--2 def-grid--prose reveal" style={{ marginTop: 0 }}>
             {experience.marks.map((m) => (
               <div key={m.name} className="def">
                 <h3>{m.name}</h3>
@@ -65,7 +43,17 @@ export default function ExperiencePage() {
         </div>
       </section>
 
-      <PhotoBand image={photo.heroPath} quote={experience.refrain} />
+      <section className="section-tight surface-slate statement">
+        <div className="container reveal">
+          <blockquote>
+            {experience.refrain.text.split('\n').map((line) => (
+              <span key={line} style={{ display: 'block' }}>
+                {line}
+              </span>
+            ))}
+          </blockquote>
+        </div>
+      </section>
 
       <CtaBand
         heading={experience.cta.heading}

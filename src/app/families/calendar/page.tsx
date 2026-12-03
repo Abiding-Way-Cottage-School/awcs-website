@@ -3,7 +3,13 @@ import PageHeader from '@/components/PageHeader';
 import SiteShell from '@/components/SiteShell';
 import { calendar } from '@/content/families';
 
-export const metadata = { title: 'Calendar', description: calendar.lead };
+/* Out of the menu and out of search results while the dates below are
+   placeholders. Take `robots` off when the real calendar goes in. */
+export const metadata = {
+  title: 'Calendar',
+  description: calendar.lead,
+  robots: { index: false },
+};
 
 export default function CalendarPage() {
   return (
@@ -12,7 +18,6 @@ export default function CalendarPage() {
         eyebrow="Calendar"
         heading={calendar.heading}
         lead={calendar.lead}
-        image={calendar.image}
         parent={{ label: 'Families', href: '/families/' }}
       />
 

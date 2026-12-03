@@ -33,6 +33,37 @@
   }
 }
 
+/* ---- Legibility tuning of the tokens ----
+   Two more re-declarations, for the same reason and with the same restraint:
+   both stay inside the brand palette and scale.
+
+   The tracked-caps labels were 11px, which is small for a parent reading on a
+   phone; 12px keeps their character and is easier to read.
+
+   Muted text was --aw-stone, which is 2.1:1 on cream: fine for a hairline, too
+   faint for words. --aw-olive-light is the next neutral down in the palette and
+   reads at 5.7:1. It is too dark to use on olive or slate, so the rules for
+   those surfaces further down name their own colors. */
+:root {
+  --fs-eyebrow: 0.75rem;
+  --text-muted: var(--aw-olive-light);
+}
+
+.surface-dark blockquote cite,
+.panel--dark blockquote cite {
+  color: var(--aw-stone);
+}
+
+/* tokens.css gives a slate surface cream headings and leads but leaves a
+   quotation in olive, which cannot be read on slate. */
+.surface-slate blockquote {
+  color: var(--text-on-dark);
+}
+
+.surface-slate blockquote cite {
+  color: var(--aw-linen);
+}
+
 /* ---- Reset & base ---- */
 *,
 *::before,
@@ -687,8 +718,25 @@ ul {
   }
 }
 
+/* No photograph: one column, held to a readable width rather than left
+   stranded in the left half of a two-column grid. */
+@media (min-width: 60rem) {
+  .page-header__inner--text {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.page-header__inner--text > div {
+  max-width: 46rem;
+}
+
 .page-header h1 {
   margin-top: 1.25rem;
+}
+
+/* A page whose heading is its own name has nothing above it but the way back. */
+.page-header h1:first-child {
+  margin-top: 0;
 }
 
 .page-header .lead {
@@ -788,6 +836,65 @@ ul {
 
 .feature__after {
   margin-top: 1.5rem;
+}
+
+/* ---- Who it's for: the two forms, beneath the homepage Welcome ----
+   Shares the Feature's two columns, so the ages sit under the photograph. */
+.forms {
+  display: grid;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  margin-top: clamp(3rem, 7vw, 5.5rem);
+  padding-top: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid var(--border);
+}
+
+/* Cormorant's default figures are old-style, and its old-style 1 is drawn like
+   a small capital I: "12" reads as "I2" and "Form 1" as "Form I". The ages are
+   the whole point of this block, so it asks for lining figures. */
+.forms {
+  font-variant-numeric: lining-nums;
+}
+
+.forms__intro {
+  max-width: var(--measure);
+}
+
+.forms__intro .eyebrow {
+  display: block;
+  margin-bottom: 1.25rem;
+}
+
+.forms__intro p {
+  margin-top: 1rem;
+}
+
+.forms__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 3rem);
+  margin: 0;
+}
+
+.forms__item dt {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  line-height: var(--lh-display);
+  color: var(--text-heading);
+}
+
+.forms__item dd {
+  margin: 0.35rem 0 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--fs-lead);
+  color: var(--text-heading);
+}
+
+@media (min-width: 60rem) {
+  .forms {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: end;
+  }
 }
 
 /* ---- Full-bleed photo band, optionally with a quote over it ---- */
@@ -1039,6 +1146,39 @@ ul {
   font-size: var(--fs-small);
 }
 
+/* A column that heads a list of its own (the feast's three groups) takes an h2,
+   sized between the section headings and the item titles beneath it. */
+.def h2 {
+  font-size: clamp(1.5rem, 2.4vw, 1.75rem);
+}
+
+/* A ruled list inside a column keeps its own title and body sizes; without
+   this the rule above would shrink the titles to the size of their notes. */
+.def .item-title {
+  margin-top: 0;
+  font-size: var(--fs-h3);
+}
+
+.def .item-body {
+  margin-top: 0.4rem;
+}
+
+/* A tracked-caps line under the title, such as an age range. */
+.def__label {
+  display: block;
+  margin-top: 0.5rem;
+}
+
+/* Where each definition is several paragraphs meant to be read through, not
+   scanned, the text is set at body size. */
+.def-grid--prose .def p {
+  font-size: var(--fs-body);
+}
+
+.def-grid--prose .def p + p {
+  margin-top: 1rem;
+}
+
 /* ---- Linen band: Truth · Beauty · Goodness ---- */
 .band {
   text-align: center;
@@ -1150,10 +1290,6 @@ ul {
   margin-top: 1.5rem;
 }
 
-.surface-slate .statement blockquote cite {
-  color: var(--aw-linen);
-}
-
 /* ---- Fees ---- */
 .fee {
   display: grid;
@@ -1244,7 +1380,6 @@ ul {
 .faq-item__answer {
   padding-bottom: 1.5rem;
   max-width: var(--measure);
-  font-size: var(--fs-small);
 }
 
 /* ---- Calendar ---- */
@@ -1474,10 +1609,20 @@ ul {
 }
 
 /* Four columns of small links become two on a phone, where they are tapped
-   rather than clicked and need the room between them. */
+   rather than clicked. Each link becomes a block about 44px tall, and the
+   padding takes over from the margin as the space between them. */
 @media (max-width: 46rem) {
+  .sitemap ul {
+    margin-top: 0.375rem;
+  }
+
   .sitemap li + li {
-    margin-top: 0.9rem;
+    margin-top: 0;
+  }
+
+  .sitemap a {
+    display: block;
+    padding-block: 0.6875rem;
   }
 }
 
@@ -1558,12 +1703,44 @@ ul {
   color: var(--text-heading);
 }
 
-/* An 11px line is a small thing to hit with a thumb; the padding is invisible
-   but roughly doubles the target. */
+/* A line of small caps is a small thing to hit with a thumb; the padding is
+   invisible but roughly doubles the target. */
 @media (max-width: 46rem) {
   .link-more {
     padding-top: 0.4rem;
     padding-bottom: 0.4rem;
+  }
+}
+
+/* ---- Touch targets ----
+   On a phone the menu button, the lockup and the small text links are tapped,
+   so each gets a target about 44px tall. The links are grown with an invisible
+   pseudo-element rather than padding, which would push their underlines and
+   the lines around them out of place. */
+@media (max-width: 46rem) {
+  .site-nav__burger,
+  .brand-lockup {
+    min-height: 2.75rem;
+  }
+
+  .link-more,
+  .breadcrumb a,
+  .site-footer__contact a,
+  .site-footer__bottom a {
+    position: relative;
+  }
+
+  .link-more::after,
+  .breadcrumb a::after,
+  .site-footer__contact a::after,
+  .site-footer__bottom a::after {
+    content: '';
+    position: absolute;
+    inset: -0.875rem 0;
+  }
+
+  .link-more::after {
+    inset: -0.375rem 0;
   }
 }
 

@@ -1,6 +1,5 @@
 import CtaBand from '@/components/CtaBand';
 import PageHeader from '@/components/PageHeader';
-import Photo from '@/components/Photo';
 import SiteShell from '@/components/SiteShell';
 import { story } from '@/content/about';
 
@@ -13,7 +12,6 @@ export default function StoryPage() {
   return (
     <SiteShell>
       <PageHeader
-        eyebrow="Our Story"
         heading={story.heading}
         lead={story.lead}
         image={story.image}
@@ -38,26 +36,6 @@ export default function StoryPage() {
           </div>
         </section>
       ))}
-
-      <section className="section-tight">
-        <div className="container gallery reveal">
-          {/* The first frame runs the full width on a phone and the other two
-              sit beside each other under it, so the run reads as an
-              arrangement rather than as three squares in a queue. */}
-          {story.gallery.map((src, i) => (
-            <Photo
-              key={src}
-              src={src}
-              shape="square"
-              sizes={
-                i === 0
-                  ? '(min-width: 52rem) 30vw, 100vw'
-                  : '(min-width: 52rem) 30vw, 50vw'
-              }
-            />
-          ))}
-        </div>
-      </section>
 
       <CtaBand
         heading="Add your family to it."

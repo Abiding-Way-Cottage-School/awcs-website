@@ -12,7 +12,6 @@ export default function TuitionPage() {
         eyebrow="Tuition & Fees"
         heading={tuition.heading}
         lead={tuition.lead}
-        image={tuition.image}
         parent={{ label: 'Families', href: '/families/' }}
       />
 

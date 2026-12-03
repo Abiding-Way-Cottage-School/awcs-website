@@ -13,16 +13,15 @@ export default function FamiliesPage() {
         eyebrow={familiesIndex.eyebrow}
         heading={familiesIndex.heading}
         lead={familiesIndex.lead}
-        image={familiesIndex.image}
       />
       <section className="section">
         <div className="container reveal">
-          <CardGrid cards={familiesIndex.cards} columns={4} />
+          <CardGrid cards={familiesIndex.cards} columns={3} />
         </div>
       </section>
       <CtaBand
         heading="Still have a question?"
-        body="Ask us directly. A real answer to your family's actual question beats any page we could write."
+        body="Read the FAQ, or ask us when you visit."
         primary={{ label: 'Read the FAQ', href: '/families/faq/' }}
         secondary={{ label: 'Plan a visit', href: '/join/visit/' }}
         surface="linen"

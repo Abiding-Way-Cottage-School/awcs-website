@@ -4,25 +4,24 @@ export const aboutIndex = {
   eyebrow: 'About',
   heading: 'Who we are.',
   lead: 'A Christ-centered co-op, rooted in Charlotte Mason, run by the mothers who teach in it.',
-  image: photo.driedGrass,
   cards: [
     {
       name: 'Our Philosophy',
       body: 'What Charlotte Mason believed about children, and what that looks like on a Wednesday morning.',
       href: '/about/philosophy/',
-      image: photo.bookPages,
+      image: photo.notebookDrawing,
     },
     {
       name: 'Our Story',
       body: 'How two mothers and a nature group became a cottage school.',
       href: '/about/story/',
-      image: photo.candleDried,
+      image: photo.childrenTogether,
     },
     {
       name: 'Our Leadership',
       body: 'The mothers who carry the practical weight of the day.',
       href: '/about/leadership/',
-      image: photo.armsLinked,
+      image: photo.lilyAndBethany,
     },
   ],
 };
@@ -30,7 +29,7 @@ export const aboutIndex = {
 export const philosophy = {
   eyebrow: 'Our philosophy',
   heading: 'Children are born persons.',
-  lead: 'Not vessels to be filled, and not clay to be moulded. Persons, already.',
+  lead: 'Charlotte Mason believed every child is a whole person from the start.',
   image: photo.notebookDrawing,
   intro: [
     'Charlotte Mason was a British educator who spent her life arguing something that still unsettles people: that a child is a whole person from the beginning, with a mind that wants real food. Not a smaller, emptier version of an adult. A person.',
@@ -82,7 +81,7 @@ export const philosophy = {
   },
   faith: {
     eyebrow: 'Christ at the center',
-    heading: 'Not a subject we add.',
+    heading: 'Faith runs through the whole day.',
     body: [
       'Mason took for granted that the Holy Spirit is the supreme educator, and that every subject a child studies belongs to God already. We hold the same. Scripture is read for its own sake, not mined for lessons. Hymns are sung because they are true and beautiful.',
       'Families come to us from many churches. What we hold in common, and what we ask families to be glad about, is that Christ is at the center of the day rather than off to one side of it.',
@@ -93,11 +92,11 @@ export const philosophy = {
 
 export const story = {
   eyebrow: 'Our story',
-  heading:
-    'It began with two mothers, a shared love of home education, and a vision for something beautiful.',
-  lead: 'Long before there was Abiding Way, there was friendship.',
-  image: photo.dancingCircle,
+  heading: 'Our story.',
+  lead: 'It began with two mothers, a shared love of home education, and a vision for something beautiful.',
+  image: photo.childrenTogether,
   opening: [
+    'Long before there was Abiding Way, there was friendship.',
     'Bethany and I first became friends as teenagers and young adults. Years later, after we had both become mothers, we reconnected and found ourselves walking through many of the same seasons of motherhood and home education together.',
     'We both knew we wanted to homeschool our children. We loved being home with them and having the freedom to shape their education ourselves. Around the same time, we both discovered Charlotte Mason and fell in love with her vision of an education filled with living books, nature, beauty, and rich ideas.',
     'But we also discovered how abundant that vision really was.',
@@ -105,7 +104,7 @@ export const story = {
   ],
   sections: [
     {
-      heading: 'The Seed',
+      heading: 'The seed.',
       body: [
         'So we started with nature.',
         'For three years, Abide Nature Group brought our families together in different places around our community. What began as relaxed nature walks grew into themed lessons, nature journaling, living books, shared meals, and, most importantly, friendship.',
@@ -115,7 +114,7 @@ export const story = {
       ],
     },
     {
-      heading: 'A Different Kind of School',
+      heading: 'A different kind of school.',
       body: [
         'As our children approached their school years, our vision became clearer.',
         'We looked for a community that reflected what we were hoping to build, but we couldn’t quite find it. We didn’t want to recreate traditional school in another setting or take the place of the mother. We wanted something that would complement the home: a beautiful addition to the homeschool week where children could experience goodness, beauty, and truth alongside other families who shared the same vision.',
@@ -126,7 +125,7 @@ export const story = {
       ],
     },
     {
-      heading: 'Bringing It to Life',
+      heading: 'Bringing it to life.',
       body: [
         'During our last year of Abide Nature Group, we began building that vision.',
         'There were countless coffee shop conversations, planning sessions, questions, revisions, and prayers as we worked to create something that felt true to what we had envisioned.',
@@ -137,7 +136,7 @@ export const story = {
       ],
     },
     {
-      heading: 'Where We Are Now',
+      heading: 'Where we are now.',
       body: [
         'What began as a few mothers walking nature trails together has become a community of families learning, growing, and forming friendships together.',
         'Children are discovering beautiful things side by side. Mothers are encouraging one another in the work of educating their children. Friendships are taking root.',
@@ -146,7 +145,6 @@ export const story = {
       ],
     },
   ],
-  gallery: [photo.woolBasket, photo.pressedFlowers, photo.childReading],
 };
 
 const directorBios: Record<string, string> = {
@@ -161,7 +159,7 @@ export const leadership = {
   heading: 'Two mothers, longtime friends, and the women behind Abiding Way.',
   image: photo.lilyAndBethany,
   founders: {
-    heading: 'Lily & Bethany',
+    heading: 'Lily & Bethany.',
     body: [
       'Abiding Way was founded by two mothers who share a love for home education, Charlotte Mason, and a vision for something beautiful.',
       'We have walked through motherhood and home education alongside one another for years. What began as a friendship and a small nature group eventually grew into Abiding Way.',
@@ -172,7 +170,7 @@ export const leadership = {
   },
   people: school.directors.map((d) => ({ ...d, bio: directorBios[d.name] ?? '' })),
   join: {
-    heading: 'A Community We Build Together',
+    heading: 'A community we build together.',
     body: [
       'Abiding Way is intentionally a community where everyone has a part.',
       'Mothers teach, assist, care for younger children, help with the rhythm of the day, and encourage one another. We believe that when families bring their gifts and share in the work, something richer is created than any one person could build alone.',

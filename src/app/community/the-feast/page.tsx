@@ -1,10 +1,7 @@
 import CtaBand from '@/components/CtaBand';
-import Feature from '@/components/Feature';
 import PageHeader from '@/components/PageHeader';
-import PhotoBand from '@/components/PhotoBand';
 import SiteShell from '@/components/SiteShell';
 import { theFeast } from '@/content/community';
-import { photo } from '@/content/site';
 
 export const metadata = {
   title: 'The Feast',
@@ -30,32 +27,35 @@ export default function TheFeastPage() {
         </div>
       </section>
 
-      {theFeast.groups.map((group, i) => (
-        <section
-          key={group.name}
-          className={i % 2 === 1 ? 'section surface-alt' : 'section'}
-        >
-          <div className="container reveal">
-            <Feature
-              heading={group.name}
-              image={group.image}
-              imageShape="portrait"
-              reverse={i % 2 === 1}
-            >
-              <ul className="ruled-list" style={{ marginTop: '1.75rem' }}>
-                {group.subjects.map((s) => (
-                  <li key={s.name}>
-                    <p className="item-title">{s.name}</p>
-                    <p className="item-body">{s.body}</p>
-                  </li>
-                ))}
-              </ul>
-            </Feature>
+      {/* The three groups side by side, each a ruled list of its subjects. */}
+      <section className="section surface-alt">
+        <div className="container">
+          <div className="def-grid def-grid--3 reveal" style={{ marginTop: 0 }}>
+            {theFeast.groups.map((group) => (
+              <div key={group.name} className="def">
+                <h2>{group.name}</h2>
+                <ul className="ruled-list" style={{ marginTop: '1rem' }}>
+                  {group.subjects.map((s) => (
+                    <li key={s.name}>
+                      <p className="item-title">{s.name}</p>
+                      <p className="item-body">{s.body}</p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
-        </section>
-      ))}
+        </div>
+      </section>
 
-      <PhotoBand image={photo.fieldGolden} quote={theFeast.quote} />
+      <section className="section-tight surface-slate statement">
+        <div className="container reveal">
+          <blockquote>
+            {theFeast.quote.text}
+            <cite>{theFeast.quote.cite}</cite>
+          </blockquote>
+        </div>
+      </section>
 
       <CtaBand
         heading="Taste it on a Wednesday."

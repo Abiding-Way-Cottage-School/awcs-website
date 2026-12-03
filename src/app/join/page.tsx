@@ -13,7 +13,6 @@ export default function JoinPage() {
         eyebrow={joinIndex.eyebrow}
         heading={joinIndex.heading}
         lead={joinIndex.lead}
-        image={joinIndex.image}
       />
       <section className="section">
         <div className="container reveal">

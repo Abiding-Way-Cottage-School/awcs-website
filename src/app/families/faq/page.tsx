@@ -3,7 +3,10 @@ import PageHeader from '@/components/PageHeader';
 import SiteShell from '@/components/SiteShell';
 import { faq } from '@/content/families';
 
-export const metadata = { title: 'FAQ', description: faq.lead };
+export const metadata = {
+  title: 'FAQ',
+  description: 'Answers to the questions families ask most about Abiding Way Cottage School.',
+};
 
 export default function FaqPage() {
   return (
@@ -11,8 +14,6 @@ export default function FaqPage() {
       <PageHeader
         eyebrow="FAQ"
         heading={faq.heading}
-        lead={faq.lead}
-        image={faq.image}
         parent={{ label: 'Families', href: '/families/' }}
       />
 

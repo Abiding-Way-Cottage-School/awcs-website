@@ -4,60 +4,50 @@ export const familiesIndex = {
   eyebrow: 'Families',
   heading: 'The practical questions.',
   lead: 'Who the co-op is for, what it costs, when we meet, and everything else you are wondering.',
-  image: photo.bookPages,
   cards: [
     {
       name: "Who It's For",
       body: 'The ages we teach and the families who tend to be at home here.',
       href: '/families/who-its-for/',
-      image: photo.childStudying,
+      image: photo.writingAtTable,
     },
     {
       name: 'Tuition & Fees',
       body: 'What enrollment costs and what it covers.',
       href: '/families/tuition/',
-      image: photo.bowlLinen,
+      image: photo.knittingYarn,
     },
     {
       name: 'FAQ',
       body: 'The questions we are asked most often, answered plainly.',
       href: '/families/faq/',
-      image: photo.driedGrass,
-    },
-    {
-      name: 'Calendar',
-      body: 'Term dates, breaks, and the days that matter.',
-      href: '/families/calendar/',
-      image: photo.mistyField,
+      image: photo.magnifyingGlass,
     },
   ],
 };
 
 export const whoItsFor = {
   eyebrow: "Who it's for",
-  heading: 'Three rooms, one household.',
+  heading: 'Birth through twelve, in three groups.',
   lead: 'Younger children are cared for so their mothers can teach.',
-  image: photo.childStudying,
+  image: photo.writingAtTable,
   intro:
-    'We take children from birth through about eleven, in three groups. Siblings are welcome across all of them — no mother has to choose between teaching a lesson and caring for her toddler.',
+    'We take children from birth through twelve, in three groups. Siblings are welcome across all of them — no mother has to choose between teaching a lesson and caring for her toddler.',
   groups: [
     {
       name: 'Nursery',
       range: '2 & under',
       body: 'Warm, quiet care for the youngest, held close while the older children study. Staffed by mothers in rotation.',
-      image: photo.bowlLinen,
     },
     {
       name: 'Kinderleben',
       range: '3 – 5',
       body: 'The children’s life: songs, stories, handwork and a great deal of time outdoors. Nothing is rushed and nothing is formal. Mason would not have had them at lessons at all, and neither do we.',
-      image: photo.woolBasket,
     },
     {
       name: 'Main Subjects',
-      range: '6 – 11',
-      body: 'The full feast — Shakespeare, poetry, picture study, composer study, handicrafts, drill and dance — all met with narration.',
-      image: photo.bookPages,
+      range: '6 – 12',
+      body: 'The full feast — Shakespeare, poetry, picture study, composer study, handicrafts, drill and dance — all met with narration. Children are grouped in two forms: Form 1 for ages 6 to 9, and Form 2 for ages 10 to 12.',
     },
   ],
   fit: {
@@ -73,13 +63,13 @@ export const whoItsFor = {
     ],
     less: [
       'You are looking for childcare or a drop-off program. Every parent stays and serves.',
-      'You want a graded, tested, worksheet-driven curriculum. That is a good thing; it is not this thing.',
+      'You want a graded, tested, worksheet-driven curriculum. That is a fine choice, but it is not what we offer.',
       'Wednesdays cannot work for your family this year. Consistency is most of what makes a co-op function.',
     ],
   },
   cta: {
     heading: 'Not sure?',
-    body: 'Most families decide after a visit rather than from a website. Come for a Wednesday morning.',
+    body: 'The best way to find out is to visit. Come for a Wednesday morning.',
     primary: { label: 'Plan a visit', href: '/join/visit/' },
   },
 };
@@ -88,9 +78,8 @@ export const tuition = {
   eyebrow: 'Tuition & fees',
   heading: 'What it costs, and why.',
   lead: 'A co-op is inexpensive because the parents do the work.',
-  image: photo.bowlLinen,
   intro: [
-    'There is no staff to pay here. Every lesson is taught by a parent, which is why a year at Abiding Way costs about what a single month of a commercial program would. What you pay for is the room, the shared materials, and the things a co-op cannot make itself.',
+    'There is no staff to pay here: every lesson is taught by a parent. What you pay for is the room, the shared materials, and the things a co-op cannot make itself.',
   ],
   /* Figures are from the 2026-2027 Family Handbook. They are shown as approximate
      and confirmed at enrollment, per leadership's preference — update `note` and
@@ -108,13 +97,13 @@ export const tuition = {
       name: 'Background check',
       amount: '$25',
       unit: 'per adult, one time',
-      body: 'Every adult who serves at co-op is checked. A small cost and a plain kindness to every family here.',
+      body: 'Every adult who serves at co-op is checked. It helps keep every child safe.',
     },
     {
       name: 'Uniform shirt',
       amount: '$15 – $18',
       unit: 'per shirt',
-      body: 'A simple co-op t-shirt: $15 for a child’s, $18 for an adult’s. Worn on field days and for group photographs.',
+      body: 'A simple co-op t-shirt: $15 for a child’s, $18 for an adult’s. Worn every Wednesday.',
     },
   ],
   included: {
@@ -142,7 +131,7 @@ export const tuition = {
   help: {
     eyebrow: 'If cost is the obstacle',
     heading: 'Please ask.',
-    body: 'We would rather have your family here than have the fee. Gifts from other families quietly cover places every year, and no one is told whose. Write to the directors and it will be handled discreetly.',
+    body: 'We would rather have your family here than have the fee. Write to the directors and it will be handled discreetly.',
     cta: { label: 'Write to the directors', href: mailto('A question about tuition') },
   },
 };
@@ -150,8 +139,6 @@ export const tuition = {
 export const faq = {
   eyebrow: 'FAQ',
   heading: 'Questions we are asked.',
-  lead: 'And the plainest answers we can give.',
-  image: photo.driedGrass,
   /* DRAFT — answers marked below are reasoned from the handbook rather than quoted
      from it. Every one should be confirmed by leadership before it is relied on.
      The meeting times, location, ages, subjects and fees are handbook facts. */
@@ -165,7 +152,7 @@ export const faq = {
         },
         {
           q: 'What ages do you take?',
-          a: 'Birth through about eleven, in three groups: Nursery for two and under, Kinderleben for three to five, and Main Subjects for six to eleven. Siblings are welcome across all three.',
+          a: 'Birth through twelve, in three groups: Nursery for two and under, Kinderleben for three to five, and Main Subjects for six to twelve. Siblings are welcome across all three.',
         },
         {
           q: 'Do I stay for the day?',
@@ -173,7 +160,7 @@ export const faq = {
         },
         {
           q: 'Do I have to be a Charlotte Mason expert?',
-          a: 'Not at all. A good many of our families arrived curious rather than convinced. Come and see how it works in a real room; that teaches more than reading about it.',
+          a: 'Not at all. A good many of our families arrived curious rather than convinced. Visiting is the easiest way to see how it works.',
         },
       ],
     },
@@ -214,7 +201,7 @@ export const faq = {
   ],
   cta: {
     heading: 'Still wondering?',
-    body: 'Ask us directly. A real answer to your family’s actual question is worth more than any page we could write.',
+    body: 'Email us and one of the directors will write back.',
     primary: { label: 'Email the directors', href: mailto('A question about Abiding Way') },
   },
 };
@@ -223,7 +210,6 @@ export const calendar = {
   eyebrow: 'Calendar',
   heading: 'Dates for the year.',
   lead: `${school.meeting.day}, ${school.meeting.season}.`,
-  image: photo.mistyField,
   /* DRAFT — this is placeholder structure, not the real calendar. Nothing here is
      from the handbook. Replace every row with the actual 2026-2027 dates before
      families rely on it. The page shows a visible notice until this is done. */

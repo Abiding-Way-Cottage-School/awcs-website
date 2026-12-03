@@ -87,6 +87,25 @@ export default function HomePage() {
             reverse
           />
         </div>
+
+        {/* Who it's for: the ages we teach and the two forms they fall into. */}
+        <div className="container reveal">
+          <div className="forms">
+            <div className="forms__intro">
+              <span className="eyebrow">{home.forms.eyebrow}</span>
+              <h2>{home.forms.heading}</h2>
+              <p>{home.forms.body}</p>
+            </div>
+            <dl className="forms__list">
+              {home.forms.items.map((form) => (
+                <div key={form.name} className="forms__item">
+                  <dt>{form.name}</dt>
+                  <dd>{form.ages}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </div>
       </section>
 
       {/* ---- Three pillars ---- */}

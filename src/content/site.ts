@@ -51,27 +51,27 @@ export const atmosphereWords = ['Truth', 'Beauty', 'Goodness'];
 /** The six commitments, in the school's own words. */
 export const commitments = [
   {
-    name: 'Christ at the Center',
+    name: 'Christ at the center',
     body: 'We seek to know, love, and glorify God in all that we do.',
   },
   {
-    name: 'Living Ideas',
+    name: 'Living ideas',
     body: 'We offer children a feast of living books, meaningful ideas, and things worthy of their attention.',
   },
   {
-    name: 'Short Lessons',
+    name: 'Short lessons',
     body: 'We honor a child’s attention with lessons that are focused, purposeful, and appropriately brief.',
   },
   {
-    name: 'Beauty & Wonder',
+    name: 'Beauty & wonder',
     body: 'We surround children with beautiful things that awaken wonder and cultivate a lifelong love of learning.',
   },
   {
-    name: 'The Whole Child',
+    name: 'The whole child',
     body: 'We nurture mind, body, character, creativity, and a growing sense of responsibility.',
   },
   {
-    name: 'Mothers, Together',
+    name: 'Mothers, together',
     body: 'We share the work of educating our children, learning from one another and building a generous community.',
   },
 ];
@@ -132,7 +132,6 @@ export const nav: NavSection[] = [
       { label: "Who It's For", href: '/families/who-its-for/' },
       { label: 'Tuition & Fees', href: '/families/tuition/' },
       { label: 'FAQ', href: '/families/faq/' },
-      { label: 'Calendar', href: '/families/calendar/' },
     ],
   },
   {
@@ -146,10 +145,13 @@ export const nav: NavSection[] = [
   { label: 'Family Portal', href: '/portal/' },
 ];
 
-/** Photography. See docs/PHOTO-CREDITS.md — all Pexels, free for commercial use. */
+/** Photography. See docs/PHOTO-CREDITS.md for where each came from and where it is used. */
 export const photo = {
-  // Taken at the co-op on a school day: five of the homepage's slots, the
-  // Philosophy and A Day headers, and the Leadership page.
+  // The school's own photographs, taken at the co-op on a school day. With the
+  // directors' portrait and the children under the oaks, further down, these
+  // carry every public page.
+  twelfthNightLesson: '/photos/twelfth-night-lesson.jpg',
+  magnifyingGlass: '/photos/magnifying-glass.jpg',
   morningAssembly: '/photos/morning-assembly.jpg',
   childrenAtTable: '/photos/children-at-table.jpg',
   readingAloud: '/photos/reading-aloud.jpg',
@@ -159,7 +161,8 @@ export const photo = {
   firstStitch: '/photos/first-stitch.jpg',
   knittingYarn: '/photos/knitting-yarn.jpg',
 
-  // Supplied by the school and used in the most prominent slots.
+  // Earlier picks, mostly stock. Only the Psalms, the beach path, the directors'
+  // portrait and the children under the oaks are still on a page.
   handInHand: '/photos/hand-in-hand.jpg',
   watercolorSet: '/photos/watercolor-set.jpg',
   dancingCircle: '/photos/dancing-circle.jpg',
@@ -199,6 +202,10 @@ export const photoAlt: Record<string, string> = {
     'Three girls of the co-op at a long table set with pastels and notebooks, seen from behind in their navy “I am, I can, I ought, I will” shirts; one turns to smile at her neighbor.',
   [photo.readingAloud]:
     'One of the co-op’s teachers stands reading aloud from an open book, smiling, while three girls sit at a table in front of her with their notebooks.',
+  [photo.twelfthNightLesson]:
+    'One of the co-op’s mothers, seated in the navy Abiding Way shirt, holds up a chart of the characters in Twelfth Night and points to it, while three girls watch from their table, seen from behind.',
+  [photo.magnifyingGlass]:
+    'A boy in the co-op’s navy shirt, seen from above and behind, holds a red magnifying glass over a small rock on the table in front of him.',
   [photo.morningAssembly]:
     'Morning assembly: the children of the co-op seated on low benches, seen from behind, facing a mother who stands at the front with a toddler on her hip, while other mothers and little ones sit along the sides of the room.',
   [photo.writingAtTable]:

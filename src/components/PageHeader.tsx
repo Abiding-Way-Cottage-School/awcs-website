@@ -2,7 +2,15 @@ import Link from 'next/link';
 
 import Photo from '@/components/Photo';
 
-/** The opener on every interior page: breadcrumb, eyebrow, heading, lead, photo. */
+/**
+ * The opener on every interior page: breadcrumb, eyebrow, heading, lead, photo.
+ *
+ * The photograph is optional. Practical pages and the section landing pages
+ * open on their text alone, and the header closes up to a single column.
+ *
+ * Leave `eyebrow` out when the heading already is the page's name ("Our
+ * story."); the breadcrumb then shows the parent section by itself.
+ */
 export default function PageHeader({
   eyebrow,
   heading,
@@ -11,7 +19,7 @@ export default function PageHeader({
   imageShape = 'landscape',
   parent,
 }: {
-  eyebrow: string;
+  eyebrow?: string;
   heading: string;
   lead?: string;
   image?: string;
@@ -21,17 +29,27 @@ export default function PageHeader({
 }) {
   return (
     <header className="page-header">
-      <div className="container page-header__inner">
+      <div
+        className={
+          image
+            ? 'container page-header__inner'
+            : 'container page-header__inner page-header__inner--text'
+        }
+      >
         <div>
           {parent ? (
             <p className="breadcrumb">
               <Link href={parent.href}>{parent.label}</Link>
-              <span aria-hidden="true">·</span>
-              {eyebrow}
+              {eyebrow ? (
+                <>
+                  <span aria-hidden="true">·</span>
+                  {eyebrow}
+                </>
+              ) : null}
             </p>
-          ) : (
+          ) : eyebrow ? (
             <p className="eyebrow">{eyebrow}</p>
-          )}
+          ) : null}
           <h1>{heading}</h1>
           {lead ? <span className="lead">{lead}</span> : null}
         </div>

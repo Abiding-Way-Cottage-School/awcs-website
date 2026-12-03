@@ -16,7 +16,6 @@ export default function CommunityPage() {
         eyebrow={communityIndex.eyebrow}
         heading={communityIndex.heading}
         lead={communityIndex.lead}
-        image={communityIndex.image}
       />
       <section className="section">
         <div className="container reveal">

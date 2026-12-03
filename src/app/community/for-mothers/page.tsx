@@ -52,7 +52,7 @@ export default function ForMothersPage() {
             heading={forMothers.gives.heading}
             body={forMothers.gives.body}
             image={forMothers.gives.image}
-            imageShape="portrait"
+            imageShape="landscape"
             reverse
           />
         </div>

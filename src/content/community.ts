@@ -9,7 +9,7 @@ export const communityIndex = {
       name: 'The Abiding Way Experience',
       body: 'What sets a Wednesday here apart from a co-op with a curriculum and a schedule.',
       href: '/community/experience/',
-      image: photo.readingAloud,
+      image: photo.coloredPencils,
     },
     {
       name: 'A Day at Abiding Way',
@@ -32,59 +32,60 @@ export const communityIndex = {
   ],
 };
 
+/* The school's own wording, supplied by the directors in December 2026. Their
+   headings came in title case and are set in sentence case like the rest of
+   the site. */
 export const experience = {
   eyebrow: 'The Abiding Way experience',
-  heading: 'Quiet, ordered, and full of life.',
+  heading: 'A rich and joyful life together.',
   lead: 'There is a certain feeling when you walk into Abiding Way on a Wednesday.',
-  image: photo.readingAloud,
+  image: photo.coloredPencils,
   intro: [
-    'Children are gathered together, mothers are nearby, beautiful things are being shared, and everyone knows what comes next. There is a rhythm to the day, but there is also room to breathe.',
-    'Lessons are short and focused. Children have space to listen, think, wonder, and respond. And in between the lessons, there is plenty of childhood: friendship, conversation, movement, laughter, and time together.',
+    'Children are gathered together, mothers are nearby, beautiful things are being shared, and the day is full of conversation, discovery, and the ordinary joys of childhood. There is a rhythm to our time together, with room for wonder, friendship, and delight.',
   ],
   marks: [
     {
       name: 'More than classes',
       body: [
-        'Abiding Way is more than a collection of enrichment classes. The relationships between the lessons matter just as much.',
-        'Children know one another. Mothers know one another. We share meals, conversations, and the ordinary moments that turn a gathering into a community.',
+        'Abiding Way is about more than what happens in the classroom. The relationships we build and the life we share together are just as important.',
+        'Children know one another. Mothers know one another. We share meals, conversations, laughter, and the ordinary moments that turn a gathering into a community.',
         'Our hope is that children don’t simply attend Abiding Way. They feel that they belong here.',
       ],
     },
     {
       name: 'A generous feast',
       body: [
-        'We want children to encounter a rich and beautiful education.',
-        'They listen to poetry and music, study great works of art, hear Shakespeare, practice another language, make things with their hands, move their bodies, and encounter ideas worth remembering.',
-        'We want these things to inspire a lasting love for what is beautiful, true, and good.',
+        'We want children to encounter a rich feast of beautiful things.',
+        'Through literature, poetry, music, art, Shakespeare, foreign language, handicrafts, and more, children are invited to explore the world around them and grow in their appreciation of what is good, true, and beautiful.',
+        'These encounters are not simply subjects to be studied, but things to be enjoyed, appreciated, and carried with them long after the school day ends.',
       ],
     },
     {
       name: 'Learning with delight',
       body: [
         'We want children to genuinely enjoy being here.',
-        'There is room for curiosity, laughter, movement, friendship, and the simple delight of discovering something new. We want learning to be something children look forward to, not something that leaves childhood feeling hurried.',
+        'There is room for curiosity, laughter, movement, and the delight of discovering something new. Learning should awaken wonder and invite children into a lifelong love of what is good and beautiful.',
       ],
     },
     {
       name: 'Mothers are part of it',
       body: [
-        'Abiding Way is not a drop-off program.',
-        'Mothers remain part of their children’s education and part of the community itself. They teach, assist, care for younger children, share meals, encourage one another, and learn alongside their children.',
-        'We want mothers to leave feeling encouraged too, reminded that they aren’t walking this road alone.',
+        'Abiding Way is a community shaped by the presence and participation of mothers.',
+        'We learn alongside our children, share in their days, and contribute to the life of our community. Mothers teach, encourage, serve, and build relationships with one another as we seek to make this a meaningful part of our families’ homeschool journeys.',
       ],
     },
     {
       name: 'Christ at the center',
       body: [
         'Everything we do is rooted in Christ.',
-        'We want our children to grow in wisdom while learning to see the goodness of God’s creation with wonder and gratitude.',
+        'We desire for our children to grow in wisdom, learning to see the goodness of God’s creation with wonder and gratitude. Our days are shaped by the desire to glorify God in all things, cultivating hearts that delight in Him and His creation.',
       ],
     },
     {
       name: 'A breath of fresh air',
       body: [
-        'We want Abiding Way to feel like a breath of fresh air in the middle of the homeschool week.',
-        'A place to come, learn something beautiful, see friends, make something with your hands, sing, laugh, and return home refreshed.',
+        'We hope Abiding Way feels like a breath of fresh air in the middle of the homeschool week.',
+        'A place to gather, encounter beautiful things, enjoy friendship, create with our hands, sing, laugh, and return home refreshed.',
       ],
     },
   ],
@@ -93,7 +94,6 @@ export const experience = {
   },
   cta: {
     heading: 'Come experience Abiding Way.',
-    body: 'The best way to understand Abiding Way is to experience it for yourself.',
   },
 };
 

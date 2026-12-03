@@ -152,6 +152,7 @@ export const photo = {
   // carry every public page.
   twelfthNightLesson: '/photos/twelfth-night-lesson.jpg',
   magnifyingGlass: '/photos/magnifying-glass.jpg',
+  coloredPencils: '/photos/colored-pencils.jpg',
   morningAssembly: '/photos/morning-assembly.jpg',
   childrenAtTable: '/photos/children-at-table.jpg',
   readingAloud: '/photos/reading-aloud.jpg',
@@ -206,6 +207,8 @@ export const photoAlt: Record<string, string> = {
     'One of the co-op’s mothers, seated in the navy Abiding Way shirt, holds up a chart of the characters in Twelfth Night and points to it, while three girls watch from their table, seen from behind.',
   [photo.magnifyingGlass]:
     'A boy in the co-op’s navy shirt, seen from above and behind, holds a red magnifying glass over a small rock on the table in front of him.',
+  [photo.coloredPencils]:
+    'Two girls in the co-op’s navy shirts sit at a long table with their notebooks open. One smiles as she reaches for a colored pencil from a canvas roll, and two mothers stand behind them.',
   [photo.morningAssembly]:
     'Morning assembly: the children of the co-op seated on low benches, seen from behind, facing a mother who stands at the front with a toddler on her hip, while other mothers and little ones sit along the sides of the room.',
   [photo.writingAtTable]:

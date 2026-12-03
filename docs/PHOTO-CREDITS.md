@@ -1,6 +1,6 @@
 # Photography
 
-Eleven photographs were taken at the school and belong to it: the ten from
+Twelve photographs were taken at the school and belong to it: the eleven from
 1 December 2026 and `children-together.jpg`, the homepage hero before them
 (see "The school's own photographs" below). Seven further photographs were
 supplied by the school directly and their source is not recorded here (see
@@ -9,8 +9,8 @@ supplied by the school directly and their source is not recorded here (see
 the [Pexels License](https://www.pexels.com/license/): free to use, including
 commercially, with no attribution required and no permission needed.
 
-**Since 2 December 2026 the public pages use fourteen photographs and no
-Pexels stock**: the school's eleven, and three of the supplied ones
+**Since 2 December 2026 the public pages use no Pexels stock.** They draw
+fifteen photographs: the school's twelve, and three of the supplied ones
 (`lily-and-bethany.jpg`, `open-psalms.jpg` and `beach-path.jpg`). The stock
 files are still in `public/photos/` and still registered in
 `src/content/site.ts`, but nothing draws them; they can be deleted whenever
@@ -58,10 +58,11 @@ a public website is a higher bar than a family group, not a lower one.
 
 ### Taken at the co-op, 1 December 2026
 
-Ten photographs from a school day. Eight went onto the site on 2 December
+Eleven photographs from a school day. Eight went onto the site on 2 December
 2026; `twelfth-night-lesson.jpg` and `magnifying-glass.jpg` followed later the
-same day, when the stock photographs came off the public pages and these ten
-were spread across them. The files' metadata says they were shot on a Fujifilm
+same day, when the stock photographs came off the public pages and these were
+spread across them; `colored-pencils.jpg` came on 3 December with the
+directors' rewrite of The Abiding Way Experience. The files' metadata says they were shot on a Fujifilm
 X-T5 and exported from Lightroom; it does not name the photographer, which is
 worth recording here.
 
@@ -70,7 +71,7 @@ worth recording here.
 | File | Original in `/source-photos/` | Used for | Shows |
 | --- | --- | --- | --- |
 | children-at-table.jpg | F45B6F5A-DA75-492E-A201-0CA43D27A8A6.JPG (7365x4910) | Homepage hero; the Apply card on Join Us | Three girls at a table, from behind; **one face in profile** |
-| reading-aloud.jpg | 2E9C56AD-6E08-4ECD-893E-F7D7B798376A.jpeg (1491x2236) | Homepage Welcome; The Abiding Way Experience header and its card | A teacher reading aloud to three girls; **her face is fully visible, and one girl's partly** |
+| reading-aloud.jpg | 2E9C56AD-6E08-4ECD-893E-F7D7B798376A.jpeg (1491x2236) | Homepage Welcome (and, for a day, The Abiding Way Experience header and its card) | A teacher reading aloud to three girls; **her face is fully visible, and one girl's partly** |
 | writing-at-table.jpg | C160156C-6F6D-4399-B0D6-FF07176590E9.jpeg (1451x2176) | Homepage, "A living education"; Who It's For header and its card | Two boys writing in notebooks; the file shows part of each face, the homepage card's crop shows neither |
 | first-stitch.jpg | AB5AC4A6-C5AA-4B7D-BAD0-04119D9AB259.JPG (2117x1411) | Homepage, "A generous feast"; The Feast header and its card | A child's hands and a knitting needle |
 | knitting-yarn.jpg | 77497A9E-7F45-44FB-9FF0-BCDA6852B5C5.jpeg (2151x1434) | Homepage, "One day a week, unhurried"; the Tuition & Fees card on Families | Hands knitting |
@@ -80,16 +81,18 @@ worth recording here.
 | twelfth-night-lesson.jpg | original-DE0D7F3D-7A22-471C-8FB5-D41BFDAF999B.jpeg (2002x1335) | Homepage, "Mothers, together"; For Mothers header and its card | A mother holding up a chart of the characters in *Twelfth Night*, three girls watching from behind; **her face is in profile** |
 | magnifying-glass.jpg | DSCF1037.jpeg (2181x1454) | Our Philosophy photo band; the FAQ card on Families | A boy holding a magnifying glass over a small rock, from above and behind; an ear and the line of a cheek, no face |
 
-An eleventh original from the same day is in `/source-photos/` with no web
+| colored-pencils.jpg | DSCF0898.jpeg (1501x2252) | The Abiding Way Experience header and its card | Two girls at a table with their notebooks, one reaching for a colored pencil, two mothers standing behind; **both girls' faces are visible, one clearly, and in the full file one mother's from the eyes down** |
+
+A twelfth original from the same day is in `/source-photos/` with no web
 copy: `2A309AC5-05E1-4FFE-8F24-3DCA7D94818C.JPG`, two children at their
 notebooks beside a roll of colored pencils. It held the "a living education"
 slot briefly before `writing-at-table.jpg` was chosen instead.
 
 **These are real students, not licensed stock**, so what is said below about
-`children-together.jpg` applies to all ten: publishing them is the school's
+`children-together.jpg` applies to all eleven: publishing them is the school's
 call, and the usual condition is a photo release from the family of every child
 in the frame. Several now appear on more than one page, which does not change
-who is in them but does make them more prominent. It matters most for six of
+who is in them but does make them more prominent. It matters most for seven of
 them, which depart from the no-identifiable-faces rule the rest of the set
 follows:
 
@@ -107,10 +110,14 @@ follows:
 - In `twelfth-night-lesson.jpg` the girls are turned away, but the mother
   teaching is seen in profile and would be recognized by anyone who knows her,
   so her own agreement is needed.
+- `colored-pencils.jpg` opens a page on two girls: the nearer in profile behind
+  her fringe, the other smiling and plainly recognizable. The header and card
+  crop the two mothers standing behind them off at the shoulder, but the file
+  itself shows one mother's face from the eyes down.
 
 They are resized and re-encoded like everything else, with differences in size.
-`reading-aloud.jpg` and `writing-at-table.jpg` are 1491px and 1451px wide
-because their originals are. The hero
+`reading-aloud.jpg`, `writing-at-table.jpg` and `colored-pencils.jpg` are
+1491px, 1451px and 1501px wide because their originals are. The hero
 is 2400px wide rather than 1800px: it is a 3:2 photograph covering a frame that
 is nearly square on a laptop, so it is drawn about one and a half times as wide
 as its column, and at 1800px it was being scaled up on a high-density display.

@@ -57,7 +57,6 @@ export default function ExperiencePage() {
 
       <CtaBand
         heading={experience.cta.heading}
-        body={experience.cta.body}
         primary={{ label: 'Plan a visit', href: '/join/visit/' }}
         surface="linen"
       />

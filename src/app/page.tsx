@@ -47,14 +47,6 @@ export default function HomePage() {
 
               <p className="hero__lead">{home.hero.lead}</p>
 
-              <div className="hero__facts">
-                {home.hero.facts.map((line) => (
-                  <p key={line.join('|')}>
-                    <Dotted parts={line} />
-                  </p>
-                ))}
-              </div>
-
               <div className="hero__actions">
                 <Link className="btn btn-primary" href={home.hero.primary.href}>
                   {home.hero.primary.label}
@@ -66,12 +58,16 @@ export default function HomePage() {
             </div>
           </div>
 
+          {/* The photograph is 3:2 and covers a frame that is nearly square beside
+              the text, so it is drawn wider than its column: one and a half
+              times the frame's height, which tops out at 46rem. Asking for the
+              column's 52vw alone fetched a file too small and scaled it up. */}
           <div className="hero__photo">
             <Photo
               src={home.hero.image}
               shape="fill"
               preload
-              sizes="(min-width: 60rem) 52vw, 100vw"
+              sizes="(min-width: 60rem) max(52vw, 69rem), 100vw"
             />
           </div>
         </div>

@@ -589,10 +589,10 @@ ul {
   color: var(--text-heading);
 }
 
-/* A run of facts separated by dots — the hero's two lines, and the lead on the
-   day section. The dot is a trailing pseudo-element, as on .subject-list, so it
-   cannot be left stranded at the start of a wrapped line; the empty alt text
-   keeps screen readers from announcing it. */
+/* A run of facts separated by dots — the lead on the day section. The dot is a
+   trailing pseudo-element, as on .subject-list, so it cannot be left stranded
+   at the start of a wrapped line; the empty alt text keeps screen readers from
+   announcing it. */
 .dotted {
   display: inline-flex;
   flex-wrap: wrap;
@@ -606,22 +606,6 @@ ul {
 .dotted__item:not(:last-child)::after {
   content: '•' / '';
   margin-inline: 0.45em;
-}
-
-/* Two lines of facts under the lead: day, hours, place; ages, groups, who runs it. */
-.hero__facts {
-  margin-top: 1.75rem;
-  font-family: var(--font-body);
-  font-size: var(--fs-eyebrow);
-  font-weight: 500;
-  letter-spacing: var(--tracking-eyebrow);
-  text-transform: uppercase;
-  line-height: 2;
-  color: var(--accent);
-}
-
-.hero__facts p {
-  margin: 0;
 }
 
 .hero__actions {
@@ -640,8 +624,34 @@ ul {
   height: 100%;
 }
 
-/* 4:3 rather than 3:2 because the photograph is 4:3 and the children run the
-   full width of it — a shallower frame crops the ends of the line away. */
+/* The photograph is 3:2 with three children across it. A frame of 4:3 or wider
+   holds all three from a centred crop. Beside the text on a laptop the frame is
+   closer to square, and centring it there cuts through the child at each end —
+   so a square-ish frame is anchored left instead, which keeps two of them whole
+   and the smile between them. The frame is the container so the rule follows
+   its real shape, which depends on the viewport's height as well as its width.
+
+   A size container no longer takes any height from the image inside it, which
+   is what used to stop the frame growing wider than the photograph on a very
+   wide screen. The 3:2 ratio puts that back: it sets the least height the frame
+   asks for, and the grid still stretches it to the text column when that is
+   taller. The explicit justify-self is what keeps the ratio to that one job —
+   a grid item with a ratio otherwise takes its width from its stretched height
+   and overflows its column. */
+.hero__photo {
+  container-type: size;
+  aspect-ratio: 3 / 2;
+  justify-self: stretch;
+}
+
+@container (max-aspect-ratio: 11 / 10) {
+  .hero__photo img {
+    object-position: left center;
+  }
+}
+
+/* Stacked, 4:3 rather than the photograph's own 3:2: it is taller on a phone,
+   and the centred crop still holds all three children. */
 @media (max-width: 60rem) {
   .hero__photo {
     min-height: 0;

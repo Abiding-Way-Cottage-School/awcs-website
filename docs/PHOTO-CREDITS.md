@@ -1,7 +1,10 @@
 # Photography
 
-`children-together.jpg`, the homepage hero, was taken at the school and belongs
-to it. Five further photographs were supplied by the school directly and their
+Eight photographs were taken at the school and belong to it: the seven from
+1 December 2026, which hold the homepage hero, four more of its slots and a
+place on the Our Philosophy and Our Leadership pages, and
+`children-together.jpg`, the hero before them (see "The school's own
+photographs" below). Five further photographs were supplied by the school directly and their
 source is not recorded here (see "Supplied directly, source unrecorded" below).
 Every other photograph in `public/photos/` is from
 **[Pexels](https://www.pexels.com)** and is used under the
@@ -38,12 +41,62 @@ Before publishing any photograph of a child, get the parent's written permission
 The handbook's policy is that families post only photographs of their own children;
 a public website is a higher bar than a family group, not a lower one.
 
-## The school's own photograph
+## The school's own photographs
 
-`children-together.jpg` is the only photograph here of real people connected to
-the school: the children of the co-op in a line, arms around one another, in the
-"I am, I can, I ought, I will" shirts, under live oaks. It holds the homepage
-hero.
+### Taken at the co-op, 1 December 2026
+
+Seven photographs from a school day, which on 2 December 2026 replaced five of
+the homepage's images, the Our Philosophy header and the photograph on the Our
+Leadership page. The files' metadata says they were shot on a Fujifilm X-T5 and
+exported from Lightroom; it does not name the photographer, which is worth
+recording here.
+
+| File | Original in `/source-photos/` | Used for | Shows |
+| --- | --- | --- | --- |
+| children-at-table.jpg | F45B6F5A-DA75-492E-A201-0CA43D27A8A6.JPG (7365x4910) | Homepage hero | Three girls at a table, from behind; **one face in profile** |
+| reading-aloud.jpg | 2E9C56AD-6E08-4ECD-893E-F7D7B798376A.jpeg (1491x2236) | Homepage Welcome | A teacher reading aloud to three girls; **her face is fully visible, and one girl's partly** |
+| writing-at-table.jpg | C160156C-6F6D-4399-B0D6-FF07176590E9.jpeg (1451x2176) | Homepage, "a living education" | Two boys writing in notebooks; the file shows part of each face, the card's crop shows neither |
+| first-stitch.jpg | AB5AC4A6-C5AA-4B7D-BAD0-04119D9AB259.JPG (2117x1411) | Homepage, "a generous feast" | A child's hands and a knitting needle |
+| knitting-yarn.jpg | 77497A9E-7F45-44FB-9FF0-BCDA6852B5C5.jpeg (2151x1434) | Homepage, "One day a week, unhurried" | Hands knitting |
+| notebook-drawing.jpg | 1002DE43-CB0F-4866-B8C9-C183398EB5AC.JPG (2068x1379) | Our Philosophy header | A girl drawing in her notebook; **her face is fully visible** |
+| raised-hand.jpg | 5CA039AD-7FB2-44A1-B342-3D3C08470DAC.JPG (2219x1479) | Our Leadership, "A Community We Build Together" | The children on benches, from behind; **three mothers' faces visible, and two children in part-profile at the right edge** |
+
+An eighth original from the same day is in `/source-photos/` with no web copy:
+`2A309AC5-05E1-4FFE-8F24-3DCA7D94818C.JPG`, two children at their notebooks
+beside a roll of colored pencils. It held the "a living education" slot briefly
+before `writing-at-table.jpg` was chosen instead.
+
+**These are real students, not licensed stock**, so what is said below about
+`children-together.jpg` applies to all seven: publishing them is the school's
+call, and the usual condition is a photo release from the family of every child
+in the frame. It matters most for four of them, which depart from the
+no-identifiable-faces rule the rest of the set follows:
+
+- In the hero, the girl on the left has turned to her neighbor and her face is
+  plainly visible.
+- In `reading-aloud.jpg` the teacher faces the camera, so her own agreement is
+  needed as well, and the girl nearest her is seen in profile, looking down.
+- `notebook-drawing.jpg` is a close portrait of one girl, and it opens a page.
+- In `raised-hand.jpg` the children are turned away, but the mothers at the
+  front and side of the room are not.
+
+They are resized and re-encoded like everything else, with differences in size.
+`reading-aloud.jpg` and `writing-at-table.jpg` are 1491px and 1451px wide
+because their originals are. The hero
+is 2400px wide rather than 1800px: it is a 3:2 photograph covering a frame that
+is nearly square on a laptop, so it is drawn about one and a half times as wide
+as its column, and at 1800px it was being scaled up on a high-density display.
+
+The hero's crop changes with the shape of its frame — see the comment above
+`.hero__photo` in `src/styles/site.css`. A frame of 4:3 or wider shows all three
+girls; a squarer one is anchored left and shows the two on the left.
+
+### children-together.jpg
+
+`children-together.jpg` shows the children of the co-op in a line, arms around
+one another, in the "I am, I can, I ought, I will" shirts, under live oaks. It
+held the homepage hero until the photographs above replaced it, and is not used
+on any page at present.
 
 It follows the same no-identifiable-faces rule as the rest of the set — every
 child is turned away from the camera — but it differs from everything else here
@@ -72,20 +125,21 @@ text and content wiring do not need to change.
 
 | File | Origin | Used for |
 | --- | --- | --- |
-| children-together.jpg | The school's own photograph | Homepage hero |
+| children-together.jpg | The school's own photograph | Not in use (homepage hero until December 2026) |
 
 ## Supplied directly, source unrecorded
 
-These arrived as files from the school rather than as Pexels picks, and they now
-hold four of the homepage's most prominent slots. They are resized to 1800px and
-re-encoded like everything else; the originals are in the gitignored
+These arrived as files from the school rather than as Pexels picks. They held
+four of the homepage's most prominent slots; one still does, and the other three
+gave way to the school's own photographs in December 2026. They are resized to
+1800px and re-encoded like everything else; the originals are in the gitignored
 `/source-photos/`.
 
 | File | Used for | Note |
 | --- | --- | --- |
-| book-flowers.jpg | Homepage Welcome | Open book with daisies |
-| reading-in-grass.jpg | Homepage, "a living education" | Two children reading; **faces visible** |
-| knitting-child.jpg | Homepage, "One day a week, unhurried" | A child's hands at handwork |
+| book-flowers.jpg | Not in use (was homepage Welcome) | Open book with daisies |
+| reading-in-grass.jpg | Not in use (was homepage, "a living education") | Two children reading; **faces visible** |
+| knitting-child.jpg | Not in use (was homepage, "One day a week, unhurried") | A child's hands at handwork |
 | beach-path.jpg | Homepage Scripture band | Sand path through sea oats |
 
 **Their licensing is not established.** If they came from a stock library other
@@ -108,7 +162,7 @@ kept in `/source-photos/` at the repo root, which is gitignored and never deploy
 | File | Original | Used for |
 | --- | --- | --- |
 | hand-in-hand.jpg | pexels-alena-32974299 | Homepage hero, Visit Us |
-| watercolor-set.jpg | pexels-cottonbro-4709828 | The Feast, "a generous feast" |
+| watercolor-set.jpg | pexels-cottonbro-4709828 | The Feast |
 | dancing-circle.jpg | pexels-elly-fairytale-4834133 | Our Story, For Mothers |
 | arms-linked.jpg | pexels-mayaramombellifotografias-38816417 | Our Leadership, "mothers, together" |
 | child-studying.jpg | pexels-mikhail-nilov-8923543 | Who It's For, "a living education" |

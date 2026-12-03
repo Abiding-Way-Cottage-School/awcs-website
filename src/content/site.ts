@@ -148,6 +148,16 @@ export const nav: NavSection[] = [
 
 /** Photography. See docs/PHOTO-CREDITS.md — all Pexels, free for commercial use. */
 export const photo = {
+  // Taken at the co-op on a school day: five of the homepage's slots, the
+  // Philosophy header and the Leadership page.
+  childrenAtTable: '/photos/children-at-table.jpg',
+  readingAloud: '/photos/reading-aloud.jpg',
+  writingAtTable: '/photos/writing-at-table.jpg',
+  notebookDrawing: '/photos/notebook-drawing.jpg',
+  raisedHand: '/photos/raised-hand.jpg',
+  firstStitch: '/photos/first-stitch.jpg',
+  knittingYarn: '/photos/knitting-yarn.jpg',
+
   // Supplied by the school and used in the most prominent slots.
   handInHand: '/photos/hand-in-hand.jpg',
   watercolorSet: '/photos/watercolor-set.jpg',
@@ -184,6 +194,20 @@ export const photo = {
 
 /** Alt text, kept beside the paths so no image ships without a description. */
 export const photoAlt: Record<string, string> = {
+  [photo.childrenAtTable]:
+    'Three girls of the co-op at a long table set with pastels and notebooks, seen from behind in their navy “I am, I can, I ought, I will” shirts; one turns to smile at her neighbor.',
+  [photo.readingAloud]:
+    'One of the co-op’s teachers stands reading aloud from an open book, smiling, while three girls sit at a table in front of her with their notebooks.',
+  [photo.writingAtTable]:
+    'Two boys at a table writing and drawing in their notebooks, with a copy of The Trumpet of the Swan and a roll of pencils beside them.',
+  [photo.notebookDrawing]:
+    'A red-haired girl in the co-op’s navy shirt bent over her notebook, coloring the drawing above the lines she has written.',
+  [photo.raisedHand]:
+    'The children of the co-op seated together on benches, seen from behind in their “I am, I can, I ought, I will” shirts, one boy with his hand raised, as a mother leads from the front of the room.',
+  [photo.firstStitch]:
+    'A child’s hands holding a wooden knitting needle with a first loop of lavender yarn on it.',
+  [photo.knittingYarn]:
+    'Hands working blue-gray yarn onto a wooden knitting needle, the skein resting on the table beside them.',
   [photo.handInHand]: 'An adult hand holding a small child’s hand as they walk beside the water.',
   [photo.watercolorSet]: 'An open box of watercolors, brushes and a sheet of paper laid out on cloth.',
   [photo.dancingCircle]: 'Women dancing in a ring on the grass in a summer garden.',

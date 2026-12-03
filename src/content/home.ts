@@ -6,12 +6,7 @@ export const home = {
     // room for it, and it says what the co-op is to someone who has never heard
     // of Charlotte Mason. school.tagline still carries the page titles.
     lead: 'A Christ-centered Charlotte Mason enrichment community for homeschooling families.',
-    /** Two lines of facts under the sentence; each inner array is one line, joined with a dot. */
-    facts: [
-      [school.meeting.day, school.meeting.hours, school.city],
-      ['Ages 6–11', 'Kinderleben', 'Mother-led'],
-    ],
-    image: photo.childrenTogether,
+    image: photo.childrenAtTable,
     primary: { label: 'Visit us', href: '/join/visit/' },
     secondary: { label: 'Our philosophy', href: '/about/philosophy/' },
   },
@@ -24,7 +19,7 @@ export const home = {
       'Abiding Way Cottage School is a Christ-centered Charlotte Mason enrichment community for homeschooling families in Jacksonville. We meet one day each week to share the subjects that are especially rich when experienced together — Shakespeare read aloud in a room full of voices, a folk dance that needs more than one pair of feet, a painting looked at slowly and then described from memory.',
       'Every family participates. We teach, assist, and carry the day together, creating a small, beautiful community where children learn alongside one another and mothers don’t have to carry the work alone.',
     ],
-    image: photo.bookFlowers,
+    image: photo.readingAloud,
     link: { label: 'Read our story', href: '/about/story/' },
   },
 
@@ -38,14 +33,14 @@ export const home = {
         body: 'Whole books by authors who loved their subject, and narration instead of worksheets. The child does the work of knowing.',
         href: '/about/philosophy/',
         linkLabel: 'Our philosophy',
-        image: photo.readingInGrass,
+        image: photo.writingAtTable,
       },
       {
         name: 'A generous feast',
         body: 'A rich feast of living ideas through Shakespeare, poetry, literature, music, art, language, movement, and handicrafts.',
         href: '/community/the-feast/',
         linkLabel: 'The feast',
-        image: photo.watercolorSet,
+        image: photo.firstStitch,
       },
       {
         name: 'Mothers, together',
@@ -84,7 +79,7 @@ export const home = {
     ],
     after:
       'Each subject is approached through living ideas, beautiful materials, short lessons, and attentive participation.',
-    image: photo.knittingChild,
+    image: photo.knittingYarn,
     link: { label: 'See the full day', href: '/community/a-day/' },
   },
 

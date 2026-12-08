@@ -86,7 +86,7 @@ export const philosophy = {
       'Mason took for granted that the Holy Spirit is the supreme educator, and that every subject a child studies belongs to God already. We hold the same. Scripture is read for its own sake, not mined for lessons. Hymns are sung because they are true and beautiful.',
       'Families come to us from many churches. What we hold in common, and what we ask families to be glad about, is that Christ is at the center of the day rather than off to one side of it.',
     ],
-    image: photo.openPsalms,
+    image: photo.girlsEmbracing,
   },
 };
 

@@ -9,75 +9,125 @@ export const joinIndex = {
       name: 'Visit Us',
       body: 'Spend a Wednesday with us before you decide anything.',
       href: '/join/visit/',
-      image: photo.raisedHand,
+      image: photo.questionAtAssembly,
     },
     {
       name: 'Apply',
-      body: 'How enrollment works, from the interest form to registration.',
+      body: 'How enrollment works, from the first inquiry to registration.',
       href: '/join/apply/',
       image: photo.childrenAtTable,
     },
   ],
 };
 
+/* Both pages below carry the school's own wording, supplied by the directors
+   in December 2026, with their headings set in sentence case like the rest of
+   the site. Each closes on the school's email address, shown under the button
+   as they wrote it. */
 export const visit = {
   eyebrow: 'Visit us',
   heading: 'Spend a Wednesday with us.',
-  lead: 'Bring your children. Stay for the morning. Ask anything.',
-  image: photo.raisedHand,
+  lead: 'Bring your children. Stay for the morning. Get to know our community.',
+  image: photo.questionAtAssembly,
   intro: [
-    'The best way to understand a co-op is to stand in the middle of one. Reading about narration is not the same as watching a nine-year-old tell back a scene from Shakespeare without a note in front of her.',
-    'So we would rather you came and saw. Write to us with your family’s names and the ages of your children, and we will find a Wednesday that works.',
+    'The best way to understand the life of Abiding Way is to experience it firsthand. We welcome prospective families to join us for a Wednesday morning and see something of our shared days: the gathering, the lessons, the friendships, and the many ways mothers and children learn and grow together.',
+    'If you are interested in learning more about Abiding Way, we would love to hear from you.',
   ],
-  /* DRAFT — a sensible visit process, not taken from the handbook. Confirm the
-     steps, and whether visits are limited to particular weeks in the term. */
-  steps: [
-    { name: 'Write to us', body: 'Tell us a little about your family and the ages of your children. A sentence or two is plenty.' },
-    { name: 'We find a date', body: 'One of the directors will reply with a Wednesday that suits, and what to expect when you arrive.' },
-    { name: 'Come for the morning', body: 'Arrive at 9:30. Sit in on assembly and lessons. Eat lunch with the mothers.' },
-    { name: 'Take your time', body: 'There is no pressure to decide on the day. Go home, talk it over, and write again when you are ready.' },
-  ],
-  practical: {
-    eyebrow: 'On the day',
-    heading: 'What to expect.',
+  steps: {
+    heading: 'How to get started.',
     items: [
-      { name: 'Where', body: `${school.meeting.venue}, ${school.meeting.street}, ${school.meeting.cityStateZip}.`, href: school.meeting.mapUrl },
-      { name: 'When', body: `Arrive at ${school.meeting.start}; we begin with assembly and finish at ${school.meeting.end}` },
-      { name: 'Bring', body: 'A packed lunch for your family and a water bottle each. Nothing else is needed.' },
-      { name: 'Wear', body: 'Comfortable clothes and shoes you can move in. We go outside at lunch in most weather.' },
+      {
+        name: 'Get in touch',
+        body: 'Reach out to us and tell us a little about your family and the ages of your children. We will be happy to send you our family information packet.',
+      },
+      {
+        name: 'Review the information',
+        body: 'Our packet provides an overview of our philosophy, community life, expectations, and enrollment details. Take some time to read through it and consider whether Abiding Way may be a good fit for your family.',
+      },
+      {
+        name: 'Complete the interest form',
+        body: 'If you would like to take the next step, complete the interest form included with the information we send.',
+      },
+      {
+        name: 'Schedule a visit',
+        body: 'Once we receive your interest form, we will be in touch to arrange a Wednesday for your family to visit and experience a morning at Abiding Way.',
+      },
+    ],
+  },
+  practical: {
+    heading: 'What to expect.',
+    /** A line break in a body is kept on the page, so the address reads as three lines. */
+    items: [
+      {
+        name: 'Where',
+        body: `${school.meeting.venue}\n${school.meeting.street}\n${school.meeting.cityStateZip}`,
+        href: school.meeting.mapUrl,
+      },
+      {
+        name: 'When',
+        // school.meeting.end closes with the full stop of "p.m.", which ends the sentence.
+        body: `${school.meeting.day}, ${school.meeting.season}, from ${school.meeting.start} to ${school.meeting.end}`,
+      },
+      {
+        name: 'During your visit',
+        body: 'Join us for assembly, lessons, and time together. You are welcome to stay through lunch and spend time getting to know the mothers and children.',
+      },
+      {
+        name: 'What to bring',
+        body: 'A packed lunch for your family and water bottles. Comfortable clothing is recommended.',
+      },
     ],
   },
   cta: {
-    heading: 'Ask for a Wednesday.',
-    body: 'Tell us the ages of your children and roughly when you would like to come.',
-    primary: { label: 'Email the directors', href: mailto('We would like to visit') },
+    heading: 'We would love to hear from you.',
+    body: 'Taking the time to learn about a community and discern whether it is the right fit for your family is an important part of the process. We would be glad to begin that conversation with you.',
+    primary: { label: 'Begin with an inquiry', href: mailto('An inquiry about Abiding Way') },
   },
 };
 
 export const apply = {
   eyebrow: 'Apply',
-  heading: 'How a family joins.',
-  lead: 'We are now accepting interest forms for the 2027–2028 year.',
+  heading: 'Begin your journey with Abiding Way.',
+  lead: 'We are now welcoming interest for the 2027–2028 school year.',
   intro: [
-    'We keep the co-op small on purpose, so enrollment starts with a conversation. There are four steps.',
+    'We believe joining a community is about more than completing a form. It begins with getting to know one another, understanding what we share, and discerning whether Abiding Way is a good fit for your family.',
+    'Our enrollment process gives families time to learn about our community and experience a Wednesday before making a commitment.',
   ],
-  /* The process as the directors gave it in December 2026: interest form, visit,
-     interview, then registration, which opens in March. */
-  steps: [
-    { name: 'Fill out an interest form', body: 'Tell us about your family. We are accepting interest forms now for the 2027–2028 year.' },
-    { name: 'Visit', body: 'Come for a Wednesday morning and see the day for yourself.' },
-    { name: 'Interview', body: 'After your visit, we will arrange an interview with your family.' },
-    { name: 'Register', body: 'Registration opens in March.' },
-  ],
-  portalNote: {
-    eyebrow: 'Family portal',
-    heading: 'Once you are enrolled.',
-    body: 'Enrolled families use the Family Portal to sign the co-op’s forms, find the documents they need and keep track of fees. A director adds your email address once your place is confirmed; until then, everything happens by email, which works perfectly well.',
+  process: {
+    heading: 'The enrollment process.',
+    steps: [
+      {
+        name: 'Begin with an inquiry',
+        body: 'Reach out to us and tell us a little about your family and the ages of your children. We would love to hear from you.',
+      },
+      {
+        name: 'Receive the family information packet',
+        body: 'We will send you our information packet, which includes an overview of our philosophy, community life, family commitments, and enrollment details. We encourage you to take time to read through it and consider whether Abiding Way aligns with your family’s approach to home education.',
+      },
+      {
+        name: 'Complete the interest form',
+        body: 'If you would like to take the next step, complete the interest form provided with your information packet. This helps us get to know your family a little better.',
+      },
+      {
+        name: 'Visit Abiding Way',
+        body: 'After receiving your interest form, we will be in touch to arrange a Wednesday visit. You and your children will have an opportunity to experience our shared day, meet the mothers and children, and get a feel for the life of our community.',
+      },
+      {
+        name: 'Have a conversation with the directors',
+        body: 'Following your visit, we will arrange a conversation with your family. This gives us an opportunity to get to know one another better, answer any remaining questions, and discern whether Abiding Way is the right fit.',
+      },
+    ],
+  },
+  registration: {
+    heading: 'Registration & enrollment.',
+    body: [
+      'Registration for the 2027–2028 school year opens in March. Families invited to join Abiding Way will receive instructions to begin enrollment through the Family Portal.',
+      'The Family Portal is where invited families complete the enrollment process, submit required forms, review important documents, and access enrollment details and fees. A director will provide access and guidance for completing these steps.',
+    ],
   },
   cta: {
     heading: 'Ready to begin?',
-    body: 'Email the directors and we will send you the interest form for 2027–2028.',
-    primary: { label: 'Ask for the interest form', href: mailto('Interest form for 2027–2028') },
-    secondary: { label: 'Plan a visit', href: '/join/visit/' },
+    body: 'We would love to hear from your family. Reach out to the directors, and we will be happy to send you our Family Information Packet and help you take the first step.',
+    primary: { label: 'Email the directors', href: mailto('Family information packet') },
   },
 };

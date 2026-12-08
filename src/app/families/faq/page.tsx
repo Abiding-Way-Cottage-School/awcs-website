@@ -14,6 +14,7 @@ export default function FaqPage() {
       <PageHeader
         eyebrow="FAQ"
         heading={faq.heading}
+        lead={faq.lead}
         parent={{ label: 'Families', href: '/families/' }}
       />
 
@@ -26,7 +27,19 @@ export default function FaqPage() {
                 {group.items.map((item) => (
                   <details key={item.q} className="faq-item">
                     <summary>{item.q}</summary>
-                    <p className="faq-item__answer">{item.a}</p>
+                    <div className="faq-item__answer">
+                      {item.a.map((block) =>
+                        typeof block === 'string' ? (
+                          <p key={block.slice(0, 40)}>{block}</p>
+                        ) : (
+                          <ul key={block[0]} className="marker-list marker-list--prose">
+                            {block.map((line) => (
+                              <li key={line}>{line}</li>
+                            ))}
+                          </ul>
+                        ),
+                      )}
+                    </div>
                   </details>
                 ))}
               </div>

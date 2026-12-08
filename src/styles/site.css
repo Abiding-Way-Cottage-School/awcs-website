@@ -141,6 +141,14 @@ ul {
   margin-top: 1.25rem;
 }
 
+/* An address is read and copied, so it keeps its own case and ordinary type. */
+.cta__address {
+  font-size: var(--fs-small);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+  overflow-wrap: anywhere;
+}
+
 .prose {
   max-width: var(--measure);
 }
@@ -1274,6 +1282,16 @@ ul {
   line-height: 1.2;
 }
 
+/* Where the items are full sentences read as part of the text around them,
+   the list is set at body size and held to the same measure. */
+.marker-list--prose {
+  max-width: var(--measure);
+}
+
+.marker-list--prose > li {
+  font-size: var(--fs-body);
+}
+
 /* ---- Statement panel ---- */
 .statement {
   text-align: center;
@@ -1380,6 +1398,15 @@ ul {
 .faq-item__answer {
   padding-bottom: 1.5rem;
   max-width: var(--measure);
+}
+
+/* An answer may run to several paragraphs, or carry a list between two. */
+.faq-item__answer > * + * {
+  margin-top: 1rem;
+}
+
+.faq-item__answer > .marker-list {
+  margin-top: 0.5rem;
 }
 
 /* ---- Calendar ---- */

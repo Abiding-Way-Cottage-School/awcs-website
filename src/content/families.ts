@@ -3,17 +3,17 @@ import { mailto, photo, school } from './site';
 export const familiesIndex = {
   eyebrow: 'Families',
   heading: 'The practical questions.',
-  lead: 'Who the co-op is for, what it costs, when we meet, and everything else you are wondering.',
+  lead: 'Who the co-op is for, how enrollment works, when we meet, and everything else you are wondering.',
   cards: [
     {
       name: "Who It's For",
       body: 'The ages we teach and the families who tend to be at home here.',
       href: '/families/who-its-for/',
-      image: photo.writingAtTable,
+      image: photo.assemblyReading,
     },
     {
-      name: 'Tuition & Fees',
-      body: 'What enrollment costs and what it covers.',
+      name: 'Tuition & Enrollment',
+      body: 'How the community is sustained, and how to request our family information packet.',
       href: '/families/tuition/',
       image: photo.knittingYarn,
     },
@@ -26,183 +26,227 @@ export const familiesIndex = {
   ],
 };
 
+/* The school's own wording, supplied by the directors in December 2026. Their
+   headings came in title case and are set in sentence case like the rest of
+   the site. The header's lead is the opening sentence of their first
+   paragraph, and the introduction carries on from it. */
 export const whoItsFor = {
   eyebrow: "Who it's for",
-  heading: 'Birth through twelve, in three groups.',
-  lead: 'Younger children are cared for so their mothers can teach.',
-  image: photo.writingAtTable,
-  intro:
-    'We take children from birth through twelve, in three groups. Siblings are welcome across all of them — no mother has to choose between teaching a lesson and caring for her toddler.',
-  groups: [
-    {
-      name: 'Nursery',
-      range: '2 & under',
-      body: 'Warm, quiet care for the youngest, held close while the older children study. Staffed by mothers in rotation.',
-    },
-    {
-      name: 'Kinderleben',
-      range: '3 – 5',
-      body: 'The children’s life: songs, stories, handwork and a great deal of time outdoors. Nothing is rushed and nothing is formal. Mason would not have had them at lessons at all, and neither do we.',
-    },
-    {
-      name: 'Main Subjects',
-      range: '6 – 12',
-      body: 'The full feast — Shakespeare, poetry, picture study, composer study, handicrafts, drill and dance — all met with narration. Children are grouped in two forms: Form 1 for ages 6 to 9, and Form 2 for ages 10 to 12.',
-    },
+  heading: 'A place for the whole family.',
+  lead: 'Abiding Way welcomes homeschooling families with children from birth through twelve.',
+  image: photo.assemblyReading,
+  intro: [
+    'We believe the years of childhood are best nurtured in a community where siblings can grow alongside one another and mothers share in the work of education.',
+    'Our community makes room for children at every stage, from our youngest babies in the nursery to our older students in Form 2. Each group is thoughtfully arranged to provide an environment suited to the ages, needs, and development of the children.',
   ],
-  fit: {
-    eyebrow: 'Is this a good fit?',
-    heading: 'Families who are at home here.',
-    /* DRAFT — an honest characterisation, but review the tone with leadership.
-       The "not a fit" list is deliberately included: it saves everyone time. */
-    good: [
-      'You homeschool, and you want one day a week of things that are better done together.',
-      'You are drawn to Charlotte Mason, even if you are new to her and still working it out.',
-      'You are glad for Christ to be at the center of the day rather than off to one side.',
-      'You can be present on Wednesdays and take a real part in the work.',
+  /** The five age groups, youngest first. The FAQ's answer on ages is built from this list. */
+  groups: {
+    heading: 'Growing together.',
+    lead: 'Our children are welcomed into five age groups, each offering an experience suited to their season of childhood.',
+    items: [
+      {
+        name: 'Nursery',
+        ages: 'Birth–23 months',
+        body: 'Our youngest children are welcomed into a loving, attentive environment where they can be cared for while their mothers participate in the day. Nursing babies are welcome with their mothers, and nursery care is shared among participating mothers.',
+      },
+      {
+        name: 'Jr. Kinderleben',
+        ages: 'Ages 2–3',
+        body: 'Our youngest learners enjoy a gentle introduction to the rhythms of community life through songs, stories, simple handicrafts, imaginative play, and time outdoors. These early years are filled with wonder, exploration, and the cultivation of good habits.',
+      },
+      {
+        name: 'Kinderleben',
+        ages: 'Ages 4–5',
+        body: 'Through stories, songs, poetry, nature experiences, handicrafts, and purposeful play, children begin to develop a love for learning while growing in attention, independence, and good habits. Kinderleben offers a rich and joyful foundation for the years ahead.',
+      },
+      {
+        name: 'Form 1',
+        ages: 'Ages 6–9',
+        body: 'Children begin their formal studies through a generous feast of living books, literature, poetry, Shakespeare retellings, picture study, composer study, foreign language, handicrafts, and movement. Through narration and regular encounters with living ideas, children grow in knowledge, attention, and understanding.',
+      },
+      {
+        name: 'Form 2',
+        ages: 'Ages 10–12',
+        body: 'Older students continue their studies through increasingly rich encounters with literature, original Shakespeare plays, poetry, history, geography, art, music, foreign language, and practical arts. They are encouraged to deepen their understanding, strengthen their powers of narration, and engage thoughtfully with the ideas they encounter.',
+      },
     ],
-    less: [
-      'You are looking for childcare or a drop-off program. Every parent stays and serves.',
-      'You want a graded, tested, worksheet-driven curriculum. That is a fine choice, but it is not what we offer.',
-      'Wednesdays cannot work for your family this year. Consistency is most of what makes a co-op function.',
+    note: 'Jr. Kinderleben and Kinderleben are reserved for younger siblings of enrolled Form 1 and Form 2 students.',
+  },
+  atHome: {
+    heading: 'Families who feel at home here.',
+    body: [
+      'Abiding Way is for families who desire more than an additional day of instruction. It is for mothers who value the richness of a Charlotte Mason education, the fellowship of like-minded families, and the opportunity to cultivate a shared life centered on Christ.',
+    ],
+    listHeading: 'This may be a good fit for your family if…',
+    items: [
+      'You homeschool and desire a day of shared learning, fellowship, and meaningful experiences alongside other families.',
+      'You are drawn to Charlotte Mason’s philosophy of education and want to put its principles into practice.',
+      'You desire an education rooted in Christ, where faith is woven naturally into the life of the community.',
+      'You value living books, beautiful ideas, good habits, and the cultivation of a lifelong love of learning.',
+      'You want to be actively involved in your children’s education and are willing to contribute your gifts to the community.',
+      'You can commit to consistent Wednesday attendance and regular participation throughout the school year.',
+    ],
+  },
+  commitment: {
+    heading: 'A shared commitment.',
+    body: [
+      'Abiding Way is a mother-led community, and its life depends upon the willing participation of each family. Mothers are expected to attend our Wednesday gatherings, prepare for and fulfill their teaching or supporting responsibilities, participate in monthly Mother’s Meetings, and share in the practical work of caring for our children and gathering space.',
+      'We understand that family life brings occasional unforeseen circumstances, but consistent participation and a shared commitment to the community are essential.',
+    ],
+  },
+  rightFit: {
+    heading: 'Is Abiding Way the right fit?',
+    listHeading: 'Abiding Way may not be the right fit for families who:',
+    items: [
+      'Are looking for a drop-off program or childcare arrangement. Mothers remain present and actively participate in the life of the community.',
+      'Are looking for occasional enrichment activities rather than a consistent weekly commitment.',
+      'Are unable or unwilling to share in the teaching, preparation, and practical responsibilities of the community.',
+      'Are unable to participate in our monthly Mother’s Meetings.',
     ],
   },
   cta: {
-    heading: 'Not sure?',
-    body: 'The best way to find out is to visit. Come for a Wednesday morning.',
+    heading: 'Come and see.',
+    body: 'The best way to understand the life of Abiding Way is to experience it firsthand. We would love to welcome you for a visit, introduce you to our community, and share more about what we are cultivating together.',
     primary: { label: 'Plan a visit', href: '/join/visit/' },
   },
 };
 
+/* The directors' December 2026 wording. The page no longer lists figures: fees
+   and payment schedules are in the family information packet, which families
+   ask for by email. The heading is the page's own name, so the header carries
+   no eyebrow; its lead is the opening sentence of their first paragraph. */
 export const tuition = {
-  eyebrow: 'Tuition & fees',
-  heading: 'What it costs, and why.',
-  lead: 'A co-op is inexpensive because the parents do the work.',
-  intro: [
-    'There is no staff to pay here: every lesson is taught by a parent. What you pay for is the room, the shared materials, and the things a co-op cannot make itself.',
+  heading: 'Tuition & enrollment.',
+  lead: 'Abiding Way is sustained through the shared contributions and participation of its families.',
+  body: [
+    'We strive to keep enrollment accessible while providing the resources, materials, and gathering space needed to cultivate a rich and meaningful educational experience.',
+    'Our annual enrollment fee supports the shared life of the community, including our gathering space, educational resources, and materials.',
+    'For detailed information about tuition, payment schedules, enrollment expectations, and family commitments, we invite you to request our family information packet.',
   ],
-  /* Figures are from the 2026-2027 Family Handbook. They are shown as approximate
-     and confirmed at enrollment, per leadership's preference — update `note` and
-     the amounts here if the fee schedule changes. */
-  approximateNote:
-    'Figures below are approximate and are confirmed at enrollment. Please write to us if cost is the only thing standing between your family and a place here.',
-  fees: [
-    {
-      name: 'Enrollment',
-      amount: '$300',
-      unit: 'per family, per year',
-      body: 'Covers the room, shared books and materials, art and handicraft supplies, and the running of the co-op. One fee per family, however many children you bring.',
-    },
-    {
-      name: 'Background check',
-      amount: '$25',
-      unit: 'per adult, one time',
-      body: 'Every adult who serves at co-op is checked. It helps keep every child safe.',
-    },
-    {
-      name: 'Uniform shirt',
-      amount: '$15 – $18',
-      unit: 'per shirt',
-      body: 'A simple co-op t-shirt: $15 for a child’s, $18 for an adult’s. Worn every Wednesday.',
-    },
-  ],
-  included: {
-    eyebrow: 'What enrollment covers',
-    heading: 'Included in the fee.',
-    items: [
-      'Use of the room at Reach Church for the full year',
-      'Shared living books for the co-op shelf',
-      'Art, handicraft and nature study materials',
-      'Picture study prints and composer recordings',
-      'Nursery and Kinderleben care while you teach',
-    ],
-  },
-  notIncluded: {
-    eyebrow: 'Not included',
-    heading: 'What families provide.',
-    /* DRAFT — a reasonable list. Confirm with leadership before publishing. */
-    items: [
-      'Your own family’s home curriculum for the other four days',
-      'A packed lunch each Wednesday',
-      'A nature notebook and pencils',
-      'Occasional handicraft materials for a specific project',
-    ],
-  },
-  help: {
-    eyebrow: 'If cost is the obstacle',
-    heading: 'Please ask.',
-    body: 'We would rather have your family here than have the fee. Write to the directors and it will be handled discreetly.',
-    cta: { label: 'Write to the directors', href: mailto('A question about tuition') },
+  cta: {
+    body: 'We would be delighted to share more about Abiding Way and answer any questions you may have.',
+    primary: { label: 'Inquire about enrollment', href: mailto('An inquiry about enrollment') },
   },
 };
 
+/** An answer is a run of paragraphs; an array within it is set as a list. */
+export type FaqAnswer = (string | string[])[];
+
+/* The directors' December 2026 wording throughout. The meeting details and the
+   age groups are filled in from the school's facts and the Who It's For page,
+   so the three cannot drift apart. */
 export const faq = {
   eyebrow: 'FAQ',
-  heading: 'Questions we are asked.',
-  /* DRAFT — answers marked below are reasoned from the handbook rather than quoted
-     from it. Every one should be confirmed by leadership before it is relied on.
-     The meeting times, location, ages, subjects and fees are handbook facts. */
+  heading: 'Frequently asked questions.',
+  lead: 'A few things you may be wondering as you get to know Abiding Way.',
   groups: [
     {
       name: 'The basics',
       items: [
         {
           q: 'When and where do you meet?',
-          a: `${school.meeting.day}, ${school.meeting.season}. We begin with assembly at ${school.meeting.start} and finish at ${school.meeting.end} We meet at ${school.meeting.venue}, ${school.meeting.street}, ${school.meeting.cityStateZip}.`,
+          // school.meeting.end closes with the full stop of "p.m.", which ends the sentence.
+          a: [
+            `We gather on ${school.meeting.day}, ${school.meeting.season}, from ${school.meeting.start} to ${school.meeting.end} We meet at ${school.meeting.venue} in ${school.city}.`,
+          ],
         },
         {
-          q: 'What ages do you take?',
-          a: 'Birth through twelve, in three groups: Nursery for two and under, Kinderleben for three to five, and Main Subjects for six to twelve. Siblings are welcome across all three.',
+          q: 'What ages do you welcome?',
+          a: [
+            'Abiding Way welcomes children from birth through age twelve. Our children are grouped by age:',
+            whoItsFor.groups.items.map((group) => `${group.name}: ${group.ages}`),
+            whoItsFor.groups.note,
+          ],
         },
         {
-          q: 'Do I stay for the day?',
-          a: 'Yes. Abiding Way is a parent-participation co-op, not a drop-off program. Every family takes a role — teaching, assisting, nursery, or the practical work of the day.',
+          q: 'Do mothers stay for the day?',
+          a: [
+            'Yes. Abiding Way is a mother-led community, not a drop-off program. Mothers remain present and actively participate in the life of the community through teaching, assisting, caring for younger children, and sharing in the practical responsibilities of our gatherings.',
+          ],
         },
         {
-          q: 'Do I have to be a Charlotte Mason expert?',
-          a: 'Not at all. A good many of our families arrived curious rather than convinced. Visiting is the easiest way to see how it works.',
-        },
-      ],
-    },
-    {
-      name: 'Faith',
-      items: [
-        {
-          q: 'What do you believe?',
-          a: 'Abiding Way is Christ-centered. Scripture is read, hymns are sung, and every subject is treated as belonging to God already. Families come to us from many different churches.',
-        },
-        {
-          q: 'Do we have to attend a particular church?',
-          a: 'No. We ask that families are glad for Christ to be at the center of the day rather than off to one side of it, but we are not tied to one congregation.',
+          q: 'Can we visit before applying?',
+          a: [
+            'Absolutely! We encourage prospective families to visit on a Wednesday, meet our community, and experience a morning at Abiding Way before making a decision.',
+          ],
         },
       ],
     },
     {
-      name: 'Practicalities',
+      name: 'Philosophy & faith',
       items: [
         {
-          q: 'What does it cost?',
-          a: 'Roughly $300 per family for the year, plus a $25 background check for each adult and a uniform shirt at $15 to $18. Figures are approximate and confirmed at enrollment. If cost is the obstacle, please write to us.',
+          q: 'Do we need to follow Charlotte Mason’s philosophy at home?',
+          a: [
+            'Yes. Abiding Way is intended for families who are actively seeking to implement Charlotte Mason’s philosophy throughout their home education, not simply participate in a Charlotte Mason-inspired gathering once a week.',
+            'You do not need to be an expert or have years of experience, but we do ask that families have a genuine commitment to learning about and applying her principles in their homes. Our shared days are meant to complement and enrich the educational life already taking place within each family.',
+          ],
         },
         {
-          q: 'How do you communicate during the year?',
-          a: `Day to day communication happens through the ${school.communicationApp} app once a family has joined. Before that, email is the best way to reach us.`,
+          q: 'Is Abiding Way Christian?',
+          a: [
+            'Yes. Abiding Way is rooted in Christ, and our faith shapes the life of our community. We begin together with Scripture, prayer, hymns, and recitation, and seek to approach every subject with an understanding of God’s goodness and truth.',
+          ],
         },
         {
-          q: 'Can we join mid-year?',
-          a: 'Sometimes, depending on space and the point in the term. Write to the directors and ask — it costs nothing to find out.',
+          q: 'Do families need to attend a particular church?',
+          a: [
+            'No. Our families come from a variety of church backgrounds. We are not affiliated with a particular congregation, but we do ask that families are comfortable with Christ being at the center of our community and shared days together.',
+          ],
+        },
+      ],
+    },
+    {
+      name: 'Mothers & community',
+      items: [
+        {
+          q: 'What is expected of participating mothers?',
+          a: [
+            'Each mother has a meaningful part in the life of Abiding Way. Mothers share in teaching and classroom support, help care for younger children, prepare for their responsibilities, and participate in our monthly Mother’s Meetings. We believe the community is strongest when each family contributes willingly and consistently.',
+          ],
+        },
+        {
+          q: 'What is Mother Culture?',
+          a: [
+            'Mother Culture is the continued intellectual and spiritual nourishment of mothers alongside the work of raising and educating their children. At Abiding Way, we make room for mothers to continue learning, reading, discussing great ideas, and growing together through shared study and fellowship.',
+          ],
+        },
+        {
+          q: 'What if I have a baby or toddler?',
+          a: [
+            'We understand that many of our mothers are in seasons of caring for babies and young children. Babies under twelve months may remain with their mothers when appropriate, and nursing babies are welcome. Children twenty-three months and younger may also be cared for in our nursery. Our younger children’s groups provide a place for toddlers and preschoolers to enjoy their own age-appropriate experiences.',
+          ],
+        },
+      ],
+    },
+    {
+      name: 'Enrollment & practicalities',
+      items: [
+        {
+          q: 'What does enrollment cost?',
+          a: [
+            'We provide a family information packet with details about annual fees, payment schedules, and other enrollment expenses. Please contact us to request a copy.',
+          ],
+        },
+        {
+          q: 'Can families join during the school year?',
+          a: [
+            'Possibly. Midyear enrollment is considered individually based on available space, the timing of the request, and the needs of the community. We welcome you to reach out and inquire.',
+          ],
         },
         {
           q: 'What if my child has additional needs?',
-          a: 'Tell us about them. We are a small co-op run by parents, so we cannot promise specialist provision, but we would much rather have an honest conversation early than turn a family away by silence.',
+          a: [
+            'We welcome an honest conversation about your child’s individual needs, strengths, and circumstances. As a small, mother-led community, we have limitations in the support and accommodations we can provide. We want to understand your family’s needs and thoughtfully consider whether our environment would be a good fit.',
+          ],
         },
       ],
     },
-  ],
+  ] satisfies { name: string; items: { q: string; a: FaqAnswer }[] }[],
   cta: {
-    heading: 'Still wondering?',
-    body: 'Email us and one of the directors will write back.',
-    primary: { label: 'Email the directors', href: mailto('A question about Abiding Way') },
+    heading: 'Still have questions?',
+    body: 'We would love to hear from you. Whether you are just beginning to explore Charlotte Mason education or are looking for a community to share in your family’s homeschool journey, we are happy to connect.',
+    primary: { label: 'Inquire about Abiding Way', href: mailto('An inquiry about Abiding Way') },
   },
 };
 

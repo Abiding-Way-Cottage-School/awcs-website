@@ -12,13 +12,6 @@ Search the codebase for `DRAFT` to find every instance.
 | Where | File | What is needed |
 | --- | --- | --- |
 | **Calendar** | `src/content/families.ts` → `calendar` | Entirely placeholder. The page shows a visible warning banner until `isDraft` is set to `false`. Replace every row with the real 2026–2027 dates. |
-| **Mid-day schedule** | `src/content/community.ts` → `aDay.schedule` | The day opens with assembly at 9:30 and ends at 1:30; there is no separate arrival window. Both are handbook facts. The 10:00, 12:00 and 12:30 blocks are a reasonable reconstruction — check them. |
-| **What to bring** | `src/content/community.ts` → `aDay.bring` | A sensible list, not from the handbook. |
-| **Visit process** | `src/content/join.ts` → `visit.steps` | Invented but plausible. Confirm, and say whether visits are limited to particular weeks. |
-| **Application process** | `src/content/join.ts` → `apply.steps` | Invented but plausible. Confirm the real steps, the enrollment window, and whether there is a waiting list. |
-| **FAQ answers** | `src/content/families.ts` → `faq` | Times, location, ages, subjects and fees are handbook facts. The rest is reasoned rather than quoted — particularly the answers on mid-year joining and additional needs. |
-| **Not included in tuition** | `src/content/families.ts` → `tuition.notIncluded` | A reasonable list; confirm. |
-| **"May not be a fit" list** | `src/content/families.ts` → `whoItsFor.fit.less` | Deliberately honest and therefore worth a leadership read for tone. |
 
 ## Confirmed as published
 
@@ -26,15 +19,25 @@ These came from the 2026–2027 Family Handbook and are on the site as fact:
 
 - Meeting day, season, and the 9:30 / 1:30 times
 - Location: Reach Church, 4815-200 Executive Park Ct, Ste 200, Jacksonville, FL 32216
-- Age groups: Nursery (2 & under), Kinderleben (3–5), Main Subjects (6–11)
-- The full subject list
+- The subject list
 - The six commitments and the three atmosphere words
 - Email address and Venmo handle
 - Director names and roles
-- **Fees** — $300 per family, $25 background check, $15/$18 uniform shirts. Shown
-  as *approximate and confirmed at enrollment*, per leadership's instruction.
+
+## The directors' own wording
+
+In December 2026 the directors supplied the copy for The Abiding Way
+Experience, A Day at Abiding Way, The Feast, For Mothers, Who It's For,
+Tuition & Enrollment, the FAQ, Visit Us and Apply. Those pages carry it as
+given and are no longer drafts. It supersedes the handbook where the two
+differ: the age groups are now five (Nursery, birth–23 months; Jr.
+Kinderleben, 2–3; Kinderleben, 4–5; Form 1, 6–9; Form 2, 10–12).
 
 ## Deliberately withheld
+
+- **Fees.** The site listed the handbook's figures until December 2026. The
+  directors' copy takes them off: families ask for the family information
+  packet instead.
 
 - **Leadership phone numbers.** In the handbook, not on the site.
 - **Full policy detail.** The handbook is a family document; the site links families

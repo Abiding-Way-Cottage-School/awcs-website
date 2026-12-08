@@ -5,7 +5,7 @@ export const home = {
     // A sentence rather than school.tagline's small-caps label: the hero has the
     // room for it, and it says what the co-op is to someone who has never heard
     // of Charlotte Mason. school.tagline still carries the page titles.
-    lead: 'A Christ-centered Charlotte Mason enrichment community for homeschooling families.',
+    lead: 'A Christ-centered, mother-led Charlotte Mason community for homeschooling families.',
     image: photo.childrenAtTable,
     primary: { label: 'Visit us', href: '/join/visit/' },
     secondary: { label: 'Our philosophy', href: '/about/philosophy/' },
@@ -127,7 +127,8 @@ export type GivingMethod = {
 /**
  * Ways to give. Add an entry and every giving section renders it; no other file
  * needs to change. `available: false` renders a method as coming soon.
- * Card and recurring giving need a server — see docs/ROADMAP.md.
+ * Card and recurring giving are not offered and were taken off the page in
+ * December 2026; they would need a server — see docs/ROADMAP.md.
  */
 export const givingMethods: GivingMethod[] = [
   {
@@ -138,15 +139,6 @@ export const givingMethods: GivingMethod[] = [
     href: school.venmoUrl,
     cta: 'Give with Venmo',
     available: true,
-  },
-  {
-    id: 'card',
-    name: 'Card or bank transfer',
-    detail: 'Coming soon',
-    note: 'We are setting up online giving by card, including recurring monthly support.',
-    href: null,
-    cta: null,
-    available: false,
   },
   {
     id: 'other',

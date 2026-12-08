@@ -2,6 +2,7 @@ import CtaBand from '@/components/CtaBand';
 import PageHeader from '@/components/PageHeader';
 import SiteShell from '@/components/SiteShell';
 import { apply } from '@/content/join';
+import { school } from '@/content/site';
 
 export const metadata = { title: 'Apply', description: apply.lead };
 
@@ -23,8 +24,11 @@ export default function ApplyPage() {
             ))}
           </div>
 
-          <ul className="ruled-list numbered reveal" style={{ marginTop: 'clamp(2rem, 4vw, 3rem)' }}>
-            {apply.steps.map((step) => (
+          <h2 className="reveal" style={{ marginTop: 'clamp(3rem, 6vw, 4.5rem)' }}>
+            {apply.process.heading}
+          </h2>
+          <ul className="ruled-list numbered reveal" style={{ marginTop: '1.5rem' }}>
+            {apply.process.steps.map((step) => (
               <li key={step.name}>
                 <p className="item-title">{step.name}</p>
                 <p className="item-body">{step.body}</p>
@@ -36,11 +40,12 @@ export default function ApplyPage() {
 
       <section className="section-tight surface-alt">
         <div className="container container--narrow panel panel--outline reveal">
-          <span className="eyebrow">{apply.portalNote.eyebrow}</span>
-          <h2 style={{ marginTop: '1rem' }}>{apply.portalNote.heading}</h2>
-          <p className="prose" style={{ marginTop: '1rem' }}>
-            {apply.portalNote.body}
-          </p>
+          <h2>{apply.registration.heading}</h2>
+          <div className="prose" style={{ marginTop: '1rem' }}>
+            {apply.registration.body.map((p) => (
+              <p key={p.slice(0, 40)}>{p}</p>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -48,7 +53,7 @@ export default function ApplyPage() {
         heading={apply.cta.heading}
         body={apply.cta.body}
         primary={apply.cta.primary}
-        secondary={apply.cta.secondary}
+        address={school.email}
         surface="linen"
       />
     </SiteShell>

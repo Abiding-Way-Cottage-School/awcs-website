@@ -214,7 +214,7 @@ export default function HomePage() {
             <p className="give-compact__closing">{home.give.closing}</p>
           </div>
 
-          <div className="cards cards--3 reveal" style={{ marginTop: '2rem' }}>
+          <div className="cards cards--2 reveal" style={{ marginTop: '2rem' }}>
             {givingMethods.map((method) => (
               <div
                 key={method.id}

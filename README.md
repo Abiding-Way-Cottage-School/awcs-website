@@ -42,7 +42,7 @@ to read JSX to change a sentence.
 | `home.ts` | The homepage, and the list of ways to give |
 | `about.ts` | Our Philosophy, Our Story, Our Leadership |
 | `community.ts` | The Experience, A Day, The Feast, For Mothers |
-| `families.ts` | Who It's For, Tuition & Fees, FAQ, Calendar |
+| `families.ts` | Who It's For, Tuition & Enrollment, FAQ, Calendar |
 | `join.ts` | Visit Us and Apply |
 | `portal.ts` | The Family Portal's chrome and its sign-in pages |
 

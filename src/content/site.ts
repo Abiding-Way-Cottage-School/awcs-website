@@ -130,7 +130,7 @@ export const nav: NavSection[] = [
     href: '/families/',
     children: [
       { label: "Who It's For", href: '/families/who-its-for/' },
-      { label: 'Tuition & Fees', href: '/families/tuition/' },
+      { label: 'Tuition & Enrollment', href: '/families/tuition/' },
       { label: 'FAQ', href: '/families/faq/' },
     ],
   },
@@ -164,9 +164,12 @@ export const photo = {
   castingOn: '/photos/casting-on.jpg',
   chalkboardLesson: '/photos/chalkboard-lesson.jpg',
   motherListening: '/photos/mother-listening.jpg',
+  assemblyReading: '/photos/assembly-reading.jpg',
+  girlsEmbracing: '/photos/girls-embracing.jpg',
+  questionAtAssembly: '/photos/question-at-assembly.jpg',
 
-  // Earlier picks, mostly stock. Only the Psalms, the beach path, the directors'
-  // portrait and the children under the oaks are still on a page.
+  // Earlier picks, mostly stock. Only the beach path, the directors' portrait
+  // and the children under the oaks are still on a page.
   handInHand: '/photos/hand-in-hand.jpg',
   watercolorSet: '/photos/watercolor-set.jpg',
   dancingCircle: '/photos/dancing-circle.jpg',
@@ -230,6 +233,12 @@ export const photoAlt: Record<string, string> = {
     'One of the co-op’s mothers, in the navy Abiding Way shirt, stands laughing in front of a chalkboard as she leads a lesson, while two girls at a table in front of her, seen from behind, join in the motions.',
   [photo.motherListening]:
     'One of the co-op’s mothers sits at a table among the children, a coffee mug beside her, listening to the lesson with them; a girl with a white bow in her hair reads next to her, seen from behind.',
+  [photo.assemblyReading]:
+    'One of the co-op’s mothers, in the navy Abiding Way shirt, stands at the front of the room reading from a sheet of paper, while three girls sit on a bench in front of her, seen from behind in their “I am, I can, I ought, I will” shirts; a small Christmas tree stands beside her.',
+  [photo.girlsEmbracing]:
+    'Two girls in the co-op’s navy shirts sit side by side at their table, seen from behind, one with her arm around the other’s shoulders in a hug.',
+  [photo.questionAtAssembly]:
+    'Three girls sit on a carpeted bench, seen from behind in their “I am, I can, I ought, I will” shirts, one with her hand raised high, while a mother stands at the front of the room beside a whiteboard and a toddler walks past.',
   [photo.handInHand]: 'An adult hand holding a small child’s hand as they walk beside the water.',
   [photo.watercolorSet]: 'An open box of watercolors, brushes and a sheet of paper laid out on cloth.',
   [photo.dancingCircle]: 'Women dancing in a ring on the grass in a summer garden.',

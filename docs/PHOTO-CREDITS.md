@@ -1,6 +1,6 @@
 # Photography
 
-Eighteen photographs were taken at the school and belong to it: the seventeen from
+Nineteen photographs were taken at the school and belong to it: the eighteen from
 1 December 2026 and `children-together.jpg`, the homepage hero before them
 (see "The school's own photographs" below). Seven further photographs were
 supplied by the school directly and their source is not recorded here (see
@@ -10,8 +10,10 @@ the [Pexels License](https://www.pexels.com/license/): free to use, including
 commercially, with no attribution required and no permission needed.
 
 **Since 2 December 2026 the public pages use no Pexels stock.** They draw
-twenty photographs: the school's eighteen, and two of the supplied ones
-(`lily-and-bethany.jpg` and `beach-path.jpg`). The stock
+twenty photographs: the eighteen from 1 December, and two of the supplied ones
+(`lily-and-bethany.jpg` and `beach-path.jpg`). `children-together.jpg` came
+off the pages on 8 December, when one of the eighteen took its place at the
+top of Our Story. The stock
 files are still in `public/photos/` and still registered in
 `src/content/site.ts`, but nothing draws them; they can be deleted whenever
 the school is sure it will not go back.
@@ -58,7 +60,7 @@ a public website is a higher bar than a family group, not a lower one.
 
 ### Taken at the co-op, 1 December 2026
 
-Seventeen photographs from a school day. Eight went onto the site on 2 December
+Eighteen photographs from a school day. Eight went onto the site on 2 December
 2026; `twelfth-night-lesson.jpg` and `magnifying-glass.jpg` followed later the
 same day, when the stock photographs came off the public pages and these were
 spread across them; `colored-pencils.jpg` came on 3 December with the
@@ -66,7 +68,8 @@ directors' rewrite of The Abiding Way Experience; `casting-on.jpg`,
 `chalkboard-lesson.jpg` and `mother-listening.jpg` came on 8 December with
 their rewrites of The Feast and For Mothers, and `assembly-reading.jpg`,
 `girls-embracing.jpg` and `question-at-assembly.jpg` later the same day with
-their rewrites of Who It's For and Visit Us. The files' metadata says they were shot on a Fujifilm
+their rewrites of Who It's For and Visit Us, and `chalkboard-wall.jpg` after
+those, for the top of Our Story. The files' metadata says they were shot on a Fujifilm
 X-T5 and exported from Lightroom; it does not name the photographer, which is
 worth recording here.
 
@@ -92,6 +95,7 @@ worth recording here.
 | assembly-reading.jpg | DSCF1242.jpeg (1536x2304) | Who It's For header and its card | A mother reading from a sheet of paper at the front of the room, three girls on a bench seen from behind; **her face is visible, looking down at the page** |
 | girls-embracing.jpg | DSCF1064.jpeg (1536x2304), **cropped** to its lower 1536x1920 | Our Philosophy, "Faith runs through the whole day." | Two girls at their table, from behind, one with her arm around the other; no face in the published crop |
 | question-at-assembly.jpg | DSCF0852.jpeg (1463x2195) | Visit Us header and its card | Three girls on a bench from behind, one with her hand up, a mother at the front and a toddler walking past; **the mother's face is visible, the toddler's partly, and the girl on the right is in profile** |
+| chalkboard-wall.jpg | DSCF1103.jpeg (2304x1536) | Our Story header and its card | Five children standing in a row along a chalkboard wall, a mother with a book in her hand seen from behind, a girl leaning on a table in the foreground; **all five children's faces are visible and plainly recognizable, a boy in a hood is in profile at the left edge of the file, and the mother's cheek and glasses show** |
 
 One more original from the same day is in `/source-photos/` with no web
 copy: `2A309AC5-05E1-4FFE-8F24-3DCA7D94818C.JPG`, two children at their
@@ -99,10 +103,10 @@ notebooks beside a roll of colored pencils. It held the "a living education"
 slot briefly before `writing-at-table.jpg` was chosen instead.
 
 **These are real students, not licensed stock**, so what is said below about
-`children-together.jpg` applies to all seventeen: publishing them is the school's
+`children-together.jpg` applies to all eighteen: publishing them is the school's
 call, and the usual condition is a photo release from the family of every child
 in the frame. Several now appear on more than one page, which does not change
-who is in them but does make them more prominent. It matters most for eleven of
+who is in them but does make them more prominent. It matters most for twelve of
 them, which depart from the no-identifiable-faces rule the rest of the set
 follows:
 
@@ -138,6 +142,15 @@ follows:
   recognizable at a distance, a toddler walking past is seen in part-profile,
   and the girl seated on the right has turned her head, so her face is in
   profile.
+- `chalkboard-wall.jpg` shows more children's faces than any other photograph
+  on the site, and it opens a page. Five children stand in a row along the
+  chalkboard, none posed for the camera but every one of them recognizable:
+  a boy in a cap, three girls, and a taller red-haired girl at the right. A
+  boy in a hooded sweatshirt sits at the left edge in profile; the header and
+  card crop him out on most screens, but he is in the file. The mother and the
+  girl in the foreground have their backs to the camera, though the mother's
+  cheek and glasses show. The faces are the picture, so there is no crop that
+  would leave them out, as there was for `girls-embracing.jpg`.
 
 `girls-embracing.jpg` is the one photograph here that is not the whole frame.
 The original shows a third girl facing the camera in the top right corner,
@@ -163,8 +176,9 @@ girls; a squarer one is anchored left and shows the two on the left.
 
 `children-together.jpg` shows the children of the co-op in a line, arms around
 one another, in the "I am, I can, I ought, I will" shirts, under live oaks. It
-held the homepage hero until the photographs above replaced it, and now opens
-the Our Story page and that page's card on About.
+held the homepage hero until the photographs above replaced it, then opened
+the Our Story page and that page's card on About until 8 December 2026, when
+`chalkboard-wall.jpg` took that place. It is not on a page now.
 
 It follows the same no-identifiable-faces rule as the rest of the set — every
 child is turned away from the camera — but it differs from everything else here
@@ -193,7 +207,7 @@ text and content wiring do not need to change.
 
 | File | Origin | Used for |
 | --- | --- | --- |
-| children-together.jpg | The school's own photograph | Our Story header and its card on About (homepage hero until December 2026) |
+| children-together.jpg | The school's own photograph | Not in use (was the homepage hero until 2 December 2026, then the Our Story header and its card on About until 8 December) |
 
 ## Supplied directly, source unrecorded
 

@@ -15,7 +15,7 @@ export const aboutIndex = {
       name: 'Our Story',
       body: 'How two mothers and a nature group became a cottage school.',
       href: '/about/story/',
-      image: photo.childrenTogether,
+      image: photo.chalkboardWall,
     },
     {
       name: 'Our Leadership',
@@ -94,7 +94,7 @@ export const story = {
   eyebrow: 'Our story',
   heading: 'Our story.',
   lead: 'It began with two mothers, a shared love of home education, and a vision for something beautiful.',
-  image: photo.childrenTogether,
+  image: photo.chalkboardWall,
   opening: [
     'Long before there was Abiding Way, there was friendship.',
     'Bethany and I first became friends as teenagers and young adults. Years later, after we had both become mothers, we reconnected and found ourselves walking through many of the same seasons of motherhood and home education together.',

@@ -148,8 +148,7 @@ export const nav: NavSection[] = [
 /** Photography. See docs/PHOTO-CREDITS.md for where each came from and where it is used. */
 export const photo = {
   // The school's own photographs, taken at the co-op on a school day. With the
-  // directors' portrait and the children under the oaks, further down, these
-  // carry every public page.
+  // directors' portrait, further down, these carry every public page.
   twelfthNightLesson: '/photos/twelfth-night-lesson.jpg',
   magnifyingGlass: '/photos/magnifying-glass.jpg',
   coloredPencils: '/photos/colored-pencils.jpg',
@@ -167,9 +166,10 @@ export const photo = {
   assemblyReading: '/photos/assembly-reading.jpg',
   girlsEmbracing: '/photos/girls-embracing.jpg',
   questionAtAssembly: '/photos/question-at-assembly.jpg',
+  chalkboardWall: '/photos/chalkboard-wall.jpg',
 
-  // Earlier picks, mostly stock. Only the beach path, the directors' portrait
-  // and the children under the oaks are still on a page.
+  // Earlier picks, mostly stock. Only the beach path and the directors'
+  // portrait are still on a page.
   handInHand: '/photos/hand-in-hand.jpg',
   watercolorSet: '/photos/watercolor-set.jpg',
   dancingCircle: '/photos/dancing-circle.jpg',
@@ -239,6 +239,8 @@ export const photoAlt: Record<string, string> = {
     'Two girls in the co-op’s navy shirts sit side by side at their table, seen from behind, one with her arm around the other’s shoulders in a hug.',
   [photo.questionAtAssembly]:
     'Three girls sit on a carpeted bench, seen from behind in their “I am, I can, I ought, I will” shirts, one with her hand raised high, while a mother stands at the front of the room beside a whiteboard and a toddler walks past.',
+  [photo.chalkboardWall]:
+    'Five children in the co-op’s navy Abiding Way shirts stand in a row along a chalkboard wall, listening to a mother who stands with a book in her hand, seen from behind; a portrait rests on a chair between them, and a girl leans on a table in the foreground to watch.',
   [photo.handInHand]: 'An adult hand holding a small child’s hand as they walk beside the water.',
   [photo.watercolorSet]: 'An open box of watercolors, brushes and a sheet of paper laid out on cloth.',
   [photo.dancingCircle]: 'Women dancing in a ring on the grass in a summer garden.',

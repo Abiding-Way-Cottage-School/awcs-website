@@ -606,6 +606,42 @@ button.portal-nav__link {
   white-space: pre-line;
 }
 
+/* The statement a family confirms above the signature box. */
+.portal-statement {
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--border);
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
+}
+
+.portal-statement ul {
+  list-style: disc;
+  display: grid;
+  gap: 0.5rem;
+  margin: 0.75rem 0 0;
+  padding-left: 1.1rem;
+}
+
+/* A hint under a checkbox, set in from the box to sit under its sentence. */
+.portal-field__hint--check {
+  margin-top: 0.35rem;
+  padding-left: 1.75rem;
+}
+
+/* Two links at the end of a task row: read it, save it. */
+.portal-task__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+/* Two quiet buttons stacked in a table cell. */
+.portal-row-actions {
+  display: grid;
+  gap: 0.5rem;
+  justify-items: start;
+}
+
 /* The "are you sure?" panel before deleting something. */
 .portal-confirm {
   max-width: 36rem;

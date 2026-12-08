@@ -1,13 +1,16 @@
-import { removeAssignment } from '@/app/admin/forms/actions';
+import { remindAssignment, removeAssignment } from '@/app/admin/forms/actions';
 import { adminFormPage } from '@/content/portal-forms';
 import type { AssignmentSummary } from '@/lib/dal/forms';
 import { formatDate, formatDateTime, formatDueDate } from '@/lib/format';
 
 import ConfirmButton from './ConfirmButton';
+import { signedCopyHref } from './links';
 
 /**
- * Who has the form and who has signed. An unsigned copy can be taken back;
- * a signed one is a record and has no button.
+ * Who has the form and who has signed. A signed copy is a record: it can be
+ * downloaded and cannot be removed. An unsigned one can be taken back, and
+ * while it is still the current version the family can be emailed a
+ * reminder about it.
  */
 export default function SignaturesTable({
   formId,
@@ -58,7 +61,15 @@ export default function SignaturesTable({
                   ) : null}
                 </td>
                 <td>{a.formVersion}</td>
-                <td>{formatDate(a.assignedAt)}</td>
+                <td>
+                  {formatDate(a.assignedAt)}
+                  <br />
+                  <span className="portal-field__hint">
+                    {a.notifiedAt
+                      ? adminFormPage.emailed(formatDate(a.notifiedAt))
+                      : adminFormPage.notEmailed}
+                  </span>
+                </td>
                 <td>{formatDueDate(a.dueAt)}</td>
                 <td>
                   <span className={muted ? 'portal-pill portal-pill--muted' : 'portal-pill'}>
@@ -83,13 +94,27 @@ export default function SignaturesTable({
                   )}
                 </td>
                 <td>
-                  {a.signedAt ? null : (
-                    <ConfirmButton
-                      action={removeAssignment.bind(null, formId, a.id)}
-                      label={adminFormPage.remove}
-                      question={adminFormPage.removeConfirm}
-                      size="small"
-                    />
+                  {a.signedAt ? (
+                    <a href={signedCopyHref(a.id)} className="link-more" download>
+                      {adminFormPage.download}
+                    </a>
+                  ) : (
+                    <div className="portal-row-actions">
+                      {a.current ? (
+                        <ConfirmButton
+                          action={remindAssignment.bind(null, formId, a.id)}
+                          label={adminFormPage.remind}
+                          question={adminFormPage.remindConfirm}
+                          size="small"
+                        />
+                      ) : null}
+                      <ConfirmButton
+                        action={removeAssignment.bind(null, formId, a.id)}
+                        label={adminFormPage.remove}
+                        question={adminFormPage.removeConfirm}
+                        size="small"
+                      />
+                    </div>
                   )}
                 </td>
               </tr>

@@ -2,12 +2,17 @@
 
 import { useActionState } from 'react';
 
-import { familyFormPage } from '@/content/portal-forms';
+import { familyFormPage, signatureStatement } from '@/content/portal-forms';
 import type { ActionResult } from '@/lib/action-result';
 
 type Action = (previous: ActionResult | undefined, formData: FormData) => Promise<ActionResult>;
 
-/** Typed name, one checkbox, one button. The action is bound to the assignment. */
+/**
+ * What makes a typed name a signature: a plain notice that this is one, the
+ * statement the signer confirms, a box to confirm it, the name, the button.
+ * The action is bound to the assignment, and stores the statement from the
+ * server's own copy of it rather than from anything sent here.
+ */
 export default function SignForm({ action }: { action: Action }) {
   const [state, formAction, pending] = useActionState<ActionResult | undefined, FormData>(
     action,
@@ -18,6 +23,34 @@ export default function SignForm({ action }: { action: Action }) {
 
   return (
     <form action={formAction} className="portal-form">
+      <p className="portal-measure">{familyFormPage.esign}</p>
+
+      <div className="portal-statement" id="sign-statement">
+        <p>{signatureStatement.intro}</p>
+        <ul>
+          {signatureStatement.items.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="portal-field portal-field--check">
+        <input
+          id="agree"
+          name="agree"
+          type="checkbox"
+          required
+          aria-invalid={errors.agree ? true : undefined}
+          aria-describedby={errors.agree ? 'sign-statement agree-error' : 'sign-statement'}
+        />
+        <label htmlFor="agree">{familyFormPage.agreeLabel}</label>
+      </div>
+      {errors.agree ? (
+        <p id="agree-error" className="portal-field__error" role="alert">
+          {errors.agree[0]}
+        </p>
+      ) : null}
+
       <div className="portal-field">
         <label htmlFor="signerName">{familyFormPage.nameLabel}</label>
         <input
@@ -41,23 +74,6 @@ export default function SignForm({ action }: { action: Action }) {
         )}
       </div>
 
-      <div className="portal-field portal-field--check">
-        <input
-          id="agree"
-          name="agree"
-          type="checkbox"
-          required
-          aria-invalid={errors.agree ? true : undefined}
-          aria-describedby={errors.agree ? 'agree-error' : undefined}
-        />
-        <label htmlFor="agree">{familyFormPage.agreeLabel}</label>
-      </div>
-      {errors.agree ? (
-        <p id="agree-error" className="portal-field__error" role="alert">
-          {errors.agree[0]}
-        </p>
-      ) : null}
-
       <div className="portal-actions">
         <button type="submit" className="btn btn-primary" disabled={pending}>
           {pending ? familyFormPage.pending : familyFormPage.button}
@@ -70,6 +86,7 @@ export default function SignForm({ action }: { action: Action }) {
       </div>
 
       <p className="portal-field__hint">{familyFormPage.record}</p>
+      <p className="portal-field__hint">{familyFormPage.paper}</p>
     </form>
   );
 }

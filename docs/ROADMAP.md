@@ -78,7 +78,11 @@ cannot stop a child segment from running. See the "Family portal" section of
 - **Forms to sign** — start with the simplest thing that is legally sound: render
   the form, capture typed name + timestamp + IP, store an immutable record, email
   a copy to both parties. Reach for DocuSign or Dropbox Sign only if a real
-  signature is actually required.
+  signature is actually required. *Built:* the signer confirms a statement of
+  intent and consent, is emailed a PDF of what they signed, and a director can
+  download the same PDF at any time; see "Forms" in the README. Still open: an
+  attorney's read of the statement and of the liability release itself, and
+  whether the directors want an email of their own each time a family signs.
 - **Payments for services** — see below.
 
 Sign-in lives at `/portal/sign-in/` and the family home at `/portal/`; the

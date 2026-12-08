@@ -12,6 +12,7 @@ type Action = (previous: ActionResult | undefined, formData: FormData) => Promis
  * Sends the current version to families. "Every active family" is one
  * checkbox; otherwise the director ticks names. The list only holds
  * families without this version, so nothing here can send a copy twice.
+ * The email is a choice, ticked to begin with: most forms want announcing.
  */
 export default function AssignForm({
   action,
@@ -78,6 +79,22 @@ export default function AssignForm({
             {errors.dueAt[0]}
           </p>
         ) : null}
+      </div>
+
+      <div>
+        <div className="portal-field portal-field--check">
+          <input
+            id="assign-notify"
+            name="notify"
+            type="checkbox"
+            defaultChecked
+            aria-describedby="assign-notify-hint"
+          />
+          <label htmlFor="assign-notify">{adminFormPage.notifyLabel}</label>
+        </div>
+        <p id="assign-notify-hint" className="portal-field__hint portal-field__hint--check">
+          {adminFormPage.notifyHint}
+        </p>
       </div>
 
       <div className="portal-actions">

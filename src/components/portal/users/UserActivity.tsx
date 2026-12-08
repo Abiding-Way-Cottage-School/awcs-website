@@ -1,5 +1,7 @@
 import Link from 'next/link';
 
+import { signedCopyHref } from '@/components/portal/forms/links';
+import { adminFormPage } from '@/content/portal-forms';
 import { userDetailPage } from '@/content/portal-users';
 import type { UserActivity as Activity } from '@/lib/dal/users';
 import { formatCents, formatDate, formatDueDate } from '@/lib/format';
@@ -52,6 +54,10 @@ export default function UserActivity({ activity }: { activity: Activity }) {
                             </span>{' '}
                             {formatDate(a.signedAt)}
                             {a.signerName ? ` · ${a.signerName}` : ''}
+                            <br />
+                            <a href={signedCopyHref(a.id)} className="link-more" download>
+                              {adminFormPage.download}
+                            </a>
                           </>
                         ) : (
                           <span className={retired || superseded ? 'portal-pill portal-pill--muted' : 'portal-pill'}>

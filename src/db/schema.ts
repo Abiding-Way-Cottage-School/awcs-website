@@ -137,7 +137,13 @@ export const forms = pgTable('forms', {
 
 /**
  * One family's copy of one version of a form. Signing snapshots the body so
- * the record stays true to what was on the screen even if the form changes.
+ * the record stays true to what was on the screen even if the form changes,
+ * and with it the statement the signer confirmed and the address of the
+ * account they were signed in with. `notifiedAt` is the last time the family
+ * was emailed about this copy, if they ever were.
+ *
+ * New columns go at the end: `carryForwardUnsigned` in dal/forms names every
+ * column in this order.
  */
 export const formAssignments = pgTable(
   'form_assignments',
@@ -160,6 +166,9 @@ export const formAssignments = pgTable(
     signerUserAgent: text('signer_user_agent'),
     formVersion: integer('form_version').notNull(),
     formBodySnapshot: text('form_body_snapshot'),
+    notifiedAt: timestamp('notified_at', { withTimezone: true, mode: 'date' }),
+    signerEmail: text('signer_email'),
+    signatureStatement: text('signature_statement'),
   },
   (t) => [
     uniqueIndex('form_assignments_form_user_version_uidx').on(

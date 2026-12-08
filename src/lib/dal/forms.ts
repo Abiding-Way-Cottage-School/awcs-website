@@ -8,6 +8,7 @@ import {
   eq,
   gt,
   inArray,
+  isNotNull,
   isNull,
   lt,
   notExists,
@@ -19,8 +20,9 @@ import { alias } from 'drizzle-orm/pg-core';
 
 import { db } from '@/db';
 import { formAssignments, forms, users } from '@/db/schema';
+import type { SignedRecord } from '@/lib/signed-pdf';
 
-import { requireAdmin, requireUserFor } from './session';
+import { currentUserOrNull, requireAdmin, requireUserFor } from './session';
 
 /**
  * Forms and their assignments.
@@ -70,8 +72,38 @@ export type AssignmentSummary = {
   /** True when `formVersion` is the form's current version. */
   current: boolean;
   assignedAt: Date;
+  /** The last time the family was emailed about this copy, if ever. */
+  notifiedAt: Date | null;
   dueAt: Date | null;
   signedAt: Date | null;
+  signerName: string | null;
+};
+
+/** A family a form has just gone to, with what an email to them needs. */
+export type AssignmentRecipient = {
+  assignmentId: string;
+  email: string;
+  familyName: string | null;
+};
+
+/** One unsigned copy and the family holding it, for a reminder. */
+export type WaitingAssignment = {
+  assignmentId: string;
+  formId: string;
+  title: string;
+  email: string | null;
+  familyName: string | null;
+  dueAt: Date | null;
+  /** True only if the copy can still be signed: current version, form and account both open. */
+  waiting: boolean;
+};
+
+/** A form the family has signed, for the list on their home page. */
+export type SignedFormSummary = {
+  assignmentId: string;
+  title: string;
+  version: number;
+  signedAt: Date;
   signerName: string | null;
 };
 
@@ -232,6 +264,9 @@ async function carryForwardUnsigned(formId: string, version: number, assignedBy:
           signerUserAgent: sql`null::text`.as('signer_user_agent'),
           formVersion: sql`${version}::integer`.as('form_version'),
           formBodySnapshot: sql`null::text`.as('form_body_snapshot'),
+          notifiedAt: sql`null::timestamptz`.as('notified_at'),
+          signerEmail: sql`null::text`.as('signer_email'),
+          signatureStatement: sql`null::text`.as('signature_statement'),
         })
         .from(formAssignments)
         .innerJoin(users, eq(users.id, formAssignments.userId))
@@ -286,6 +321,7 @@ export async function listAssignmentsForForm(formId: string): Promise<Assignment
       formVersion: formAssignments.formVersion,
       currentVersion: forms.version,
       assignedAt: formAssignments.assignedAt,
+      notifiedAt: formAssignments.notifiedAt,
       dueAt: formAssignments.dueAt,
       signedAt: formAssignments.signedAt,
       signerName: formAssignments.signerName,
@@ -338,14 +374,16 @@ export async function countActiveFamilies(): Promise<number> {
  * Sends the current version to the chosen families, or to every active
  * family. One insert, and the unique index quietly drops anyone who already
  * holds this version — signed or not — so nothing is ever sent twice.
- * Returns how many new assignments were made, or null if the form is gone.
+ * Returns how many new assignments were made and who they went to (so the
+ * action can email exactly those families and nobody who already had the
+ * form), or null if the form is gone.
  */
 export async function assignForm(input: {
   formId: string;
   userIds: string[] | 'all';
   dueAt: Date | null;
   assignedBy: string;
-}): Promise<{ assigned: number } | null> {
+}): Promise<{ assigned: number; title: string; recipients: AssignmentRecipient[] } | null> {
   await requireAdmin();
 
   const form = await getForm(input.formId);
@@ -353,7 +391,7 @@ export async function assignForm(input: {
 
   const eligible = and(eq(users.active, true), eq(users.role, 'family'));
   const targets = await db()
-    .select({ id: users.id })
+    .select({ id: users.id, email: users.email, familyName: users.familyName })
     .from(users)
     .where(
       input.userIds === 'all'
@@ -363,7 +401,7 @@ export async function assignForm(input: {
           : and(eligible, inArray(users.id, input.userIds)),
     );
 
-  if (targets.length === 0) return { assigned: 0 };
+  if (targets.length === 0) return { assigned: 0, title: form.title, recipients: [] };
 
   const inserted = await db()
     .insert(formAssignments)
@@ -379,9 +417,113 @@ export async function assignForm(input: {
     .onConflictDoNothing({
       target: [formAssignments.formId, formAssignments.userId, formAssignments.formVersion],
     })
-    .returning({ id: formAssignments.id });
+    .returning({ id: formAssignments.id, userId: formAssignments.userId });
 
-  return { assigned: inserted.length };
+  const byId = new Map(targets.map((t) => [t.id, t]));
+  const recipients = inserted.flatMap((row): AssignmentRecipient[] => {
+    const target = byId.get(row.userId);
+    return target?.email
+      ? [{ assignmentId: row.id, email: target.email, familyName: target.familyName }]
+      : [];
+  });
+
+  return { assigned: inserted.length, title: form.title, recipients };
+}
+
+/** Stamps the copies a family has just been emailed about. */
+export async function markAssignmentsNotified(assignmentIds: string[]): Promise<void> {
+  await requireAdmin();
+  if (assignmentIds.length === 0) return;
+
+  await db()
+    .update(formAssignments)
+    .set({ notifiedAt: new Date() })
+    .where(inArray(formAssignments.id, assignmentIds));
+}
+
+/** One copy and who holds it, with whether it is still waiting to be signed. */
+export async function getWaitingAssignment(assignmentId: string): Promise<WaitingAssignment | null> {
+  await requireAdmin();
+
+  const [row] = await db()
+    .select({
+      assignmentId: formAssignments.id,
+      formId: forms.id,
+      title: forms.title,
+      email: users.email,
+      familyName: users.familyName,
+      dueAt: formAssignments.dueAt,
+      signedAt: formAssignments.signedAt,
+      formVersion: formAssignments.formVersion,
+      currentVersion: forms.version,
+      formActive: forms.active,
+      userActive: users.active,
+    })
+    .from(formAssignments)
+    .innerJoin(forms, eq(forms.id, formAssignments.formId))
+    .innerJoin(users, eq(users.id, formAssignments.userId))
+    .where(eq(formAssignments.id, assignmentId))
+    .limit(1);
+  if (!row) return null;
+
+  return {
+    assignmentId: row.assignmentId,
+    formId: row.formId,
+    title: row.title,
+    email: row.email,
+    familyName: row.familyName,
+    dueAt: row.dueAt,
+    waiting:
+      row.signedAt === null &&
+      row.formVersion === row.currentVersion &&
+      row.formActive &&
+      row.userActive,
+  };
+}
+
+/**
+ * Everything the signed copy prints, for one signed assignment. A director
+ * may read any family's; a family only its own. Null to anyone else, to
+ * anyone not signed in, and for a copy that has not been signed — the
+ * download route answers all of those the same way.
+ */
+export async function getSignedRecord(assignmentId: string): Promise<SignedRecord | null> {
+  const user = await currentUserOrNull();
+  if (!user) return null;
+
+  const [row] = await db()
+    .select({
+      assignmentId: formAssignments.id,
+      userId: formAssignments.userId,
+      formId: formAssignments.formId,
+      title: forms.title,
+      version: formAssignments.formVersion,
+      body: formAssignments.formBodySnapshot,
+      signerName: formAssignments.signerName,
+      signerEmail: formAssignments.signerEmail,
+      accountEmail: users.email,
+      familyName: users.familyName,
+      signedAt: formAssignments.signedAt,
+      ip: formAssignments.signerIp,
+      userAgent: formAssignments.signerUserAgent,
+      statement: formAssignments.signatureStatement,
+    })
+    .from(formAssignments)
+    .innerJoin(forms, eq(forms.id, formAssignments.formId))
+    .innerJoin(users, eq(users.id, formAssignments.userId))
+    .where(and(eq(formAssignments.id, assignmentId), isNotNull(formAssignments.signedAt)))
+    .limit(1);
+
+  if (!row || !row.signedAt || row.body === null) return null;
+  if (user.role !== 'admin' && row.userId !== user.id) return null;
+
+  const { userId: _owner, ...record } = row;
+  return {
+    ...record,
+    body: row.body,
+    signedAt: row.signedAt,
+    signerName: row.signerName ?? row.familyName ?? row.accountEmail ?? '',
+  };
 }
 
 /** Removes an unsigned assignment. A signed one is a record and stays. */
@@ -429,6 +571,26 @@ export async function listAssignmentsForUser(userId: string): Promise<UserAssign
 }
 
 // ---- Families ----------------------------------------------------------------
+
+/** The forms a family has signed, newest signature first. */
+export async function listSignedFormsFor(userId: string): Promise<SignedFormSummary[]> {
+  await requireUserFor(userId);
+
+  const rows = await db()
+    .select({
+      assignmentId: formAssignments.id,
+      title: forms.title,
+      version: formAssignments.formVersion,
+      signedAt: formAssignments.signedAt,
+      signerName: formAssignments.signerName,
+    })
+    .from(formAssignments)
+    .innerJoin(forms, eq(forms.id, formAssignments.formId))
+    .where(and(eq(formAssignments.userId, userId), isNotNull(formAssignments.signedAt)))
+    .orderBy(desc(formAssignments.signedAt));
+
+  return rows.flatMap((row) => (row.signedAt ? [{ ...row, signedAt: row.signedAt }] : []));
+}
 
 /**
  * The form behind /portal/forms/[id]/ for the signed-in family. The id may
@@ -495,12 +657,16 @@ export type SignOutcome = 'signed' | 'missing' | 'already-signed' | 'retired' | 
  * `getFamilyForm` uses to decide whether to show the signing form — and
  * because any edit of a sent form bumps the version, a matching version
  * guarantees `forms.body` is the text that was on the screen. That text is
- * what goes into the record.
+ * what goes into the record, beside the statement the signer confirmed and
+ * the address of the account they were signed in with.
  */
 export async function signAssignment(input: {
   assignmentId: string;
   userId: string;
   signerName: string;
+  signerEmail: string;
+  /** The statement shown above the signature box, as the server holds it. */
+  statement: string;
   ip: string | null;
   userAgent: string | null;
 }): Promise<SignOutcome> {
@@ -530,6 +696,8 @@ export async function signAssignment(input: {
     .set({
       signedAt: new Date(),
       signerName: input.signerName,
+      signerEmail: input.signerEmail,
+      signatureStatement: input.statement,
       signerIp: input.ip,
       signerUserAgent: input.userAgent,
       formBodySnapshot: row.body,

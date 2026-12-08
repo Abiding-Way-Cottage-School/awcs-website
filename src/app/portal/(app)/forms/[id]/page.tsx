@@ -3,6 +3,7 @@ import Link from 'next/link';
 
 import FormBody from '@/components/portal/forms/FormBody';
 import SignForm from '@/components/portal/forms/SignForm';
+import { signedCopyHref } from '@/components/portal/forms/links';
 import { familyFormPage } from '@/content/portal-forms';
 import { requireUser } from '@/lib/dal';
 import { getFamilyForm } from '@/lib/dal/forms';
@@ -19,7 +20,8 @@ type Params = Promise<{ id: string }>;
 /**
  * A form to read and sign. The id may be the family's assignment or the
  * form itself; either way only the signed-in family's own copy is shown.
- * Once signed, the page shows the text exactly as it was signed.
+ * Once signed, the page shows the text exactly as it was signed, with the
+ * signed copy to download.
  */
 export default async function FamilyFormPage({ params }: { params: Params }) {
   const user = await requireUser();
@@ -64,9 +66,16 @@ export default async function FamilyFormPage({ params }: { params: Params }) {
       </header>
 
       {view.blocked === 'signed' ? (
-        <p className="portal-notice" role="status">
-          {familyFormPage.signedNote}
-        </p>
+        <>
+          <p className="portal-notice" role="status">
+            {familyFormPage.signedNote}
+          </p>
+          <p className="portal-section__foot">
+            <a href={signedCopyHref(view.assignmentId)} className="link-more" download>
+              {familyFormPage.download}
+            </a>
+          </p>
+        </>
       ) : null}
 
       <section className="portal-section" aria-label={view.title}>

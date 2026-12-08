@@ -189,6 +189,36 @@ callback. **Payments** are a Venmo link plus a
 director marking the charge paid; the table is shaped so Stripe can write to it
 later.
 
+**Forms** are written by a director under `/admin/forms/`, sent to families,
+and signed by typing a name. Three things about them are worth knowing:
+
+- **Email.** Sending a form emails each family unless the director unticks the
+  box, and a copy still waiting can be sent a reminder from the Signatures
+  table. A family is also emailed their signed copy the moment they sign. All
+  of it goes through Resend with the same `RESEND_API_KEY` and
+  `AUTH_RESEND_FROM` as the sign-in links, with replies directed to the
+  school's own address (`src/lib/email.ts`, `src/lib/form-emails.ts`). An
+  email is never what makes a form sent or signed: if it fails, the director
+  is told and the form is on the family's home page regardless.
+- **The signature.** Above the name box the family confirms a statement, in
+  `signatureStatement` in `src/content/portal-forms.ts`: that they have read
+  the form, agree to sign electronically, mean the typed name as their
+  signature, and are the adult entitled to sign. The record keeps the wording
+  they confirmed, the text of the form as it stood, the typed name, the
+  account's email, the time, the IP address and the browser. Changing the
+  statement changes it for later signatures only. **The wording is general and
+  has not been reviewed by an attorney**; neither has any form a director
+  writes, and for a liability release it is the form's own text that matters
+  most.
+- **Signed copies.** `GET /api/forms/signed/[id]/` (the id is the family's
+  assignment) returns the signed form as a PDF, drawn from that record by
+  `src/lib/signed-pdf.ts`. A director can fetch any family's, from the
+  Signatures table or the family's page under Users; a family can fetch its
+  own, from the form's page or the Signed forms list on its home page. Nothing
+  is stored but the database record, so a signed row must never be edited or
+  deleted, and removing a family's account would take its signatures with it
+  (close the account instead).
+
 ---
 
 ## Project layout
@@ -228,6 +258,8 @@ src/
   lib/asset.ts          the one place a CDN prefix for /public files would go
   lib/dal/              session helpers: requireUser, requireAdmin, clientIp
   lib/validation.ts     zod schemas shared by the portal's server actions
+  lib/email.ts          the portal's own email, through Resend; form-emails.ts words it
+  lib/signed-pdf.ts     the signed copy of a form, as a PDF
   styles/
     tokens.css          brand design tokens (do not edit)
     site.css            page styles, built from those tokens

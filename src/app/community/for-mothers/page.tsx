@@ -17,6 +17,7 @@ export default function ForMothersPage() {
         heading={forMothers.heading}
         lead={forMothers.lead}
         image={forMothers.image}
+        imageShape="portrait"
         parent={{ label: 'Our Community', href: '/community/' }}
       />
 
@@ -31,10 +32,9 @@ export default function ForMothersPage() {
       <section className="section surface-alt">
         <div className="container">
           <div className="section-head reveal">
-            <span className="eyebrow">{forMothers.asks.eyebrow}</span>
             <h2>{forMothers.asks.heading}</h2>
           </div>
-          <div className="def-grid def-grid--2 reveal">
+          <div className="def-grid def-grid--2 def-grid--prose reveal">
             {forMothers.asks.items.map((item) => (
               <div key={item.name} className="def">
                 <h3>{item.name}</h3>
@@ -48,29 +48,18 @@ export default function ForMothersPage() {
       <section className="section">
         <div className="container reveal">
           <Feature
-            eyebrow={forMothers.gives.eyebrow}
-            heading={forMothers.gives.heading}
-            body={forMothers.gives.body}
-            image={forMothers.gives.image}
-            imageShape="landscape"
+            heading={forMothers.motherCulture.heading}
+            body={forMothers.motherCulture.body}
+            image={forMothers.motherCulture.image}
             reverse
           />
         </div>
       </section>
 
-      <section className="section-tight surface-slate statement">
-        <div className="container reveal">
-          <blockquote>
-            {forMothers.quote.text}
-            <cite>{forMothers.quote.cite}</cite>
-          </blockquote>
-        </div>
-      </section>
-
       <CtaBand
-        heading="You would be welcome here."
-        body="Come and meet the other mothers before you decide anything."
-        primary={{ label: 'Plan a visit', href: '/join/visit/' }}
+        heading={forMothers.cta.heading}
+        body={forMothers.cta.body}
+        primary={forMothers.cta.primary}
         surface="linen"
       />
     </SiteShell>

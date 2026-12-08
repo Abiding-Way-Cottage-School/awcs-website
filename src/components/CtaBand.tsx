@@ -14,7 +14,8 @@ export default function CtaBand({
 }: {
   eyebrow?: string;
   heading: string;
-  body?: string;
+  /** One paragraph, or several when the closing words run to more than one. */
+  body?: string | string[];
   primary?: Action;
   secondary?: Action;
   /** A quieter action set beneath the buttons as a text link. */
@@ -46,11 +47,11 @@ export default function CtaBand({
       <div className="container container--narrow reveal">
         {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
         <h2 style={{ marginTop: eyebrow ? '1.25rem' : 0 }}>{heading}</h2>
-        {body ? (
-          <p className="lead" style={{ marginTop: '1rem' }}>
-            {body}
+        {(Array.isArray(body) ? body : body ? [body] : []).map((p) => (
+          <p key={p.slice(0, 40)} className="lead" style={{ marginTop: '1rem' }}>
+            {p}
           </p>
-        ) : null}
+        ))}
         {primary || secondary ? (
           <div className="cta__actions">
             {primary ? render(primary, 'btn-primary') : null}

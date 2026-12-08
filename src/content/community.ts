@@ -21,13 +21,13 @@ export const communityIndex = {
       name: 'The Feast',
       body: 'Everything we spread on the table: Shakespeare to Swedish Drill.',
       href: '/community/the-feast/',
-      image: photo.firstStitch,
+      image: photo.castingOn,
     },
     {
       name: 'For Mothers',
       body: 'What the co-op asks of you, and what it gives back.',
       href: '/community/for-mothers/',
-      image: photo.twelfthNightLesson,
+      image: photo.chalkboardLesson,
     },
   ],
 };
@@ -152,40 +152,70 @@ export const aDay = {
   },
 };
 
+/* The school's own wording, supplied by the directors in December 2026. Their
+   headings came in title case and are set in sentence case like the rest of
+   the site; the subjects keep their capitals, as the names of things. The
+   header's lead is the opening line of their copy. */
 export const theFeast = {
   eyebrow: 'The feast',
-  heading: 'What we study together.',
-  lead: 'We do not decide in advance what a child will love.',
-  image: photo.firstStitch,
+  heading: 'A generous feast of ideas.',
+  lead: 'At Abiding Way, we believe children deserve an education rich in beauty, goodness, and truth.',
+  image: photo.castingOn,
   intro: [
-    'Mason used the word feast deliberately. A feast is spread out, and it is offered, and the guest eats what nourishes them.',
-    'So we lay out far more than any one child will make their life’s work, and we do not apologise for the breadth. A child who never becomes a musician has still spent a year listening to Bach, and is not the same for it.',
+    'Charlotte Mason described education as a feast, and we embrace that vision. Rather than narrowing a child’s education to a handful of subjects or interests, we offer a generous variety of living ideas through literature, art, music, language, nature, and the practical arts.',
+    'We don’t decide in advance what a child will love or where their particular interests will lead. We simply set the table with good things, giving each child the opportunity to discover, appreciate, and grow through them.',
+    'A child may never become a musician, but a lifetime of listening to beautiful music is still a gift. They may never take up painting, but learning to appreciate the work of great artists enriches their understanding of the world. Each encounter has something to offer.',
   ],
-  /* Subjects are from the handbook and are correct. The descriptions are ours. */
   groups: [
     {
       name: 'Language & literature',
       subjects: [
-        { name: 'Shakespeare', body: 'Read aloud in parts, unabridged, from the beginning. Children meet the real language and rise to it.' },
-        { name: 'Poetry', body: 'One poet at a time, read slowly and often, until the lines belong to the child.' },
-        { name: 'Narration', body: 'Not a subject so much as the method underneath all of them: tell it back, in your own words.' },
-        { name: 'Spanish', body: 'A living language learned by ear and by use, in songs, phrases and ordinary conversation.' },
+        {
+          name: 'Shakespeare',
+          body: 'Children are introduced to the stories and language of Shakespeare through age-appropriate retellings in Form 1 and readings from the original plays in Form 2. Through regular encounters with his works, children become familiar with the characters, stories, and beauty of Shakespeare’s language.',
+        },
+        {
+          name: 'Poetry',
+          body: 'We enjoy the works of great poets, spending time with their words and returning to favorite poems throughout the term. Through regular reading and recitation, poetry becomes a familiar and treasured part of childhood.',
+        },
+        {
+          name: 'Living Books & Narration',
+          body: 'We fill our days with living books that introduce children to great ideas, memorable characters, and faraway places. Through narration, children learn to gather their thoughts and express what they have heard and understood in their own words.',
+        },
+        {
+          name: 'Spanish',
+          body: 'Children develop an ear for another language through songs, conversation, stories, and everyday expressions, becoming familiar with Spanish through regular use.',
+        },
       ],
     },
     {
       name: 'Beauty & making',
       subjects: [
-        { name: 'Picture Study', body: 'One artist a term. Look in silence, turn the picture over, and describe it from memory.' },
-        { name: 'Music & Composer Study', body: 'One composer a term, heard often enough to be recognised like a friend’s voice.' },
-        { name: 'Handicrafts', body: 'Real skills making real things — knitting, sewing, clay, woodwork — finished properly and used.' },
+        {
+          name: 'Picture Study',
+          body: 'Children spend time looking closely at the work of great artists, learning to notice details, appreciate beauty, and become familiar with the paintings and artists they encounter.',
+        },
+        {
+          name: 'Music & Composer Study',
+          body: 'We introduce children to the works of great composers, listening regularly and becoming familiar with the music and lives of those who have shaped the musical world.',
+        },
+        {
+          name: 'Handicrafts',
+          body: 'Through practical work such as knitting, sewing, clay, and other traditional crafts, children develop useful skills, patience, and an appreciation for making beautiful and lasting things with their hands.',
+        },
       ],
     },
     {
-      name: 'Body & motion',
+      name: 'Body & movement',
       subjects: [
-        { name: 'Folk Dance', body: 'Traditional dances learned together. Joyful, a little chaotic, and impossible alone.' },
-        { name: 'Swedish Drill', body: 'Short, precise, whole-body exercises. Mason prized them for attention as much as for fitness.' },
-        { name: 'Balance & Coordination', body: 'Deliberate practice at the physical skills that make a child at home in their own body.' },
+        {
+          name: 'Folk Dance',
+          body: 'Children learn traditional dances from various cultures, enjoying music, movement, and the pleasure of dancing together.',
+        },
+        {
+          name: 'Swedish Drill',
+          body: 'Through simple, purposeful exercises, children develop coordination, physical control, attention, and good habits of movement.',
+        },
       ],
     },
   ],
@@ -193,41 +223,63 @@ export const theFeast = {
     text: 'The children have a right to the best we possess.',
     cite: 'Charlotte M. Mason',
   },
+  cta: {
+    heading: 'Come and experience the feast.',
+    body: 'The feast is best experienced together. We invite you to visit Abiding Way, meet our community, and see the richness of a Charlotte Mason education in practice.',
+    primary: { label: 'Plan a visit', href: '/join/visit/' },
+    secondary: { label: 'Explore our philosophy', href: '/about/philosophy/' },
+  },
 };
 
+/* The school's own wording, supplied by the directors in December 2026, with
+   their headings set in sentence case. The header's lead is the opening
+   sentence of their first paragraph, and the introduction carries on from it. */
 export const forMothers = {
   eyebrow: 'For mothers',
-  heading: 'Every mother takes part.',
-  lead: 'This is a co-op. Here is what we ask, and what you get in return.',
-  image: photo.twelfthNightLesson,
+  heading: 'A community for mothers, too.',
+  lead: 'At Abiding Way, education is a shared undertaking.',
+  image: photo.chalkboardLesson,
   intro: [
-    'Abiding Way is a parent-participation co-op, which means there is no staff to hand your children to. Every mother takes a part: teaching a subject, assisting in a room, holding babies in the nursery, setting out lunch, running the music for assembly.',
-    'It is real work. It is also the reason the co-op costs what it costs, and the reason it feels like ours rather than a service we bought.',
+    'Mothers are not simply bringing their children to learn; they are part of the life of the community, contributing their gifts, sharing in the work, and growing alongside their children.',
+    'Our days are shaped by the participation of each family. Mothers take part in teaching, assisting, caring for little ones, and helping create an atmosphere in which children can flourish. It is a meaningful commitment, but one that brings its own rewards.',
   ],
   asks: {
-    eyebrow: 'What is asked',
     heading: 'What we ask of each mother.',
-    /* DRAFT — a fair description of a participation co-op, but confirm the specifics
-       (how many roles, whether preparation is weekly, the background-check policy)
-       against the handbook before publishing. */
     items: [
-      { name: 'Be there', body: 'Wednesdays, September through May. Consistency is most of what makes a co-op work.' },
-      { name: 'Take a role', body: 'One teaching or supporting role each term, matched to what you can genuinely carry this year.' },
-      { name: 'Prepare', body: 'Read ahead, gather what your lesson needs, and come ready. Short lessons only work when they are prepared.' },
-      { name: 'Clear a background check', body: 'Every adult who serves is checked. It helps keep every child safe.' },
+      {
+        name: 'Be present',
+        body: 'Abiding Way meets on Wednesdays, September through May. Consistent participation allows us to build a dependable community in which mothers and children grow together.',
+      },
+      {
+        name: 'Share in the work',
+        body: 'Each mother contributes through teaching and supporting the life of the community. Mothers take on teaching or supporting responsibilities throughout the year, as well as helping with Kinderleben, nursery, and the practical needs of our gathering.',
+      },
+      {
+        name: 'Come prepared',
+        body: 'Whether teaching a lesson or assisting in a classroom, each mother plays a part in making the day meaningful. Preparation, attentiveness, and a willingness to serve help create a rich and welcoming learning environment.',
+      },
+      {
+        name: 'Help care for our community',
+        body: 'Every family shares responsibility for the spaces we use and the children entrusted to our care. This includes helping with setup, cleanup, and the everyday needs of our gathering. All mothers serving in the community complete a background check as part of our commitment to the safety of every child.',
+      },
     ],
   },
-  gives: {
-    eyebrow: 'What it gives',
+  motherCulture: {
     heading: 'Mother culture.',
     body: [
-      'Mason wrote about mother culture — the idea that a mother must keep her own mind fed if she is to feed anyone else’s. It is easy to say and hard to do in a season of small children.',
-      'A co-op helps almost by accident. You will read Shakespeare because you are teaching it. You will learn a composer because you are introducing him. You will spend a Wednesday among women who understand why a morning can be ruined by a bad reading and saved by a good one.',
+      'Charlotte Mason believed that a mother’s own intellectual and spiritual life should continue to be nourished alongside the work of raising her children. She called this Mother Culture.',
+      'The years of motherhood, particularly those spent caring for young children, can leave little room for a mother’s own learning and interests. We believe these years need not be set apart from a life of continued growth.',
+      'At Abiding Way, mothers share in the same rich feast offered to their children. We encounter great literature, poetry, art, music, and ideas together. We read, discuss, prepare lessons, exchange encouragement, and learn from one another.',
+      'Just as importantly, we find friendship among women who share a love for home, family, faith, and the education of their children. We believe that mothers, too, need a community in which they are encouraged, supported, and given room to grow.',
     ],
-    image: photo.morningAssembly,
+    image: photo.motherListening,
   },
-  quote: {
-    text: 'Mothers, together.',
-    cite: 'The sixth commitment',
+  cta: {
+    heading: 'Mothers, together.',
+    body: [
+      'Abiding Way is built upon the gifts and participation of its mothers. What we create together extends beyond a single Wednesday, shaping the atmosphere of our homes and the lives of our families.',
+      'We would love for you to come, meet our community, and experience it for yourself.',
+    ],
+    primary: { label: 'Plan a visit', href: '/join/visit/' },
   },
 };

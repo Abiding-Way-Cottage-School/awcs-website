@@ -1,6 +1,6 @@
 # Photography
 
-Twelve photographs were taken at the school and belong to it: the eleven from
+Fifteen photographs were taken at the school and belong to it: the fourteen from
 1 December 2026 and `children-together.jpg`, the homepage hero before them
 (see "The school's own photographs" below). Seven further photographs were
 supplied by the school directly and their source is not recorded here (see
@@ -10,7 +10,7 @@ the [Pexels License](https://www.pexels.com/license/): free to use, including
 commercially, with no attribution required and no permission needed.
 
 **Since 2 December 2026 the public pages use no Pexels stock.** They draw
-fifteen photographs: the school's twelve, and three of the supplied ones
+eighteen photographs: the school's fifteen, and three of the supplied ones
 (`lily-and-bethany.jpg`, `open-psalms.jpg` and `beach-path.jpg`). The stock
 files are still in `public/photos/` and still registered in
 `src/content/site.ts`, but nothing draws them; they can be deleted whenever
@@ -58,11 +58,13 @@ a public website is a higher bar than a family group, not a lower one.
 
 ### Taken at the co-op, 1 December 2026
 
-Eleven photographs from a school day. Eight went onto the site on 2 December
+Fourteen photographs from a school day. Eight went onto the site on 2 December
 2026; `twelfth-night-lesson.jpg` and `magnifying-glass.jpg` followed later the
 same day, when the stock photographs came off the public pages and these were
 spread across them; `colored-pencils.jpg` came on 3 December with the
-directors' rewrite of The Abiding Way Experience. The files' metadata says they were shot on a Fujifilm
+directors' rewrite of The Abiding Way Experience; `casting-on.jpg`,
+`chalkboard-lesson.jpg` and `mother-listening.jpg` came on 8 December with
+their rewrites of The Feast and For Mothers. The files' metadata says they were shot on a Fujifilm
 X-T5 and exported from Lightroom; it does not name the photographer, which is
 worth recording here.
 
@@ -73,26 +75,29 @@ worth recording here.
 | children-at-table.jpg | F45B6F5A-DA75-492E-A201-0CA43D27A8A6.JPG (7365x4910) | Homepage hero; the Apply card on Join Us | Three girls at a table, from behind; **one face in profile** |
 | reading-aloud.jpg | 2E9C56AD-6E08-4ECD-893E-F7D7B798376A.jpeg (1491x2236) | Homepage Welcome (and, for a day, The Abiding Way Experience header and its card) | A teacher reading aloud to three girls; **her face is fully visible, and one girl's partly** |
 | writing-at-table.jpg | C160156C-6F6D-4399-B0D6-FF07176590E9.jpeg (1451x2176) | Homepage, "A living education"; Who It's For header and its card | Two boys writing in notebooks; the file shows part of each face, the homepage card's crop shows neither |
-| first-stitch.jpg | AB5AC4A6-C5AA-4B7D-BAD0-04119D9AB259.JPG (2117x1411) | Homepage, "A generous feast"; The Feast header and its card | A child's hands and a knitting needle |
+| first-stitch.jpg | AB5AC4A6-C5AA-4B7D-BAD0-04119D9AB259.JPG (2117x1411) | Homepage, "A generous feast" (and The Feast header and its card until 8 December) | A child's hands and a knitting needle |
 | knitting-yarn.jpg | 77497A9E-7F45-44FB-9FF0-BCDA6852B5C5.jpeg (2151x1434) | Homepage, "One day a week, unhurried"; the Tuition & Fees card on Families | Hands knitting |
 | notebook-drawing.jpg | 1002DE43-CB0F-4866-B8C9-C183398EB5AC.JPG (2068x1379) | Our Philosophy header and its card | A girl drawing in her notebook; **her face is fully visible** |
 | raised-hand.jpg | 5CA039AD-7FB2-44A1-B342-3D3C08470DAC.JPG (2219x1479) | Our Leadership, "A community we build together"; Visit Us header and its card | The children on benches, from behind; **three mothers' faces visible, and two children in part-profile at the right edge** |
-| morning-assembly.jpg | morning-assembly-original.jpeg (2006x1337; it arrived as `image0.jpeg`) | A Day at Abiding Way header and its card; For Mothers, "Mother culture." | Assembly, the children on benches from behind; **mothers and several children along the left of the room face the camera** |
-| twelfth-night-lesson.jpg | original-DE0D7F3D-7A22-471C-8FB5-D41BFDAF999B.jpeg (2002x1335) | Homepage, "Mothers, together"; For Mothers header and its card | A mother holding up a chart of the characters in *Twelfth Night*, three girls watching from behind; **her face is in profile** |
+| morning-assembly.jpg | morning-assembly-original.jpeg (2006x1337; it arrived as `image0.jpeg`) | A Day at Abiding Way header and its card (and For Mothers, "Mother culture.", until 8 December) | Assembly, the children on benches from behind; **mothers and several children along the left of the room face the camera** |
+| twelfth-night-lesson.jpg | original-DE0D7F3D-7A22-471C-8FB5-D41BFDAF999B.jpeg (2002x1335) | Homepage, "Mothers, together" (and the For Mothers header and its card until 8 December) | A mother holding up a chart of the characters in *Twelfth Night*, three girls watching from behind; **her face is in profile** |
 | magnifying-glass.jpg | DSCF1037.jpeg (2181x1454) | Our Philosophy photo band; the FAQ card on Families | A boy holding a magnifying glass over a small rock, from above and behind; an ear and the line of a cheek, no face |
 
 | colored-pencils.jpg | DSCF0898.jpeg (1501x2252) | The Abiding Way Experience header and its card | Two girls at a table with their notebooks, one reaching for a colored pencil, two mothers standing behind; **both girls' faces are visible, one clearly, and in the full file one mother's from the eyes down** |
+| casting-on.jpg | DSCF1661.jpeg (2177x1451) | The Feast header and its card | A child's hands casting pink yarn onto a wooden knitting needle, from over the shoulder; no face |
+| chalkboard-lesson.jpg | DSCF1047.jpeg (1536x2304) | For Mothers header and its card | A mother leading a lesson in front of a chalkboard, two girls at their table seen from behind; **her face is fully visible** |
+| mother-listening.jpg | DSCF1076.jpeg (1530x2295) | For Mothers, "Mother culture." | A mother seated at a table among the children, listening, a girl reading beside her seen from behind; **her face is in profile, a small boy in a cap is in profile behind her, and a second boy is partly in view at the right edge** |
 
-A twelfth original from the same day is in `/source-photos/` with no web
+One more original from the same day is in `/source-photos/` with no web
 copy: `2A309AC5-05E1-4FFE-8F24-3DCA7D94818C.JPG`, two children at their
 notebooks beside a roll of colored pencils. It held the "a living education"
 slot briefly before `writing-at-table.jpg` was chosen instead.
 
 **These are real students, not licensed stock**, so what is said below about
-`children-together.jpg` applies to all eleven: publishing them is the school's
+`children-together.jpg` applies to all fourteen: publishing them is the school's
 call, and the usual condition is a photo release from the family of every child
 in the frame. Several now appear on more than one page, which does not change
-who is in them but does make them more prominent. It matters most for seven of
+who is in them but does make them more prominent. It matters most for nine of
 them, which depart from the no-identifiable-faces rule the rest of the set
 follows:
 
@@ -114,10 +119,18 @@ follows:
   her fringe, the other smiling and plainly recognizable. The header and card
   crop the two mothers standing behind them off at the shoulder, but the file
   itself shows one mother's face from the eyes down.
+- `chalkboard-lesson.jpg` opens a page on a mother facing the camera,
+  laughing, and plainly recognizable, so her own agreement is needed. The two
+  girls in front of her are turned away.
+- In `mother-listening.jpg` the mother is in profile and would be recognized
+  by anyone who knows her, so her agreement is needed too. A small boy in a
+  cap sits just beyond her, also in profile, and a second boy is in view at the
+  right edge with most of his face turned away.
 
 They are resized and re-encoded like everything else, with differences in size.
-`reading-aloud.jpg`, `writing-at-table.jpg` and `colored-pencils.jpg` are
-1491px, 1451px and 1501px wide because their originals are. The hero
+`reading-aloud.jpg`, `writing-at-table.jpg`, `colored-pencils.jpg`,
+`chalkboard-lesson.jpg` and `mother-listening.jpg` are 1491px, 1451px, 1501px,
+1536px and 1530px wide because their originals are. The hero
 is 2400px wide rather than 1800px: it is a 3:2 photograph covering a frame that
 is nearly square on a laptop, so it is drawn about one and a half times as wide
 as its column, and at 1800px it was being scaled up on a high-density display.

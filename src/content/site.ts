@@ -161,6 +161,9 @@ export const photo = {
   raisedHand: '/photos/raised-hand.jpg',
   firstStitch: '/photos/first-stitch.jpg',
   knittingYarn: '/photos/knitting-yarn.jpg',
+  castingOn: '/photos/casting-on.jpg',
+  chalkboardLesson: '/photos/chalkboard-lesson.jpg',
+  motherListening: '/photos/mother-listening.jpg',
 
   // Earlier picks, mostly stock. Only the Psalms, the beach path, the directors'
   // portrait and the children under the oaks are still on a page.
@@ -221,6 +224,12 @@ export const photoAlt: Record<string, string> = {
     'A child’s hands holding a wooden knitting needle with a first loop of lavender yarn on it.',
   [photo.knittingYarn]:
     'Hands working blue-gray yarn onto a wooden knitting needle, the skein resting on the table beside them.',
+  [photo.castingOn]:
+    'A child’s hands, in mustard-yellow sleeves, casting the first stitches of pink yarn onto a wooden knitting needle, with skeins of yarn on the table beyond.',
+  [photo.chalkboardLesson]:
+    'One of the co-op’s mothers, in the navy Abiding Way shirt, stands laughing in front of a chalkboard as she leads a lesson, while two girls at a table in front of her, seen from behind, join in the motions.',
+  [photo.motherListening]:
+    'One of the co-op’s mothers sits at a table among the children, a coffee mug beside her, listening to the lesson with them; a girl with a white bow in her hair reads next to her, seen from behind.',
   [photo.handInHand]: 'An adult hand holding a small child’s hand as they walk beside the water.',
   [photo.watercolorSet]: 'An open box of watercolors, brushes and a sheet of paper laid out on cloth.',
   [photo.dancingCircle]: 'Women dancing in a ring on the grass in a summer garden.',

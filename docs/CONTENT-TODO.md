@@ -14,7 +14,6 @@ Search the codebase for `DRAFT` to find every instance.
 | **Calendar** | `src/content/families.ts` → `calendar` | Entirely placeholder. The page shows a visible warning banner until `isDraft` is set to `false`. Replace every row with the real 2026–2027 dates. |
 | **Mid-day schedule** | `src/content/community.ts` → `aDay.schedule` | The day opens with assembly at 9:30 and ends at 1:30; there is no separate arrival window. Both are handbook facts. The 10:00, 12:00 and 12:30 blocks are a reasonable reconstruction — check them. |
 | **What to bring** | `src/content/community.ts` → `aDay.bring` | A sensible list, not from the handbook. |
-| **What the co-op asks** | `src/content/community.ts` → `forMothers.asks` | Fair for a participation co-op, but confirm the specifics: how many roles, whether preparation is weekly, the background-check policy. |
 | **Visit process** | `src/content/join.ts` → `visit.steps` | Invented but plausible. Confirm, and say whether visits are limited to particular weeks. |
 | **Application process** | `src/content/join.ts` → `apply.steps` | Invented but plausible. Confirm the real steps, the enrollment window, and whether there is a waiting list. |
 | **FAQ answers** | `src/content/families.ts` → `faq` | Times, location, ages, subjects and fees are handbook facts. The rest is reasoned rather than quoted — particularly the answers on mid-year joining and additional needs. |

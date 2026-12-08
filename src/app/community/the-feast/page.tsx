@@ -58,10 +58,10 @@ export default function TheFeastPage() {
       </section>
 
       <CtaBand
-        heading="Taste it on a Wednesday."
-        body="The feast makes more sense in a room than on a list."
-        primary={{ label: 'Plan a visit', href: '/join/visit/' }}
-        secondary={{ label: 'Our philosophy', href: '/about/philosophy/' }}
+        heading={theFeast.cta.heading}
+        body={theFeast.cta.body}
+        primary={theFeast.cta.primary}
+        secondary={theFeast.cta.secondary}
         surface="linen"
       />
     </SiteShell>

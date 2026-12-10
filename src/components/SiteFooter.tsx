@@ -33,13 +33,7 @@ export default function SiteFooter() {
               <p>
                 <a href={`mailto:${school.email}`}>{school.email}</a>
               </p>
-              <p>
-                {school.meeting.venue}
-                <br />
-                {school.meeting.street}
-                <br />
-                {school.meeting.cityStateZip}
-              </p>
+              <p>{school.meeting.area}</p>
               <p>
                 {school.meeting.day}, {school.meeting.season}
               </p>

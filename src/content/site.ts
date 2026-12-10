@@ -28,11 +28,9 @@ export const school = {
     start: '9:30 a.m.',
     end: '1:30 p.m.',
     hours: '9:30 AM–1:30 PM',
-    venue: 'Reach Church',
-    street: '4815-200 Executive Park Ct, Ste 200',
-    cityStateZip: 'Jacksonville, FL 32216',
-    mapUrl:
-      'https://www.google.com/maps/search/?api=1&query=4815-200+Executive+Park+Ct+Ste+200+Jacksonville+FL+32216',
+    // The part of town only. The venue's name and street address are kept off
+    // the public site on purpose; families get them when a visit is arranged.
+    area: 'Jacksonville’s Southside',
   },
   /** The co-op communicates through the BAND app once a family has joined. */
   communicationApp: 'BAND',

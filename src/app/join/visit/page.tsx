@@ -49,15 +49,7 @@ export default function VisitPage() {
             {visit.practical.items.map((item) => (
               <div key={item.name}>
                 <dt>{item.name}</dt>
-                <dd style={{ whiteSpace: 'pre-line' }}>
-                  {'href' in item && item.href ? (
-                    <a href={item.href} target="_blank" rel="noopener noreferrer">
-                      {item.body}
-                    </a>
-                  ) : (
-                    item.body
-                  )}
-                </dd>
+                <dd style={{ whiteSpace: 'pre-line' }}>{item.body}</dd>
               </div>
             ))}
           </dl>

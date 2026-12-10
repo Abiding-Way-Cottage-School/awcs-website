@@ -56,12 +56,12 @@ export const visit = {
   },
   practical: {
     heading: 'What to expect.',
-    /** A line break in a body is kept on the page, so the address reads as three lines. */
+    /** A line break in a body is kept on the page. */
     items: [
       {
         name: 'Where',
-        body: `${school.meeting.venue}\n${school.meeting.street}\n${school.meeting.cityStateZip}`,
-        href: school.meeting.mapUrl,
+        // The part of town only; the address goes to a family with their visit date.
+        body: `${school.meeting.area}\nWe will send the address when we arrange your visit.`,
       },
       {
         name: 'When',

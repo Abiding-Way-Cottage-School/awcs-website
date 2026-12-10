@@ -18,7 +18,7 @@ Search the codebase for `DRAFT` to find every instance.
 These came from the 2026–2027 Family Handbook and are on the site as fact:
 
 - Meeting day, season, and the 9:30 / 1:30 times
-- Location: Reach Church, 4815-200 Executive Park Ct, Ste 200, Jacksonville, FL 32216
+- Location: the part of town only (Jacksonville's Southside); the venue and street address are deliberately not on the site
 - The subject list
 - The six commitments and the three atmosphere words
 - Email address and Venmo handle

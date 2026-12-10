@@ -147,7 +147,7 @@ export const faq = {
           q: 'When and where do you meet?',
           // school.meeting.end closes with the full stop of "p.m.", which ends the sentence.
           a: [
-            `We gather on ${school.meeting.day}, ${school.meeting.season}, from ${school.meeting.start} to ${school.meeting.end} We meet at ${school.meeting.venue} in ${school.city}.`,
+            `We gather on ${school.meeting.day}, ${school.meeting.season}, from ${school.meeting.start} to ${school.meeting.end} We meet on ${school.meeting.area}.`,
           ],
         },
         {
